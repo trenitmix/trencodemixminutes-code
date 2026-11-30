@@ -1,0 +1,78 @@
+{
+ "source": "data/raw/full_v1",
+ "stages": {
+  "transcript": {
+   "summary": {
+    "started_at": "2026-10-15T15:34:14.806382+00:00",
+    "base_url": "https://openrouter.ai/api/v1",
+    "provider": {
+     "only": [
+      "deepinfra"
+     ],
+     "allow_fallbacks": false,
+     "require_parameters": true,
+     "quantizations": [
+      "fp8"
+     ],
+     "data_collection": "allow"
+    },
+    "concurrency": 128,
+    "requests": 4100,
+    "errors": 0,
+    "wall_s": 668.807,
+    "completion_tokens": 6677460,
+    "completion_tokens_per_s": 9984.138,
+    "cost_usd": 3.16321601,
+    "budget_usd": 10.0,
+    "stopped_by_budget": false,
+    "sent": 4100,
+    "not_sent": 0
+   },
+   "records": {
+    "transcript": {
+     "records": 4100,
+     "with_problem": 0,
+     "problems": {},
+     "providers": {
+      "DeepInfra": 4100
+     },
+     "models": {
+      "deepseek/deepseek-v4.1-flash": 4100
+     },
+     "finish_reasons": {
+      "stop": 4100
+     },
+     "max_tokens_share_max": 0.725341796875,
+     "at_max_tokens": 0,
+     "cost_usd": 3.1632160112
+    }
+   }
+  },
+  "has_task": {
+   "records": {
+    "has_task": {
+     "records": 4100,
+     "with_problem": 0,
+     "problems": {},
+     "providers": {
+      "DeepInfra": 4100
+     },
+     "models": {
+      "deepseek/deepseek-v4.1-flash": 4100
+     },
+     "finish_reasons": {
+      "stop": 4100
+     },
+     "max_tokens_share_max": 0.25,
+     "at_max_tokens": 0,
+     "cost_usd": 1.05040586
+    }
+   }
+  }
+ },
+ "total": {
+  "requests": 8200,
+  "cost_usd": 4.2136218712,
+  "records_with_problem": 0
+ }
+}

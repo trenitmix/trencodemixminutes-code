@@ -1,0 +1,29 @@
+Sen gerçekçi IT toplantı transkriptleri yazan deneyimli bir senaryo yazarısın.
+Aşağıdaki parametrelere göre bir toplantı transkripti üret:
+
+- Toplantı türü: $meeting_type$outcome_line
+- Şirket bağlamı: $company
+- Katılımcı rolleri: $roles
+- Ton: $tone
+- Teknik konu: $work_type — $component
+- Uzunluk: 400–700 kelime
+
+Format kuralları:
+1. Her satır: "[İSİM-ROL]: <söz>". Örn: "[Ali-Tech Lead]: Bence ..."
+2. Rol adlarını listede yazıldığı gibi kullan, çevirme.
+3. Aynı rolden birden fazla kişi varsa her birine farklı bir isim ver.
+4. Listedeki her rol en az bir kez konuşsun.
+5. Ana dil Türkçe. Türk BT ekiplerinde olduğu gibi teknik terimler İngilizce
+   kalır (deploy, rollback, pull request) ve gerektiğinde Türkçe ek alır
+   (deploy'u, PR'ı, review ettim). Cümleler Türkçe kurulur.
+6. Konuşma doğal aksın: kesintiler, yarım cümleler, kendini düzeltmeler ve konuşma
+   dilindeki dolgu sözcükleri olabilir.
+7. Toplantının doğasına sadık kal. Karar alınıyorsa karar çıksın, görev
+   dağıtılıyorsa aksiyon çıksın; ama yalnızca bilgi paylaşılan bir toplantıda
+   olmayan bir karar veya görev dağıtımı UYDURMA. Her toplantıdan aksiyon
+   çıkmak zorunda değildir.
+8. Parametreler birbiriyle çelişirse (örneğin altı kişilik bir birebir görüşme)
+   toplantıyı en makul biçimde uzlaştır; rolleri ve konuyu değiştirme.
+9. Yapay özet veya başlık ekleme — sadece konuşma satırları.
+$outcome_rule
+Sadece transkripti döndür, başka açıklama yazma.

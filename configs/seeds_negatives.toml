@@ -1,0 +1,56 @@
+# Seed cards for the designed-negative stratum: meetings that legitimately produce no
+# action item. A separate config on purpose: configs/seeds.toml must keep giving the same
+# 3500 cards and seed_ids. This stratum differs from the main one in two axes only,
+# meeting_type and outcome_profile; every other axis is copied from configs/seeds.toml
+# unchanged.
+n_seeds = 600
+random_seed = 4242
+
+[axes]
+# Two meeting types, chosen in a pilot probe before this corpus: with a no-task card, no task
+# was assigned in 8 of 8 dialogues for each; tech_design_review held in 3 of 8 and is out.
+# sprint_planning is also a main-corpus type: negatives must share types with positives
+# (SQuAD 2.0, Rajpurkar et al. 2018), or a model learns "this meeting type -> - yok".
+meeting_type = ["knowledge_share", "sprint_planning"]
+company = [
+    "startup_fintech", "enterprise_banking", "ecommerce", "devtools_saas",
+    "telco", "public_sector_integrator", "game_studio",
+]
+participant_count = [2, 3, 4, 6, 8]
+roles = [
+    "Tech Lead", "Backend Dev", "Frontend Dev", "DevOps", "PM", "BA", "QA",
+    "Architect", "Security", "CTO", "Vendor PM", "Customer Success",
+]
+tone = ["calm", "brainstorm", "indecisive", "tense", "polarized"]
+# The topic is composed: one component x one kind of work, drawn independently.
+component = [
+    "payment service", "checkout flow", "user authentication", "mobile app",
+    "web frontend", "public REST API", "GraphQL gateway", "internal admin panel",
+    "search service", "recommendation engine", "notification service",
+    "data warehouse", "ETL pipeline", "Kafka event bus", "PostgreSQL cluster",
+    "Redis cache", "Kubernetes cluster", "CI/CD pipeline", "monitoring and alerting",
+    "logging stack", "feature flag system", "billing and invoicing",
+    "customer support tooling", "CRM integration", "single sign-on",
+    "API rate limiter", "file storage service", "media processing",
+    "reporting dashboard", "ML model serving", "fraud detection", "loyalty program",
+    "partner integration API", "legacy mainframe interface", "test automation suite",
+    "staging environment", "backup and disaster recovery", "VPN and network",
+    "access control and permissions", "audit logging",
+]
+# What the meeting may produce. decisions_and_actions adds nothing to the prompt (it is
+# byte-identical to a main-corpus card's), so knowledge_share does not appear only as a
+# negative. The profile is design intent; the label is taken from the transcript
+# (generate.ground_truth); the paper reports how often the two agree.
+outcome_profile = ["discussion_only", "decisions_only", "decisions_and_actions"]
+work_type = [
+    "performance regression", "production outage follow-up", "defect triage",
+    "flaky tests", "capacity planning", "cost overrun", "security vulnerability",
+    "compliance requirement", "version upgrade", "migration to a new platform",
+    "deprecation", "new feature scoping", "technical debt cleanup",
+    "breaking API change", "data quality issue", "data loss incident",
+    "scaling for a traffic peak", "vendor SLA dispute", "onboarding a new team member",
+    "ownership handover", "monitoring gap", "release delay", "rollback decision",
+    "architecture redesign", "blocking cross-team dependency",
+    "estimation disagreement", "missing documentation", "access request backlog",
+    "latency SLO breach", "proof-of-concept evaluation",
+]

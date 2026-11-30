@@ -1,0 +1,32 @@
+{
+ "run": {
+  "base_url": "https://openrouter.ai/api/v1",
+  "provider": {
+   "only": [
+    "deepinfra"
+   ],
+   "allow_fallbacks": false,
+   "require_parameters": true,
+   "quantizations": [
+    "fp8"
+   ],
+   "data_collection": "allow"
+  },
+  "concurrency": 128,
+  "requests": 4100,
+  "errors": 0,
+  "wall_s": 771.144,
+  "completion_tokens_per_s": 9653.703,
+  "cost_usd": 4.41791781
+ },
+ "records_d1_pass": 3779,
+ "items": {
+  "summary": 14817,
+  "decisions": 7050,
+  "actions": 13264,
+  "follow_ups": 8130,
+  "open_questions": 6270,
+  "risks": 12149
+ },
+ "empty_actions_share": 0.1338978565758137
+}

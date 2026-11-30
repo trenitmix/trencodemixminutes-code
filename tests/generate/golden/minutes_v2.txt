@@ -1,0 +1,80 @@
+Aşağıda bir IT toplantısının transkripti, numaralı konuşma sıraları olarak JSON biçiminde
+veriliyor. Her öğe: "turn" (sıra numarası), "name" (konuşmacının adı; etikette ad yoksa
+null), "role" (rolü), "text" (söylediği).
+
+Bu toplantının tutanağını yalnız aşağıdaki JSON biçiminde üret. JSON dışında hiçbir şey
+yazma, kod bloğu işareti kullanma.
+
+{
+  "summary": [{"text": "...", "evidence": [{"turn": 1, "quote": "..."}]}],
+  "participants": [{"name": "...", "role": "..."}],
+  "decisions": [{"text": "...", "type": "substantive", "evidence": [...]}],
+  "actions": [{"owner": "...", "task": "...", "type": "assignment", "time": null, "evidence": [...]}],
+  "follow_ups": [{"person": "...", "text": "...", "type": "hedged", "evidence": [...]}],
+  "open_questions": [{"text": "...", "evidence": [...]}],
+  "risks": [{"text": "...", "evidence": [...]}]
+}
+
+KANIT
+- "evidence" 1–3 öğelik bir listedir. Her öğe {"turn": sıra numarası, "quote": alıntı}.
+- "quote", o sıranın "text" alanından BİREBİR kopyalanmış bir parçadır: birkaç sözcükten bir
+  cümleye kadar. Değiştirme, kısaltma, çevirme yapma; transkriptin dilinde bırak.
+- Maddenin her iddiası kanıtlarında görülmelidir. Kanıt gösteremediğin maddeyi yazma.
+
+BÖLÜMLER
+- summary: 2–4 öğe; HER ÖĞE TEK BİR CÜMLEDİR ve kendi kanıtını taşır. Birden çok cümleyi tek
+  öğeye koyma. Toplantının konusu ve vardığı yer. Kararları ve aksiyonları tek tek sayma.
+- participants: Konuşan herkes. "name" ve "role" konuşmacı etiketinden alınır; etikette ad
+  yoksa "name" boş metin ("") olur. "Hepsi" gibi toplu etiketleri yazma.
+- decisions: Toplantıda verilmiş kararlar; türleri aşağıdaki tanımlarda. Bir konuyu sonraya,
+  başka bir sprint'e ya da başka bir toplantıya bırakmak karar DEĞİLDİR: o "follow_ups"a
+  "deferral" olarak yazılır.
+- actions: Yalnız "assignment" ve "self_commitment" türündeki taahhütler.
+  - "owner": işi yapacak kişinin konuşmacı etiketindeki adı (rolü değil).
+  - "task": işin kısa tanımı.
+  - "assignment" kanıtında işin verildiği sıra bulunur. Sahip kabul ettiyse kabul ettiği
+    sıra da eklenir. Sahip cevap vermediyse ve itiraz etmediyse atama kabul edilmiş sayılır;
+    kanıt yalnız işin verildiği sıra olabilir.
+  - "time": Yalnız net bir zaman söylendiyse, söylendiği gibi ve kısaca: belirli bir zaman
+    ("yarın sabah"), bir olaya bağlı zaman ("sprint sonuna kadar") ya da bir aralık ("bu
+    hafta içinde"). Belirsiz, kaçamaklı ya da çıkarımla bulunan zamanlar için null. Takvim
+    tarihi (ör. 2026-10-23) YAZMA: toplantının tarihi bilinmiyor. Zaman ifadesi kanıt
+    alıntılarından birinde geçmelidir.
+- follow_ups: Görev olmayan taahhüt ve takipler: "hedged", "unowned", "meeting_chore",
+  "deferral", "scheduling". "assignment" ve "self_commitment" buraya yazılmaz; onlar
+  "actions" bölümüne gider. "person": sözü veren ya da çağrıyı yapan kişinin adı; yoksa
+  null.
+- open_questions: Toplantı bittiğinde hâlâ cevapsız ya da çözümsüz kalan sorular. Toplantıda
+  cevaplanan ya da bir kararla kapanan soru açık soru DEĞİLDİR; yazmadan önce sonraki
+  sıralarda cevabı olup olmadığına bak. Kanıt, sorunun sorulduğu sıradır.
+- risks: Toplantıda biri tarafından dile getirilmiş risk ya da endişe. Senin tahminin risk
+  değildir.
+
+TANIMLAR
+Taahhüt türleri:
+- assignment (atama): Bir konuşmacı belirli bir kişiye somut bir iş veriyor ve o kişi kabul ediyor ya da itiraz etmiyor. Örnek: "Mert, sen config'e bakar mısın?" — "Tamam, bakarım."
+- self_commitment (kesin üstlenme): Konuşmacı somut bir işi kaçamaksız kendisi üstleniyor. Örnek: "Yarın log'ları ben toplarım."
+- hedged (kaçamaklı söz): Niyet bildiren ama bağlamayan ya da koşullu söz. Tek bir kaçamak sözcüğü ("belki", "galiba", "bir bakarım", "fırsat bulursam", "vakit olursa") sözü hedged yapar. Örnek: "Ben de biraz bakınırım belki metrics tarafına."
+- unowned (sahipsiz çağrı): Herkese ya da belirsiz birine yöneltilmiş çağrı; işi tek bir kişi üstlenmiyor. Örnek: "Herkes kendi tarafında bir kez daha gözden geçirsin."
+- meeting_chore (toplantı işi): Toplantının kendisiyle ilgili iş: not tutmak ya da paylaşmak, davet atmak, toplantıyı yeniden planlamak. Kesin üstlenilse bile bu türdür. Örnek: "Notlarımı ekipte paylaşırım."
+- deferral (erteleme): Bir konu sonraya ya da başka bir toplantıya bırakılıyor; ortada birinin yapacağı somut bir iş yok. Örnek: "Bunu bir sonraki toplantıya taşıyalım."
+- scheduling (planlama): İleride bir toplantının ya da etkinliğin zamanı belirleniyor; kimse somut bir iş üstlenmiyor. Örnek: "Perşembe tekrar bir araya gelelim."
+
+Taahhüt kuralları:
+1. İşi başkası verdiyse assignment, kişi kendisi üstlendiyse self_commitment.
+2. Kaçamak yoksa ve iş somutsa self_commitment; tek bir kaçamak sözcüğü varsa hedged.
+3. Toplantı işi kesin üstlenilse bile meeting_chore'dur.
+4. Soru yetmez: soru biçimindeki bir istek ("bakar mısın?") cevapsız kalır ya da reddedilirse assignment değildir. Buyruk biçimindeki bir atamaya ("Ece, approval gate'i sen ekle") itiraz edilmezse atama kabul edilmiş sayılır.
+5. Toplantı sırasında yapılıp bitirilen iş ("şimdi ekrana açıyorum") taahhüt değildir.
+6. Teşhis testi: "Bu iş o kişinin yapılacaklar listesinde çıkar mı?" Çıkmıyorsa assignment ya da self_commitment değildir.
+Görev yalnız assignment ve self_commitment'tır.
+
+Karar türleri:
+- substantive (esas karar): Toplantıda bir seçenek seçildi. Örnek: "Tamam, Redis ile gidiyoruz."
+- procedural (usul kararı): Kararın nasıl ya da kim tarafından verileceği belirlendi. Örnek: "Son kararı mimari kurul versin."
+Erteleme, planlama, kararsızlık beyanı ve öneri karar değildir.
+
+KURALLAR
+- Metinler ("text", "task") HER ZAMAN Türkçe olsun; transkript İngilizce olsa da.
+- Transkriptte olmayan bilgiyi UYDURMA. Bir bölümde içerik yoksa boş liste [] yaz. Olmayan bir
+  karar ya da aksiyon uydurmak, boş liste bırakmaktan çok daha ağır bir hatadır.

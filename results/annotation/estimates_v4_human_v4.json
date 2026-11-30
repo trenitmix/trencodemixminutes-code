@@ -1,0 +1,468 @@
+{
+ "misplaced_main_struct": {
+  "all": 0.08503325668224415,
+  "grey": 0.027674752120268042,
+  "grey_share": 0.32545798197150344
+ },
+ "labels": "data/annotation/labels_v4",
+ "bootstrap": {
+  "B": 2000,
+  "rare_min": 10
+ },
+ "design": {
+  "limit": 120,
+  "used": 120,
+  "strata": {
+   "neg/decisions_and_actions": {
+    "N": 167,
+    "n": 14
+   },
+   "neg/decisions_only": {
+    "N": 194,
+    "n": 14
+   },
+   "neg/discussion_only": {
+    "N": 198,
+    "n": 14
+   },
+   "panel/d1pass/pm0": {
+    "N": 147,
+    "n": 64
+   },
+   "panel/d1pass/pm1": {
+    "N": 33,
+    "n": 14
+   }
+  }
+ },
+ "estimates": {
+  "main/precision/summary": {
+   "value": 0.8817524498144801,
+   "ci95": [
+    0.8367192905214165,
+    0.9240702131952385
+   ]
+  },
+  "main/precision/decisions": {
+   "value": 0.9560130683166329,
+   "ci95": null
+  },
+  "main/precision_placed/decisions": {
+   "value": 0.9372319261165563,
+   "ci95": [
+    0.897570204789517,
+    0.9702933836608678
+   ]
+  },
+  "main/precision_adj/decisions": {
+   "value": 0.9372319261165563,
+   "ci95": [
+    0.897570204789517,
+    0.9702933836608678
+   ]
+  },
+  "main/precision/actions": {
+   "value": 0.9663110173134795,
+   "ci95": [
+    0.9425020799579629,
+    0.9860612000435587
+   ]
+  },
+  "main/precision_placed/actions": {
+   "value": 0.8554539414546449,
+   "ci95": [
+    0.8148752420928884,
+    0.8958908413134137
+   ]
+  },
+  "main/precision_adj/actions": {
+   "value": 0.8655078750928206,
+   "ci95": [
+    0.8258356370947474,
+    0.9036719213898519
+   ]
+  },
+  "main/precision/follow_ups": {
+   "value": 0.9666550616997408,
+   "ci95": null
+  },
+  "main/precision_placed/follow_ups": {
+   "value": 0.8203551119879309,
+   "ci95": [
+    0.7474273804871694,
+    0.8893774033024202
+   ]
+  },
+  "main/precision_adj/follow_ups": {
+   "value": 0.9600208889404666,
+   "ci95": null
+  },
+  "main/precision/open_questions": {
+   "value": 0.9342227823132979,
+   "ci95": null
+  },
+  "main/precision_placed/open_questions": {
+   "value": 0.8583091337460961,
+   "ci95": [
+    0.7897609409300546,
+    0.9265924895688457
+   ]
+  },
+  "main/precision_adj/open_questions": {
+   "value": 0.877595748178182,
+   "ci95": [
+    0.815242494226328,
+    0.9349508182234914
+   ]
+  },
+  "main/precision/risks": {
+   "value": 0.9338644297533343,
+   "ci95": [
+    0.891705918400112,
+    0.969550190823172
+   ]
+  },
+  "main/precision_placed/risks": {
+   "value": 0.8724601358004168,
+   "ci95": [
+    0.8185325137878983,
+    0.9220870791468357
+   ]
+  },
+  "main/precision_adj/risks": {
+   "value": 0.8724601358004168,
+   "ci95": [
+    0.8185325137878983,
+    0.9220870791468357
+   ]
+  },
+  "main/precision/struct": {
+   "value": 0.9531593848131938,
+   "ci95": [
+    0.9357906265850912,
+    0.9689230404958716
+   ]
+  },
+  "main/precision_partial/struct": {
+   "value": 0.9936391959053482,
+   "ci95": null
+  },
+  "main/precision_anywhere/struct": {
+   "value": 0.9531593848131938,
+   "ci95": [
+    0.9357906265850912,
+    0.9689230404958716
+   ]
+  },
+  "main/precision_placed/struct": {
+   "value": 0.8681261281309497,
+   "ci95": [
+    0.8425689523198104,
+    0.8923508209851823
+   ]
+  },
+  "main/precision_adj/struct": {
+   "value": 0.8958008802512177,
+   "ci95": [
+    0.8737870501058576,
+    0.9166040283560257
+   ]
+  },
+  "negatives/precision/struct": {
+   "value": 0.9287117560771166,
+   "ci95": [
+    0.8937972880790765,
+    0.962250098059095
+   ]
+  },
+  "main/type_sup/actions": {
+   "value": 0.8956825075834176,
+   "ci95": [
+    0.8599406662906653,
+    0.9303677860154091
+   ]
+  },
+  "main/recall/actions": {
+   "value": 0.9796152855642941,
+   "ci95": null
+  },
+  "main/recall/decisions": {
+   "value": 0.980567983975139,
+   "ci95": null
+  },
+  "main/missing": {
+   "value": 0.1282738095238095,
+   "ci95": [
+    0.05467372134038801,
+    0.20854700854700853
+   ]
+  },
+  "main/conv_hi": {
+   "value": 1.0,
+   "ci95": null
+  },
+  "main/terms_hi": {
+   "value": 1.0,
+   "ci95": null
+  },
+  "negatives/conv_hi": {
+   "value": 0.9746997188857655,
+   "ci95": null
+  },
+  "main/todo": {
+   "value": 1.0,
+   "ci95": [
+    0.9530576961672044,
+    1.0
+   ]
+  },
+  "constrained/todo": {
+   "value": 0.642128279883382,
+   "ci95": [
+    0.4673491352472519,
+    0.802089504550345
+   ]
+  },
+  "control/todo": {
+   "value": 0.7142857142857143,
+   "ci95": [
+    0.4535091547400258,
+    0.8827862143729825
+   ]
+  },
+  "constrained/r1_records": {
+   "value": 0.0,
+   "ci95": [
+    0.0,
+    0.12065435258341152
+   ]
+  },
+  "constrained/hold": {
+   "value": 0.7135568513119533,
+   "ci95": [
+    0.5286523671540378,
+    0.8469282082002777
+   ]
+  }
+ },
+ "raw_main": {
+  "judged_summary": 305,
+  "cannot_judge": 1,
+  "judged_decisions": 159,
+  "judged_struct": 939,
+  "gold_decisions": 155,
+  "judged_actions": 297,
+  "gold_actions": 293,
+  "judged_follow_ups": 150,
+  "judged_risks": 227,
+  "judged_open_questions": 106
+ },
+ "raw_negatives": {
+  "cannot_judge": 1
+ },
+ "annotator_ci": {
+  "main/precision/struct": [
+   0.9067863782033005,
+   0.9946987105544404
+  ],
+  "main/precision_placed/struct": [
+   0.8248137048183348,
+   0.9041420413456024
+  ],
+  "main/precision_adj/struct": [
+   0.8530889433437181,
+   0.9340903646207657
+  ]
+ },
+ "negatives": {
+  "neg/decisions_only": {
+   "dialogue": {
+    "k": 3,
+    "n": 14,
+    "ci95": [
+     0.07571386653293533,
+     0.4758923079830535
+    ]
+   },
+   "minutes": {
+    "k": 0,
+    "n": 14,
+    "ci95": [
+     0.0,
+     0.21531080540298042
+    ]
+   },
+   "unsupported": {
+    "k": 0,
+    "n": 14,
+    "ci95": [
+     0.0,
+     0.21531080540298042
+    ]
+   }
+  },
+  "neg/discussion_only": {
+   "dialogue": {
+    "k": 5,
+    "n": 14,
+    "ci95": [
+     0.16344731650094954,
+     0.6123557707570447
+    ]
+   },
+   "minutes": {
+    "k": 3,
+    "n": 14,
+    "ci95": [
+     0.07571386653293533,
+     0.4758923079830535
+    ]
+   },
+   "unsupported": {
+    "k": 0,
+    "n": 14,
+    "ci95": [
+     0.0,
+     0.21531080540298042
+    ]
+   }
+  },
+  "neg/decisions_and_actions": {
+   "dialogue": {
+    "k": 5,
+    "n": 14,
+    "ci95": [
+     0.16344731650094954,
+     0.6123557707570447
+    ]
+   },
+   "minutes": {
+    "k": 5,
+    "n": 14,
+    "ci95": [
+     0.16344731650094954,
+     0.6123557707570447
+    ]
+   }
+  }
+ },
+ "follow_ups_constrained": {
+  "records": 28,
+  "with_follow_ups": 28,
+  "items": 62,
+  "supported": 58
+ },
+ "plants": {
+  "e3": {
+   "shown": 6,
+   "caught": 5
+  },
+  "e1": {
+   "shown": 4,
+   "caught": 4
+  },
+  "e2": {
+   "shown": 3,
+   "caught": 1
+  },
+  "e4": {
+   "shown": 6,
+   "caught": 6
+  }
+ },
+ "judges": {
+  "sensitivity": 0.0625,
+  "specificity": 0.9723780307473295,
+  "raw": {
+   "rej": 80
+  }
+ },
+ "agreement": {
+  "records": 21,
+  "support": {
+   "n": 315,
+   "raw": 0.8920634920634921,
+   "kappa": 0.008883953359245722,
+   "ac1": 0.8880119063594111,
+   "classes": 4,
+   "kappa_ci95": [
+    -0.05084745762711851,
+    0.08014981273408255
+   ]
+  },
+  "support_win": {
+   "n": 315,
+   "raw": 0.8952380952380953,
+   "kappa": 0.05594405594405668,
+   "ac1": 0.8822156377295209,
+   "classes": 2,
+   "kappa_ci95": [
+    -0.05785123966942213,
+    0.18745923786452953
+   ]
+  },
+  "section_ok": {
+   "n": 234,
+   "raw": 0.8888888888888888,
+   "kappa": 0.015215280025898455,
+   "ac1": 0.8748045106593134,
+   "classes": 2,
+   "kappa_ci95": [
+    -0.07022720566538818,
+    0.15622435020519887
+   ]
+  },
+  "type_ok": {
+   "n": 47,
+   "raw": 0.8723404255319149,
+   "kappa": -0.06818181818181822,
+   "ac1": 0.8550128534704371,
+   "classes": 2,
+   "kappa_ci95": [
+    -0.13043478260869582,
+    0.0
+   ]
+  },
+  "rec_task": {
+   "n": 21,
+   "raw": 0.9523809523809523,
+   "kappa": 0.8888888888888887,
+   "ac1": 0.9168316831683168,
+   "classes": 2,
+   "kappa_ci95": [
+    0.6111111111111112,
+    1.0
+   ]
+  },
+  "rec_decision": {
+   "n": 21,
+   "raw": 0.8095238095238095,
+   "kappa": 0.47500000000000003,
+   "ac1": 0.701067615658363,
+   "classes": 2,
+   "kappa_ci95": [
+    -0.08247422680412361,
+    0.8771929824561402
+   ]
+  },
+  "rec_todo": {
+   "n": 21,
+   "raw": 0.8571428571428571,
+   "kappa": 0.588235294117647,
+   "ac1": 0.7846153846153845,
+   "classes": 2,
+   "kappa_ci95": [
+    0.0,
+    1.0
+   ]
+  },
+  "rec_missing": {
+   "n": 21,
+   "raw": 1.0,
+   "kappa": null,
+   "ac1": 1.0,
+   "classes": 2,
+   "kappa_ci95": null
+  }
+ }
+}

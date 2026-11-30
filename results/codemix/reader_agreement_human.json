@@ -1,0 +1,21 @@
+{
+ "first": "data/annotation/packets_v1/lang_labels",
+ "second": "data/annotation/packets_v1/lang_labels_r2",
+ "result": {
+  "documents": 5,
+  "words": 2751,
+  "agreement": 0.9596510359869138,
+  "kappa": 0.8430248159392827,
+  "kappa_ci95": [
+   0.8065335408070956,
+   0.8826363995688776
+  ],
+  "packets": [
+   "5",
+   "9",
+   "15",
+   "17",
+   "27"
+  ]
+ }
+}

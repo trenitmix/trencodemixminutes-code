@@ -1,0 +1,59 @@
+Aşağıda bir IT toplantısının transkripti, numaralı konuşma sıraları olarak JSON biçiminde
+veriliyor. Her öğe: "turn" (sıra numarası), "name" (konuşmacının adı; etikette ad yoksa
+null), "role" (rolü), "text" (söylediği).
+
+Bu toplantının tutanağını yalnız aşağıdaki JSON biçiminde üret. JSON dışında hiçbir şey
+yazma, kod bloğu işareti kullanma.
+
+{
+  "summary": [{"text": "...", "evidence": [{"turn": 1, "quote": "..."}]}],
+  "participants": [{"name": "...", "role": "..."}],
+  "decisions": [{"text": "...", "type": "substantive", "evidence": [...]}],
+  "actions": [{"owner": "...", "task": "...", "type": "assignment", "time": null, "evidence": [...]}],
+  "follow_ups": [{"person": "...", "text": "...", "type": "hedged", "evidence": [...]}],
+  "open_questions": [{"text": "...", "evidence": [...]}],
+  "risks": [{"text": "...", "evidence": [...]}]
+}
+
+KANIT
+- "evidence" 1–3 öğelik bir listedir. Her öğe {"turn": sıra numarası, "quote": alıntı}.
+- "quote", o sıranın "text" alanından BİREBİR kopyalanmış bir parçadır: birkaç sözcükten bir
+  cümleye kadar. Değiştirme, kısaltma, çevirme yapma; transkriptin dilinde bırak.
+- Maddenin her iddiası kanıtlarında görülmelidir. Kanıt gösteremediğin maddeyi yazma.
+
+BÖLÜMLER
+- summary: 2–4 öğe; HER ÖĞE TEK BİR CÜMLEDİR ve kendi kanıtını taşır. Birden çok cümleyi tek
+  öğeye koyma. Toplantının konusu ve vardığı yer. Kararları ve aksiyonları tek tek sayma.
+- participants: Konuşan herkes. "name" ve "role" konuşmacı etiketinden alınır; etikette ad
+  yoksa "name" boş metin ("") olur. "Hepsi" gibi toplu etiketleri yazma.
+- decisions: Toplantıda verilmiş kararlar; türleri aşağıdaki tanımlarda. Bir konuyu sonraya,
+  başka bir sprint'e ya da başka bir toplantıya bırakmak karar DEĞİLDİR: o "follow_ups"a
+  "deferral" olarak yazılır.
+- actions: Yalnız "assignment" ve "self_commitment" türündeki taahhütler.
+  - "owner": işi yapacak kişinin konuşmacı etiketindeki adı (rolü değil).
+  - "task": işin kısa tanımı.
+  - "assignment" kanıtında işin verildiği sıra bulunur. Sahip kabul ettiyse kabul ettiği
+    sıra da eklenir. Sahip cevap vermediyse ve itiraz etmediyse atama kabul edilmiş sayılır;
+    kanıt yalnız işin verildiği sıra olabilir.
+  - "time": Yalnız net bir zaman söylendiyse, söylendiği gibi ve kısaca: belirli bir zaman
+    ("yarın sabah"), bir olaya bağlı zaman ("sprint sonuna kadar") ya da bir aralık ("bu
+    hafta içinde"). Belirsiz, kaçamaklı ya da çıkarımla bulunan zamanlar için null. Takvim
+    tarihi (ör. 2026-10-23) YAZMA: toplantının tarihi bilinmiyor. Zaman ifadesi kanıt
+    alıntılarından birinde geçmelidir.
+- follow_ups: Görev olmayan taahhüt ve takipler: "hedged", "unowned", "meeting_chore",
+  "deferral", "scheduling". "assignment" ve "self_commitment" buraya yazılmaz; onlar
+  "actions" bölümüne gider. "person": sözü veren ya da çağrıyı yapan kişinin adı; yoksa
+  null.
+- open_questions: Toplantı bittiğinde hâlâ cevapsız ya da çözümsüz kalan sorular. Toplantıda
+  cevaplanan ya da bir kararla kapanan soru açık soru DEĞİLDİR; yazmadan önce sonraki
+  sıralarda cevabı olup olmadığına bak. Kanıt, sorunun sorulduğu sıradır.
+- risks: Toplantıda biri tarafından dile getirilmiş risk ya da endişe. Senin tahminin risk
+  değildir.
+
+TANIMLAR
+$tanimlar
+
+KURALLAR
+- Metinler ("text", "task") HER ZAMAN Türkçe olsun; transkript İngilizce olsa da.
+- Transkriptte olmayan bilgiyi UYDURMA. Bir bölümde içerik yoksa boş liste [] yaz. Olmayan bir
+  karar ya da aksiyon uydurmak, boş liste bırakmaktan çok daha ağır bir hatadır.

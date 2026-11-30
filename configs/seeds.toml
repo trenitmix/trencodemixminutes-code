@@ -1,0 +1,49 @@
+# Seed cards for the main corpus. Every axis is drawn independently and uniformly;
+# there are no weights. To build a corpus from your own scenarios, write
+# seeds.jsonl in the same card format and start the pipeline from there.
+n_seeds = 3500
+random_seed = 42
+
+[axes]
+meeting_type = [
+    "sprint_planning", "daily_standup", "retro", "tech_design_review",
+    "incident_postmortem", "vendor_call", "one_on_one", "architecture_decision",
+    "code_review", "release_planning", "security_review",
+]
+company = [
+    "startup_fintech", "enterprise_banking", "ecommerce", "devtools_saas",
+    "telco", "public_sector_integrator", "game_studio",
+]
+participant_count = [2, 3, 4, 6, 8]
+roles = [
+    "Tech Lead", "Backend Dev", "Frontend Dev", "DevOps", "PM", "BA", "QA",
+    "Architect", "Security", "CTO", "Vendor PM", "Customer Success",
+]
+tone = ["calm", "brainstorm", "indecisive", "tense", "polarized"]
+# The topic is composed: one component x one kind of work, drawn independently.
+component = [
+    "payment service", "checkout flow", "user authentication", "mobile app",
+    "web frontend", "public REST API", "GraphQL gateway", "internal admin panel",
+    "search service", "recommendation engine", "notification service",
+    "data warehouse", "ETL pipeline", "Kafka event bus", "PostgreSQL cluster",
+    "Redis cache", "Kubernetes cluster", "CI/CD pipeline", "monitoring and alerting",
+    "logging stack", "feature flag system", "billing and invoicing",
+    "customer support tooling", "CRM integration", "single sign-on",
+    "API rate limiter", "file storage service", "media processing",
+    "reporting dashboard", "ML model serving", "fraud detection", "loyalty program",
+    "partner integration API", "legacy mainframe interface", "test automation suite",
+    "staging environment", "backup and disaster recovery", "VPN and network",
+    "access control and permissions", "audit logging",
+]
+work_type = [
+    "performance regression", "production outage follow-up", "defect triage",
+    "flaky tests", "capacity planning", "cost overrun", "security vulnerability",
+    "compliance requirement", "version upgrade", "migration to a new platform",
+    "deprecation", "new feature scoping", "technical debt cleanup",
+    "breaking API change", "data quality issue", "data loss incident",
+    "scaling for a traffic peak", "vendor SLA dispute", "onboarding a new team member",
+    "ownership handover", "monitoring gap", "release delay", "rollback decision",
+    "architecture redesign", "blocking cross-team dependency",
+    "estimation disagreement", "missing documentation", "access request backlog",
+    "latency SLO breach", "proof-of-concept evaluation",
+]

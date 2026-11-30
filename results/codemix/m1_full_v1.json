@@ -1,0 +1,15 @@
+{
+ "source": "data/corpus/full_v1.jsonl",
+ "m1": 0.9974369927381461,
+ "m1_ci95": [
+  0.9970684465384112,
+  0.9978135317125012
+ ],
+ "ci": {
+  "level": 0.95,
+  "resamples": 1000,
+  "seed": 0,
+  "unit": "transcript"
+ },
+ "min_transcript_m1": 0.8529411764705882
+}

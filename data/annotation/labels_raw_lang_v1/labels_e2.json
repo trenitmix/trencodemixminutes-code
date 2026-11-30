@@ -1,0 +1,3689 @@
+{
+ "annotator": "e2",
+ "source": "artifact db",
+ "packets": {
+  "d15r2": {
+   "key": "d15r2",
+   "pos": 15,
+   "seed_id": "cea26063d641e15d3a33c1b534749e37b80efeae",
+   "lang_layer": true,
+   "transcript_sha256": "c4083ebe22d6ad0e5e8f7af9f8c9241a4bf0b45c6c4f17c3deeb3d113d656f19",
+   "tokenizer": "tok-v1",
+   "segmenter": "sent-v1",
+   "page_version": "56eb0fcf2912",
+   "prompt_version": "c53c36817c12",
+   "manifest_sha256": "42cd50d0134ae399111415b0930ebde4e86eb2bcba5aa0c8eeeedf535ee78e73",
+   "status": "done",
+   "labels": {
+    "protocol": "v4",
+    "seed_id": "cea26063d641e15d3a33c1b534749e37b80efeae",
+    "annotator": "e2",
+    "read_locked": true,
+    "language": {
+     "4": {
+      "turn": 1,
+      "start": 36,
+      "end": 46,
+      "word": "postmortem",
+      "label": "en"
+     },
+     "11": {
+      "turn": 1,
+      "start": 103,
+      "end": 110,
+      "word": "support",
+      "label": "en"
+     },
+     "12": {
+      "turn": 1,
+      "start": 111,
+      "end": 118,
+      "word": "tooling",
+      "label": "en"
+     },
+     "27": {
+      "turn": 2,
+      "start": 8,
+      "end": 12,
+      "word": "Elif",
+      "label": "ne"
+     },
+     "37": {
+      "turn": 2,
+      "start": 94,
+      "end": 97,
+      "word": "API",
+      "label": "abbr"
+     },
+     "42": {
+      "turn": 2,
+      "start": 130,
+      "end": 137,
+      "word": "support",
+      "label": "en"
+     },
+     "43": {
+      "turn": 2,
+      "start": 138,
+      "end": 154,
+      "word": "tooling'inizdeki",
+      "label": "mix"
+     },
+     "59": {
+      "turn": 3,
+      "start": 62,
+      "end": 68,
+      "word": "ticket",
+      "label": "en"
+     },
+     "60": {
+      "turn": 3,
+      "start": 69,
+      "end": 80,
+      "word": "dashboard'u",
+      "label": "mix"
+     },
+     "103": {
+      "turn": 5,
+      "start": 59,
+      "end": 72,
+      "word": "monitoring'de",
+      "label": "mix"
+     },
+     "105": {
+      "turn": 5,
+      "start": 76,
+      "end": 84,
+      "word": "endpoint",
+      "label": "en"
+     },
+     "109": {
+      "turn": 5,
+      "start": 99,
+      "end": 104,
+      "word": "alert",
+      "label": "en"
+     },
+     "112": {
+      "turn": 5,
+      "start": 118,
+      "end": 127,
+      "word": "dashboard",
+      "label": "en"
+     },
+     "118": {
+      "turn": 5,
+      "start": 160,
+      "end": 166,
+      "word": "triage",
+      "label": "en"
+     },
+     "123": {
+      "turn": 6,
+      "start": 15,
+      "end": 27,
+      "word": "changelog'da",
+      "label": "mix"
+     },
+     "125": {
+      "turn": 6,
+      "start": 31,
+      "end": 39,
+      "word": "breaking",
+      "label": "en"
+     },
+     "126": {
+      "turn": 6,
+      "start": 40,
+      "end": 46,
+      "word": "change",
+      "label": "en"
+     },
+     "150": {
+      "turn": 7,
+      "start": 67,
+      "end": 75,
+      "word": "backward",
+      "label": "en"
+     },
+     "151": {
+      "turn": 7,
+      "start": 76,
+      "end": 86,
+      "word": "compatible",
+      "label": "en"
+     },
+     "154": {
+      "turn": 7,
+      "start": 101,
+      "end": 109,
+      "word": "response",
+      "label": "en"
+     },
+     "164": {
+      "turn": 7,
+      "start": 179,
+      "end": 189,
+      "word": "deprecated",
+      "label": "en"
+     },
+     "179": {
+      "turn": 8,
+      "start": 82,
+      "end": 92,
+      "word": "deprecated",
+      "label": "en"
+     },
+     "187": {
+      "turn": 8,
+      "start": 146,
+      "end": 157,
+      "word": "endpoint'te",
+      "label": "mix"
+     },
+     "192": {
+      "turn": 8,
+      "start": 180,
+      "end": 189,
+      "word": "API'deydi",
+      "label": "abbr"
+     },
+     "207": {
+      "turn": 9,
+      "start": 54,
+      "end": 57,
+      "word": "API",
+      "label": "abbr"
+     },
+     "231": {
+      "turn": 10,
+      "start": 38,
+      "end": 46,
+      "word": "breaking",
+      "label": "en"
+     },
+     "232": {
+      "turn": 10,
+      "start": 47,
+      "end": 57,
+      "word": "change'ler",
+      "label": "mix"
+     },
+     "247": {
+      "turn": 10,
+      "start": 151,
+      "end": 160,
+      "word": "changelog",
+      "label": "en"
+     },
+     "256": {
+      "turn": 11,
+      "start": 36,
+      "end": 47,
+      "word": "changelog'u",
+      "label": "mix"
+     },
+     "272": {
+      "turn": 12,
+      "start": 17,
+      "end": 25,
+      "word": "rollback",
+      "label": "en"
+     },
+     "280": {
+      "turn": 13,
+      "start": 27,
+      "end": 35,
+      "word": "rollback",
+      "label": "en"
+     },
+     "288": {
+      "turn": 13,
+      "start": 82,
+      "end": 91,
+      "word": "API'deydi",
+      "label": "abbr"
+     },
+     "329": {
+      "turn": 14,
+      "start": 129,
+      "end": 134,
+      "word": "alias",
+      "label": "en"
+     },
+     "341": {
+      "turn": 15,
+      "start": 19,
+      "end": 28,
+      "word": "dashboard",
+      "label": "en"
+     },
+     "359": {
+      "turn": 15,
+      "start": 148,
+      "end": 158,
+      "word": "ticket'lar",
+      "label": "mix"
+     },
+     "362": {
+      "turn": 15,
+      "start": 173,
+      "end": 179,
+      "word": "manuel",
+      "label": "en"
+     },
+     "379": {
+      "turn": 17,
+      "start": 13,
+      "end": 19,
+      "word": "ticket",
+      "label": "en"
+     },
+     "381": {
+      "turn": 17,
+      "start": 31,
+      "end": 37,
+      "word": "SLA'da",
+      "label": "abbr"
+     },
+     "401": {
+      "turn": 17,
+      "start": 159,
+      "end": 172,
+      "word": "postmortem'in",
+      "label": "mix"
+     },
+     "420": {
+      "turn": 19,
+      "start": 25,
+      "end": 33,
+      "word": "breaking",
+      "label": "en"
+     },
+     "421": {
+      "turn": 19,
+      "start": 34,
+      "end": 44,
+      "word": "change'ler",
+      "label": "mix"
+     },
+     "436": {
+      "turn": 19,
+      "start": 137,
+      "end": 145,
+      "word": "breaking",
+      "label": "en"
+     },
+     "437": {
+      "turn": 19,
+      "start": 146,
+      "end": 152,
+      "word": "change",
+      "label": "en"
+     },
+     "438": {
+      "turn": 19,
+      "start": 153,
+      "end": 159,
+      "word": "review",
+      "label": "en"
+     },
+     "491": {
+      "turn": 21,
+      "start": 51,
+      "end": 63,
+      "word": "monitoring'e",
+      "label": "mix"
+     },
+     "493": {
+      "turn": 21,
+      "start": 67,
+      "end": 75,
+      "word": "endpoint",
+      "label": "en"
+     },
+     "496": {
+      "turn": 21,
+      "start": 86,
+      "end": 91,
+      "word": "alert",
+      "label": "en"
+     },
+     "521": {
+      "turn": 22,
+      "start": 96,
+      "end": 104,
+      "word": "Breaking",
+      "label": "en"
+     },
+     "522": {
+      "turn": 22,
+      "start": 105,
+      "end": 111,
+      "word": "change",
+      "label": "en"
+     },
+     "523": {
+      "turn": 22,
+      "start": 112,
+      "end": 118,
+      "word": "review",
+      "label": "en"
+     },
+     "531": {
+      "turn": 22,
+      "start": 171,
+      "end": 181,
+      "word": "monitoring",
+      "label": "en"
+     },
+     "542": {
+      "turn": 23,
+      "start": 26,
+      "end": 31,
+      "word": "Burak",
+      "label": "ne"
+     }
+    },
+    "phrases": [],
+    "segmenter": "sent-v1",
+    "blind": {
+     "task": null,
+     "decision": null,
+     "todo_broad": null
+    },
+    "items": {},
+    "missing": null,
+    "naturalness": null
+   },
+   "_at": 1795952861996,
+   "protocol": "v4",
+   "lang": {
+    "4": "en",
+    "11": "en",
+    "12": "en",
+    "27": "ne",
+    "37": "abbr",
+    "42": "en",
+    "43": "mix",
+    "59": "en",
+    "60": "mix",
+    "103": "mix",
+    "105": "en",
+    "109": "en",
+    "112": "en",
+    "118": "en",
+    "123": "mix",
+    "125": "en",
+    "126": "en",
+    "150": "en",
+    "151": "en",
+    "154": "en",
+    "164": "en",
+    "179": "en",
+    "187": "mix",
+    "192": "abbr",
+    "207": "abbr",
+    "231": "en",
+    "232": "mix",
+    "247": "en",
+    "256": "mix",
+    "272": "en",
+    "280": "en",
+    "288": "abbr",
+    "329": "en",
+    "341": "en",
+    "359": "mix",
+    "362": "en",
+    "379": "en",
+    "381": "abbr",
+    "401": "mix",
+    "420": "en",
+    "421": "mix",
+    "436": "en",
+    "437": "en",
+    "438": "en",
+    "491": "mix",
+    "493": "en",
+    "496": "en",
+    "521": "en",
+    "522": "en",
+    "523": "en",
+    "531": "en",
+    "542": "ne"
+   },
+   "phrases": [],
+   "mode": "lang",
+   "locked": true,
+   "finished": true,
+   "verdict": {},
+   "typeOk": {},
+   "typeFix": {},
+   "secOk": {},
+   "loc": {},
+   "err": {},
+   "owner": {},
+   "time": {},
+   "secAlt": {},
+   "btask": null,
+   "bdec": null,
+   "todo": null,
+   "missing": null,
+   "spots": [],
+   "natural": {},
+   "ratedAtLock": false,
+   "started_at": 1795952596905,
+   "locked_at": 1795952861994,
+   "finished_at": 1795952861994,
+   "active_ms": 265007,
+   "active_ms_by_mode": {
+    "cat": 0,
+    "lang": 265007,
+    "step2": 0
+   },
+   "lock_backs": 0,
+   "base": 0
+  },
+  "d17r2": {
+   "key": "d17r2",
+   "pos": 17,
+   "seed_id": "7e83a099fd305103c592047b899e83ede763fe11",
+   "lang_layer": true,
+   "transcript_sha256": "213296015aaf69132724b5bfc85ee9b9e52808928219f2f7306ff1e6de52c263",
+   "tokenizer": "tok-v1",
+   "segmenter": "sent-v1",
+   "page_version": "56eb0fcf2912",
+   "prompt_version": "c53c36817c12",
+   "manifest_sha256": "42cd50d0134ae399111415b0930ebde4e86eb2bcba5aa0c8eeeedf535ee78e73",
+   "status": "done",
+   "labels": {
+    "protocol": "v4",
+    "seed_id": "7e83a099fd305103c592047b899e83ede763fe11",
+    "annotator": "e2",
+    "read_locked": true,
+    "language": {
+     "8": {
+      "turn": 1,
+      "start": 64,
+      "end": 69,
+      "word": "Kafka",
+      "label": "ne"
+     },
+     "9": {
+      "turn": 1,
+      "start": 70,
+      "end": 75,
+      "word": "event",
+      "label": "en"
+     },
+     "10": {
+      "turn": 1,
+      "start": 76,
+      "end": 79,
+      "word": "bus",
+      "label": "en"
+     },
+     "17": {
+      "turn": 1,
+      "start": 131,
+      "end": 141,
+      "word": "regression",
+      "label": "en"
+     },
+     "21": {
+      "turn": 1,
+      "start": 168,
+      "end": 178,
+      "word": "escalation",
+      "label": "en"
+     },
+     "30": {
+      "turn": 2,
+      "start": 6,
+      "end": 13,
+      "word": "Deniz'e",
+      "label": "ne"
+     },
+     "38": {
+      "turn": 2,
+      "start": 82,
+      "end": 90,
+      "word": "consumer",
+      "label": "en"
+     },
+     "39": {
+      "turn": 2,
+      "start": 91,
+      "end": 94,
+      "word": "lag",
+      "label": "en"
+     },
+     "70": {
+      "turn": 3,
+      "start": 53,
+      "end": 59,
+      "word": "Lag'in",
+      "label": "mix"
+     },
+     "81": {
+      "turn": 4,
+      "start": 0,
+      "end": 5,
+      "word": "Kerem",
+      "label": "ne"
+     },
+     "94": {
+      "turn": 4,
+      "start": 89,
+      "end": 92,
+      "word": "lag",
+      "label": "en"
+     },
+     "112": {
+      "turn": 5,
+      "start": 43,
+      "end": 51,
+      "word": "consumer",
+      "label": "en"
+     },
+     "113": {
+      "turn": 5,
+      "start": 52,
+      "end": 60,
+      "word": "instance",
+      "label": "en"
+     },
+     "126": {
+      "turn": 6,
+      "start": 33,
+      "end": 39,
+      "word": "sadece",
+      "label": "en"
+     },
+     "127": {
+      "turn": 6,
+      "start": 40,
+      "end": 46,
+      "word": "config",
+      "label": "en"
+     },
+     "128": {
+      "turn": 6,
+      "start": 47,
+      "end": 58,
+      "word": "değişikliği",
+      "label": "en"
+     },
+     "140": {
+      "turn": 7,
+      "start": 0,
+      "end": 6,
+      "word": "Config",
+      "label": "en"
+     },
+     "146": {
+      "turn": 7,
+      "start": 42,
+      "end": 48,
+      "word": "broker",
+      "label": "en"
+     },
+     "148": {
+      "turn": 7,
+      "start": 59,
+      "end": 66,
+      "word": "default",
+      "label": "en"
+     },
+     "162": {
+      "turn": 7,
+      "start": 163,
+      "end": 172,
+      "word": "partition",
+      "label": "en"
+     },
+     "166": {
+      "turn": 7,
+      "start": 194,
+      "end": 204,
+      "word": "throughput",
+      "label": "en"
+     },
+     "172": {
+      "turn": 7,
+      "start": 237,
+      "end": 240,
+      "word": "lag",
+      "label": "en"
+     },
+     "174": {
+      "turn": 8,
+      "start": 0,
+      "end": 5,
+      "word": "Kerem",
+      "label": "ne"
+     },
+     "181": {
+      "turn": 8,
+      "start": 51,
+      "end": 60,
+      "word": "partition",
+      "label": "en"
+     },
+     "201": {
+      "turn": 9,
+      "start": 0,
+      "end": 3,
+      "word": "Ece",
+      "label": "ne"
+     },
+     "210": {
+      "turn": 9,
+      "start": 55,
+      "end": 61,
+      "word": "metric",
+      "label": "en"
+     },
+     "216": {
+      "turn": 9,
+      "start": 98,
+      "end": 102,
+      "word": "root",
+      "label": "en"
+     },
+     "217": {
+      "turn": 9,
+      "start": 103,
+      "end": 108,
+      "word": "cause",
+      "label": "en"
+     },
+     "227": {
+      "turn": 9,
+      "start": 175,
+      "end": 184,
+      "word": "rebalance",
+      "label": "en"
+     },
+     "228": {
+      "turn": 9,
+      "start": 185,
+      "end": 190,
+      "word": "storm",
+      "label": "en"
+     },
+     "229": {
+      "turn": 9,
+      "start": 193,
+      "end": 201,
+      "word": "consumer",
+      "label": "en"
+     },
+     "230": {
+      "turn": 9,
+      "start": 202,
+      "end": 207,
+      "word": "group",
+      "label": "en"
+     },
+     "232": {
+      "turn": 9,
+      "start": 216,
+      "end": 225,
+      "word": "rebalance",
+      "label": "en"
+     },
+     "234": {
+      "turn": 9,
+      "start": 234,
+      "end": 242,
+      "word": "loglarda",
+      "label": "mix"
+     },
+     "238": {
+      "turn": 9,
+      "start": 266,
+      "end": 273,
+      "word": "produce",
+      "label": "en"
+     },
+     "240": {
+      "turn": 9,
+      "start": 284,
+      "end": 289,
+      "word": "batch",
+      "label": "en"
+     },
+     "241": {
+      "turn": 9,
+      "start": 290,
+      "end": 297,
+      "word": "size'ın",
+      "label": "mix"
+     },
+     "245": {
+      "turn": 10,
+      "start": 8,
+      "end": 17,
+      "word": "rebalance",
+      "label": "en"
+     },
+     "246": {
+      "turn": 10,
+      "start": 18,
+      "end": 23,
+      "word": "storm",
+      "label": "en"
+     },
+     "253": {
+      "turn": 11,
+      "start": 22,
+      "end": 29,
+      "word": "Session",
+      "label": "en"
+     },
+     "254": {
+      "turn": 11,
+      "start": 30,
+      "end": 37,
+      "word": "timeout",
+      "label": "en"
+     },
+     "257": {
+      "turn": 11,
+      "start": 49,
+      "end": 58,
+      "word": "heartbeat",
+      "label": "en"
+     },
+     "258": {
+      "turn": 11,
+      "start": 59,
+      "end": 69,
+      "word": "interval'i",
+      "label": "mix"
+     },
+     "269": {
+      "turn": 11,
+      "start": 138,
+      "end": 140,
+      "word": "GC",
+      "label": "abbr"
+     },
+     "270": {
+      "turn": 11,
+      "start": 141,
+      "end": 151,
+      "word": "pause'ları",
+      "label": "mix"
+     },
+     "271": {
+      "turn": 11,
+      "start": 152,
+      "end": 163,
+      "word": "heartbeat'i",
+      "label": "mix"
+     },
+     "273": {
+      "turn": 11,
+      "start": 178,
+      "end": 181,
+      "word": "JVM",
+      "label": "abbr"
+     },
+     "274": {
+      "turn": 11,
+      "start": 182,
+      "end": 188,
+      "word": "heap'i",
+      "label": "mix"
+     },
+     "289": {
+      "turn": 12,
+      "start": 26,
+      "end": 31,
+      "word": "Kerem",
+      "label": "ne"
+     },
+     "319": {
+      "turn": 13,
+      "start": 97,
+      "end": 103,
+      "word": "heap'i",
+      "label": "mix"
+     },
+     "324": {
+      "turn": 13,
+      "start": 125,
+      "end": 132,
+      "word": "session",
+      "label": "en"
+     },
+     "325": {
+      "turn": 13,
+      "start": 133,
+      "end": 142,
+      "word": "timeout'u",
+      "label": "mix"
+     },
+     "330": {
+      "turn": 13,
+      "start": 167,
+      "end": 173,
+      "word": "config",
+      "label": "en"
+     },
+     "331": {
+      "turn": 13,
+      "start": 174,
+      "end": 182,
+      "word": "deploy'u",
+      "label": "mix"
+     },
+     "334": {
+      "turn": 13,
+      "start": 199,
+      "end": 210,
+      "word": "rebalance'ı",
+      "label": "mix"
+     },
+     "342": {
+      "turn": 13,
+      "start": 261,
+      "end": 269,
+      "word": "Rollback",
+      "label": "en"
+     },
+     "356": {
+      "turn": 14,
+      "start": 75,
+      "end": 81,
+      "word": "deploy",
+      "label": "en"
+     },
+     "368": {
+      "turn": 15,
+      "start": 57,
+      "end": 67,
+      "word": "staging'de",
+      "label": "mix"
+     },
+     "373": {
+      "turn": 15,
+      "start": 98,
+      "end": 102,
+      "word": "PR'ı",
+      "label": "abbr"
+     },
+     "378": {
+      "turn": 15,
+      "start": 129,
+      "end": 135,
+      "word": "review",
+      "label": "en"
+     },
+     "391": {
+      "turn": 16,
+      "start": 55,
+      "end": 61,
+      "word": "hotfix",
+      "label": "en"
+     },
+     "403": {
+      "turn": 17,
+      "start": 12,
+      "end": 18,
+      "word": "hotfix",
+      "label": "en"
+     },
+     "405": {
+      "turn": 17,
+      "start": 27,
+      "end": 33,
+      "word": "config",
+      "label": "en"
+     },
+     "406": {
+      "turn": 17,
+      "start": 34,
+      "end": 40,
+      "word": "tuning",
+      "label": "en"
+     },
+     "412": {
+      "turn": 18,
+      "start": 8,
+      "end": 14,
+      "word": "config",
+      "label": "en"
+     },
+     "413": {
+      "turn": 18,
+      "start": 15,
+      "end": 21,
+      "word": "tuning",
+      "label": "en"
+     },
+     "416": {
+      "turn": 18,
+      "start": 36,
+      "end": 41,
+      "word": "Kerem",
+      "label": "ne"
+     },
+     "432": {
+      "turn": 19,
+      "start": 32,
+      "end": 36,
+      "word": "root",
+      "label": "en"
+     },
+     "433": {
+      "turn": 19,
+      "start": 37,
+      "end": 44,
+      "word": "cause'u",
+      "label": "mix"
+     },
+     "436": {
+      "turn": 19,
+      "start": 72,
+      "end": 81,
+      "word": "Partition",
+      "label": "en"
+     },
+     "442": {
+      "turn": 19,
+      "start": 113,
+      "end": 119,
+      "word": "change",
+      "label": "en"
+     },
+     "443": {
+      "turn": 19,
+      "start": 120,
+      "end": 127,
+      "word": "request",
+      "label": "en"
+     },
+     "453": {
+      "turn": 20,
+      "start": 31,
+      "end": 36,
+      "word": "Kerem",
+      "label": "ne"
+     },
+     "455": {
+      "turn": 20,
+      "start": 44,
+      "end": 48,
+      "word": "PR'ı",
+      "label": "abbr"
+     },
+     "458": {
+      "turn": 20,
+      "start": 62,
+      "end": 72,
+      "word": "staging'de",
+      "label": "mix"
+     },
+     "465": {
+      "turn": 20,
+      "start": 111,
+      "end": 114,
+      "word": "Ece",
+      "label": "ne"
+     }
+    },
+    "phrases": [],
+    "segmenter": "sent-v1",
+    "blind": {
+     "task": null,
+     "decision": null,
+     "todo_broad": null
+    },
+    "items": {},
+    "missing": null,
+    "naturalness": null
+   },
+   "_at": 1795953126293,
+   "protocol": "v4",
+   "lang": {
+    "8": "ne",
+    "9": "en",
+    "10": "en",
+    "17": "en",
+    "21": "en",
+    "30": "ne",
+    "38": "en",
+    "39": "en",
+    "70": "mix",
+    "81": "ne",
+    "94": "en",
+    "112": "en",
+    "113": "en",
+    "126": "en",
+    "127": "en",
+    "128": "en",
+    "140": "en",
+    "146": "en",
+    "148": "en",
+    "162": "en",
+    "166": "en",
+    "172": "en",
+    "174": "ne",
+    "181": "en",
+    "201": "ne",
+    "210": "en",
+    "216": "en",
+    "217": "en",
+    "227": "en",
+    "228": "en",
+    "229": "en",
+    "230": "en",
+    "232": "en",
+    "234": "mix",
+    "238": "en",
+    "240": "en",
+    "241": "mix",
+    "245": "en",
+    "246": "en",
+    "253": "en",
+    "254": "en",
+    "257": "en",
+    "258": "mix",
+    "269": "abbr",
+    "270": "mix",
+    "271": "mix",
+    "273": "abbr",
+    "274": "mix",
+    "289": "ne",
+    "319": "mix",
+    "324": "en",
+    "325": "mix",
+    "330": "en",
+    "331": "mix",
+    "334": "mix",
+    "342": "en",
+    "356": "en",
+    "368": "mix",
+    "373": "abbr",
+    "378": "en",
+    "391": "en",
+    "403": "en",
+    "405": "en",
+    "406": "en",
+    "412": "en",
+    "413": "en",
+    "416": "ne",
+    "432": "en",
+    "433": "mix",
+    "436": "en",
+    "442": "en",
+    "443": "en",
+    "453": "ne",
+    "455": "abbr",
+    "458": "mix",
+    "465": "ne"
+   },
+   "phrases": [],
+   "mode": "lang",
+   "locked": true,
+   "finished": true,
+   "verdict": {},
+   "typeOk": {},
+   "typeFix": {},
+   "secOk": {},
+   "loc": {},
+   "err": {},
+   "owner": {},
+   "time": {},
+   "secAlt": {},
+   "btask": null,
+   "bdec": null,
+   "todo": null,
+   "missing": null,
+   "spots": [],
+   "natural": {},
+   "ratedAtLock": false,
+   "started_at": 1795952862032,
+   "locked_at": 1795953126292,
+   "finished_at": 1795953126292,
+   "active_ms": 264192,
+   "active_ms_by_mode": {
+    "cat": 0,
+    "lang": 264192,
+    "step2": 0
+   },
+   "lock_backs": 0,
+   "base": 0
+  },
+  "d27r2": {
+   "key": "d27r2",
+   "pos": 27,
+   "seed_id": "4cba3d394bd73e8083891d4e1c0d86544895f81a",
+   "lang_layer": true,
+   "transcript_sha256": "6997986cf7038bd7d50f9bee1f54f1b0a06369b2ba5bf45358cbd351a553b88c",
+   "tokenizer": "tok-v1",
+   "segmenter": "sent-v1",
+   "page_version": "56eb0fcf2912",
+   "prompt_version": "c53c36817c12",
+   "manifest_sha256": "42cd50d0134ae399111415b0930ebde4e86eb2bcba5aa0c8eeeedf535ee78e73",
+   "status": "done",
+   "labels": {
+    "protocol": "v4",
+    "seed_id": "4cba3d394bd73e8083891d4e1c0d86544895f81a",
+    "annotator": "e2",
+    "read_locked": true,
+    "language": {
+     "3": {
+      "turn": 1,
+      "start": 28,
+      "end": 33,
+      "word": "fraud",
+      "label": "en"
+     },
+     "4": {
+      "turn": 1,
+      "start": 34,
+      "end": 43,
+      "word": "detection",
+      "label": "en"
+     },
+     "8": {
+      "turn": 1,
+      "start": 69,
+      "end": 78,
+      "word": "migration",
+      "label": "en"
+     },
+     "15": {
+      "turn": 1,
+      "start": 126,
+      "end": 133,
+      "word": "on-prem",
+      "label": "en"
+     },
+     "16": {
+      "turn": 1,
+      "start": 135,
+      "end": 140,
+      "word": "batch",
+      "label": "en"
+     },
+     "20": {
+      "turn": 1,
+      "start": 172,
+      "end": 183,
+      "word": "streaming'e",
+      "label": "mix"
+     },
+     "35": {
+      "turn": 2,
+      "start": 48,
+      "end": 53,
+      "word": "fraud",
+      "label": "en"
+     },
+     "45": {
+      "turn": 2,
+      "start": 124,
+      "end": 135,
+      "word": "requirement",
+      "label": "en"
+     },
+     "65": {
+      "turn": 3,
+      "start": 56,
+      "end": 60,
+      "word": "rule",
+      "label": "en"
+     },
+     "66": {
+      "turn": 3,
+      "start": 61,
+      "end": 70,
+      "word": "engine'de",
+      "label": "mix"
+     },
+     "70": {
+      "turn": 3,
+      "start": 85,
+      "end": 91,
+      "word": "manuel",
+      "label": "en"
+     },
+     "77": {
+      "turn": 3,
+      "start": 136,
+      "end": 140,
+      "word": "rule",
+      "label": "en"
+     },
+     "78": {
+      "turn": 3,
+      "start": 141,
+      "end": 149,
+      "word": "engine'e",
+      "label": "mix"
+     },
+     "83": {
+      "turn": 3,
+      "start": 181,
+      "end": 187,
+      "word": "engine",
+      "label": "en"
+     },
+     "93": {
+      "turn": 4,
+      "start": 40,
+      "end": 45,
+      "word": "fraud",
+      "label": "en"
+     },
+     "94": {
+      "turn": 4,
+      "start": 46,
+      "end": 53,
+      "word": "scoring",
+      "label": "en"
+     },
+     "96": {
+      "turn": 4,
+      "start": 65,
+      "end": 75,
+      "word": "latency'si",
+      "label": "mix"
+     },
+     "126": {
+      "turn": 5,
+      "start": 53,
+      "end": 58,
+      "word": "model",
+      "label": "en"
+     },
+     "127": {
+      "turn": 5,
+      "start": 59,
+      "end": 70,
+      "word": "inferencing",
+      "label": "en"
+     },
+     "149": {
+      "turn": 6,
+      "start": 40,
+      "end": 47,
+      "word": "feature",
+      "label": "en"
+     },
+     "150": {
+      "turn": 6,
+      "start": 48,
+      "end": 57,
+      "word": "store'dan",
+      "label": "mix"
+     },
+     "156": {
+      "turn": 6,
+      "start": 83,
+      "end": 91,
+      "word": "external",
+      "label": "en"
+     },
+     "157": {
+      "turn": 6,
+      "start": 92,
+      "end": 98,
+      "word": "bureau",
+      "label": "en"
+     },
+     "161": {
+      "turn": 6,
+      "start": 116,
+      "end": 129,
+      "word": "cache'lemeden",
+      "label": "mix"
+     },
+     "169": {
+      "turn": 7,
+      "start": 29,
+      "end": 39,
+      "word": "cache'leme",
+      "label": "mix"
+     },
+     "173": {
+      "turn": 7,
+      "start": 60,
+      "end": 64,
+      "word": "KVKK",
+      "label": "abbr"
+     },
+     "178": {
+      "turn": 7,
+      "start": 94,
+      "end": 106,
+      "word": "cache'lersek",
+      "label": "mix"
+     },
+     "213": {
+      "turn": 9,
+      "start": 26,
+      "end": 33,
+      "word": "cache'e",
+      "label": "mix"
+     },
+     "217": {
+      "turn": 9,
+      "start": 54,
+      "end": 63,
+      "word": "in-memory",
+      "label": "en"
+     },
+     "218": {
+      "turn": 9,
+      "start": 65,
+      "end": 70,
+      "word": "TTL'i",
+      "label": "abbr"
+     },
+     "222": {
+      "turn": 9,
+      "start": 88,
+      "end": 94,
+      "word": "anonim",
+      "label": "en"
+     },
+     "223": {
+      "turn": 9,
+      "start": 95,
+      "end": 106,
+      "word": "feature'lar",
+      "label": "mix"
+     },
+     "229": {
+      "turn": 9,
+      "start": 141,
+      "end": 151,
+      "word": "response'u",
+      "label": "mix"
+     },
+     "238": {
+      "turn": 10,
+      "start": 45,
+      "end": 53,
+      "word": "Security",
+      "label": "en"
+     },
+     "239": {
+      "turn": 10,
+      "start": 54,
+      "end": 60,
+      "word": "review",
+      "label": "en"
+     },
+     "241": {
+      "turn": 10,
+      "start": 69,
+      "end": 74,
+      "word": "cache",
+      "label": "ne"
+     },
+     "262": {
+      "turn": 12,
+      "start": 0,
+      "end": 6,
+      "word": "Elif'e",
+      "label": "ne"
+     },
+     "269": {
+      "turn": 12,
+      "start": 54,
+      "end": 61,
+      "word": "fraud'u",
+      "label": "mix"
+     },
+     "272": {
+      "turn": 12,
+      "start": 76,
+      "end": 85,
+      "word": "fraud'unu",
+      "label": "mix"
+     },
+     "277": {
+      "turn": 12,
+      "start": 117,
+      "end": 121,
+      "word": "rule",
+      "label": "en"
+     },
+     "278": {
+      "turn": 12,
+      "start": 122,
+      "end": 128,
+      "word": "engine",
+      "label": "en"
+     },
+     "280": {
+      "turn": 12,
+      "start": 132,
+      "end": 141,
+      "word": "streaming",
+      "label": "en"
+     },
+     "281": {
+      "turn": 12,
+      "start": 142,
+      "end": 152,
+      "word": "pipeline'ı",
+      "label": "mix"
+     },
+     "293": {
+      "turn": 13,
+      "start": 33,
+      "end": 43,
+      "word": "fraud'unda",
+      "label": "mix"
+     },
+     "307": {
+      "turn": 14,
+      "start": 6,
+      "end": 10,
+      "word": "Ebru",
+      "label": "ne"
+     },
+     "317": {
+      "turn": 14,
+      "start": 71,
+      "end": 83,
+      "word": "fraud'undaki",
+      "label": "mix"
+     },
+     "319": {
+      "turn": 14,
+      "start": 90,
+      "end": 98,
+      "word": "positive",
+      "label": "en"
+     },
+     "337": {
+      "turn": 15,
+      "start": 33,
+      "end": 40,
+      "word": "fraud'u",
+      "label": "mix"
+     },
+     "341": {
+      "turn": 15,
+      "start": 60,
+      "end": 67,
+      "word": "fraud'u",
+      "label": "mix"
+     },
+     "357": {
+      "turn": 16,
+      "start": 25,
+      "end": 29,
+      "word": "rule",
+      "label": "en"
+     },
+     "358": {
+      "turn": 16,
+      "start": 30,
+      "end": 36,
+      "word": "engine",
+      "label": "en"
+     },
+     "366": {
+      "turn": 16,
+      "start": 85,
+      "end": 95,
+      "word": "fraud'unda",
+      "label": "mix"
+     },
+     "373": {
+      "turn": 16,
+      "start": 135,
+      "end": 141,
+      "word": "engine",
+      "label": "en"
+     },
+     "377": {
+      "turn": 17,
+      "start": 8,
+      "end": 10,
+      "word": "BA",
+      "label": "abbr"
+     },
+     "380": {
+      "turn": 17,
+      "start": 22,
+      "end": 26,
+      "word": "rule",
+      "label": "en"
+     },
+     "381": {
+      "turn": 17,
+      "start": 27,
+      "end": 36,
+      "word": "inventory",
+      "label": "en"
+     },
+     "388": {
+      "turn": 17,
+      "start": 73,
+      "end": 81,
+      "word": "stateful",
+      "label": "en"
+     },
+     "391": {
+      "turn": 17,
+      "start": 93,
+      "end": 101,
+      "word": "external",
+      "label": "en"
+     },
+     "396": {
+      "turn": 17,
+      "start": 135,
+      "end": 141,
+      "word": "engine",
+      "label": "en"
+     },
+     "422": {
+      "turn": 19,
+      "start": 48,
+      "end": 53,
+      "word": "fraud",
+      "label": "en"
+     },
+     "429": {
+      "turn": 19,
+      "start": 90,
+      "end": 97,
+      "word": "scoring",
+      "label": "en"
+     },
+     "431": {
+      "turn": 19,
+      "start": 111,
+      "end": 120,
+      "word": "streaming",
+      "label": "en"
+     },
+     "432": {
+      "turn": 19,
+      "start": 121,
+      "end": 128,
+      "word": "scoring",
+      "label": "en"
+     },
+     "433": {
+      "turn": 19,
+      "start": 129,
+      "end": 139,
+      "word": "roadmap'te",
+      "label": "mix"
+     },
+     "438": {
+      "turn": 19,
+      "start": 170,
+      "end": 179,
+      "word": "streaming",
+      "label": "en"
+     },
+     "442": {
+      "turn": 19,
+      "start": 195,
+      "end": 201,
+      "word": "custom",
+      "label": "en"
+     },
+     "443": {
+      "turn": 19,
+      "start": 202,
+      "end": 213,
+      "word": "development",
+      "label": "en"
+     },
+     "449": {
+      "turn": 20,
+      "start": 0,
+      "end": 4,
+      "word": "Okan",
+      "label": "ne"
+     },
+     "476": {
+      "turn": 22,
+      "start": 42,
+      "end": 51,
+      "word": "streaming",
+      "label": "en"
+     },
+     "481": {
+      "turn": 22,
+      "start": 84,
+      "end": 93,
+      "word": "vendor'ın",
+      "label": "mix"
+     },
+     "482": {
+      "turn": 22,
+      "start": 94,
+      "end": 103,
+      "word": "batch'ini",
+      "label": "mix"
+     },
+     "485": {
+      "turn": 22,
+      "start": 116,
+      "end": 130,
+      "word": "near-real-time",
+      "label": "en"
+     },
+     "487": {
+      "turn": 22,
+      "start": 135,
+      "end": 145,
+      "word": "workaround",
+      "label": "en"
+     },
+     "490": {
+      "turn": 23,
+      "start": 0,
+      "end": 10,
+      "word": "Workaround",
+      "label": "en"
+     },
+     "498": {
+      "turn": 23,
+      "start": 56,
+      "end": 59,
+      "word": "PII",
+      "label": "abbr"
+     },
+     "501": {
+      "turn": 23,
+      "start": 71,
+      "end": 76,
+      "word": "audit",
+      "label": "en"
+     },
+     "502": {
+      "turn": 23,
+      "start": 77,
+      "end": 80,
+      "word": "log",
+      "label": "en"
+     },
+     "505": {
+      "turn": 23,
+      "start": 96,
+      "end": 105,
+      "word": "variant'ı",
+      "label": "mix"
+     },
+     "518": {
+      "turn": 24,
+      "start": 60,
+      "end": 64,
+      "word": "rule",
+      "label": "en"
+     },
+     "519": {
+      "turn": 24,
+      "start": 65,
+      "end": 74,
+      "word": "inventory",
+      "label": "en"
+     },
+     "521": {
+      "turn": 24,
+      "start": 78,
+      "end": 84,
+      "word": "vendor",
+      "label": "en"
+     },
+     "522": {
+      "turn": 24,
+      "start": 85,
+      "end": 94,
+      "word": "streaming",
+      "label": "en"
+     },
+     "530": {
+      "turn": 24,
+      "start": 140,
+      "end": 145,
+      "word": "Kerem",
+      "label": "ne"
+     },
+     "532": {
+      "turn": 24,
+      "start": 149,
+      "end": 153,
+      "word": "Ebru",
+      "label": "ne"
+     },
+     "533": {
+      "turn": 24,
+      "start": 154,
+      "end": 165,
+      "word": "inventory'i",
+      "label": "mix"
+     },
+     "535": {
+      "turn": 24,
+      "start": 176,
+      "end": 180,
+      "word": "Okan",
+      "label": "ne"
+     },
+     "536": {
+      "turn": 24,
+      "start": 181,
+      "end": 187,
+      "word": "vendor",
+      "label": "en"
+     },
+     "540": {
+      "turn": 24,
+      "start": 209,
+      "end": 216,
+      "word": "roadmap",
+      "label": "en"
+     },
+     "543": {
+      "turn": 24,
+      "start": 231,
+      "end": 236,
+      "word": "Deniz",
+      "label": "ne"
+     },
+     "558": {
+      "turn": 25,
+      "start": 7,
+      "end": 15,
+      "word": "security",
+      "label": "en"
+     },
+     "559": {
+      "turn": 25,
+      "start": 16,
+      "end": 24,
+      "word": "review'ı",
+      "label": "mix"
+     },
+     "588": {
+      "turn": 27,
+      "start": 63,
+      "end": 68,
+      "word": "Kerem",
+      "label": "ne"
+     },
+     "590": {
+      "turn": 27,
+      "start": 72,
+      "end": 76,
+      "word": "Ebru",
+      "label": "ne"
+     },
+     "593": {
+      "turn": 27,
+      "start": 93,
+      "end": 97,
+      "word": "Okan",
+      "label": "ne"
+     },
+     "595": {
+      "turn": 27,
+      "start": 105,
+      "end": 112,
+      "word": "roadmap",
+      "label": "en"
+     },
+     "597": {
+      "turn": 27,
+      "start": 121,
+      "end": 127,
+      "word": "Zeynep",
+      "label": "ne"
+     },
+     "599": {
+      "turn": 27,
+      "start": 131,
+      "end": 139,
+      "word": "security",
+      "label": "en"
+     }
+    },
+    "phrases": [],
+    "segmenter": "sent-v1",
+    "blind": {
+     "task": null,
+     "decision": null,
+     "todo_broad": null
+    },
+    "items": {},
+    "missing": null,
+    "naturalness": null
+   },
+   "_at": 1795953523377,
+   "protocol": "v4",
+   "lang": {
+    "3": "en",
+    "4": "en",
+    "8": "en",
+    "15": "en",
+    "16": "en",
+    "20": "mix",
+    "35": "en",
+    "45": "en",
+    "65": "en",
+    "66": "mix",
+    "70": "en",
+    "77": "en",
+    "78": "mix",
+    "83": "en",
+    "93": "en",
+    "94": "en",
+    "96": "mix",
+    "126": "en",
+    "127": "en",
+    "149": "en",
+    "150": "mix",
+    "156": "en",
+    "157": "en",
+    "161": "mix",
+    "169": "mix",
+    "173": "abbr",
+    "178": "mix",
+    "213": "mix",
+    "217": "en",
+    "218": "abbr",
+    "222": "en",
+    "223": "mix",
+    "229": "mix",
+    "238": "en",
+    "239": "en",
+    "241": "ne",
+    "262": "ne",
+    "269": "mix",
+    "272": "mix",
+    "277": "en",
+    "278": "en",
+    "280": "en",
+    "281": "mix",
+    "293": "mix",
+    "307": "ne",
+    "317": "mix",
+    "319": "en",
+    "337": "mix",
+    "341": "mix",
+    "357": "en",
+    "358": "en",
+    "366": "mix",
+    "373": "en",
+    "377": "abbr",
+    "380": "en",
+    "381": "en",
+    "388": "en",
+    "391": "en",
+    "396": "en",
+    "422": "en",
+    "429": "en",
+    "431": "en",
+    "432": "en",
+    "433": "mix",
+    "438": "en",
+    "442": "en",
+    "443": "en",
+    "449": "ne",
+    "476": "en",
+    "481": "mix",
+    "482": "mix",
+    "485": "en",
+    "487": "en",
+    "490": "en",
+    "498": "abbr",
+    "501": "en",
+    "502": "en",
+    "505": "mix",
+    "518": "en",
+    "519": "en",
+    "521": "en",
+    "522": "en",
+    "530": "ne",
+    "532": "ne",
+    "533": "mix",
+    "535": "ne",
+    "536": "en",
+    "540": "en",
+    "543": "ne",
+    "558": "en",
+    "559": "mix",
+    "588": "ne",
+    "590": "ne",
+    "593": "ne",
+    "595": "en",
+    "597": "ne",
+    "599": "en"
+   },
+   "phrases": [],
+   "mode": "lang",
+   "locked": true,
+   "finished": true,
+   "verdict": {},
+   "typeOk": {},
+   "typeFix": {},
+   "secOk": {},
+   "loc": {},
+   "err": {},
+   "owner": {},
+   "time": {},
+   "secAlt": {},
+   "btask": null,
+   "bdec": null,
+   "todo": null,
+   "missing": null,
+   "spots": [],
+   "natural": {},
+   "ratedAtLock": false,
+   "started_at": 1795953126783,
+   "locked_at": 1795953523375,
+   "finished_at": 1795953523375,
+   "active_ms": 396524,
+   "active_ms_by_mode": {
+    "cat": 0,
+    "lang": 396524,
+    "step2": 0
+   },
+   "lock_backs": 0,
+   "base": 0
+  },
+  "d5r2": {
+   "key": "d5r2",
+   "pos": 5,
+   "seed_id": "502dc68022a77b5b77483f90d8d3f3173bdd1968",
+   "lang_layer": true,
+   "transcript_sha256": "d52d67062fb1c59791a893f916cddaced5741a6dd8350df95f5e839c75f4b5db",
+   "tokenizer": "tok-v1",
+   "segmenter": "sent-v1",
+   "page_version": "56eb0fcf2912",
+   "prompt_version": "c53c36817c12",
+   "manifest_sha256": "42cd50d0134ae399111415b0930ebde4e86eb2bcba5aa0c8eeeedf535ee78e73",
+   "status": "done",
+   "labels": {
+    "protocol": "v4",
+    "seed_id": "502dc68022a77b5b77483f90d8d3f3173bdd1968",
+    "annotator": "e2",
+    "read_locked": true,
+    "language": {
+     "5": {
+      "turn": 1,
+      "start": 47,
+      "end": 54,
+      "word": "payment",
+      "label": "en"
+     },
+     "6": {
+      "turn": 1,
+      "start": 55,
+      "end": 62,
+      "word": "service",
+      "label": "en"
+     },
+     "12": {
+      "turn": 1,
+      "start": 103,
+      "end": 112,
+      "word": "sprint'te",
+      "label": "mix"
+     },
+     "26": {
+      "turn": 2,
+      "start": 0,
+      "end": 5,
+      "word": "Deniz",
+      "label": "ne"
+     },
+     "35": {
+      "turn": 3,
+      "start": 0,
+      "end": 4,
+      "word": "Mert",
+      "label": "ne"
+     },
+     "38": {
+      "turn": 3,
+      "start": 25,
+      "end": 36,
+      "word": "README'deki",
+      "label": "mix"
+     },
+     "44": {
+      "turn": 3,
+      "start": 64,
+      "end": 71,
+      "word": "Payment",
+      "label": "en"
+     },
+     "45": {
+      "turn": 3,
+      "start": 72,
+      "end": 78,
+      "word": "flow'a",
+      "label": "mix"
+     },
+     "55": {
+      "turn": 4,
+      "start": 8,
+      "end": 17,
+      "word": "README'yi",
+      "label": "mix"
+     },
+     "64": {
+      "turn": 4,
+      "start": 71,
+      "end": 79,
+      "word": "maintain",
+      "label": "en"
+     },
+     "76": {
+      "turn": 5,
+      "start": 35,
+      "end": 42,
+      "word": "prod'da",
+      "label": "mix"
+     },
+     "77": {
+      "turn": 5,
+      "start": 43,
+      "end": 51,
+      "word": "incident",
+      "label": "en"
+     },
+     "80": {
+      "turn": 5,
+      "start": 67,
+      "end": 76,
+      "word": "runbook'a",
+      "label": "mix"
+     },
+     "82": {
+      "turn": 5,
+      "start": 88,
+      "end": 98,
+      "word": "runbook'ta",
+      "label": "mix"
+     },
+     "83": {
+      "turn": 5,
+      "start": 99,
+      "end": 106,
+      "word": "payment",
+      "label": "en"
+     },
+     "84": {
+      "turn": 5,
+      "start": 107,
+      "end": 114,
+      "word": "service",
+      "label": "en"
+     },
+     "91": {
+      "turn": 5,
+      "start": 147,
+      "end": 154,
+      "word": "Contact",
+      "label": "en"
+     },
+     "92": {
+      "turn": 5,
+      "start": 155,
+      "end": 162,
+      "word": "backend",
+      "label": "en"
+     },
+     "93": {
+      "turn": 5,
+      "start": 163,
+      "end": 167,
+      "word": "team",
+      "label": "en"
+     },
+     "98": {
+      "turn": 6,
+      "start": 0,
+      "end": 3,
+      "word": "Ece",
+      "label": "ne"
+     },
+     "105": {
+      "turn": 7,
+      "start": 28,
+      "end": 36,
+      "word": "rollback",
+      "label": "en"
+     },
+     "109": {
+      "turn": 7,
+      "start": 65,
+      "end": 77,
+      "word": "migration'ın",
+      "label": "mix"
+     },
+     "117": {
+      "turn": 7,
+      "start": 123,
+      "end": 131,
+      "word": "downtime",
+      "label": "en"
+     },
+     "137": {
+      "turn": 8,
+      "start": 99,
+      "end": 109,
+      "word": "compliance",
+      "label": "en"
+     },
+     "141": {
+      "turn": 8,
+      "start": 132,
+      "end": 139,
+      "word": "PCI-DSS",
+      "label": "abbr"
+     },
+     "142": {
+      "turn": 8,
+      "start": 140,
+      "end": 150,
+      "word": "audit'inde",
+      "label": "mix"
+     },
+     "143": {
+      "turn": 8,
+      "start": 151,
+      "end": 161,
+      "word": "cardholder",
+      "label": "en"
+     },
+     "144": {
+      "turn": 8,
+      "start": 162,
+      "end": 166,
+      "word": "data",
+      "label": "en"
+     },
+     "145": {
+      "turn": 8,
+      "start": 167,
+      "end": 175,
+      "word": "flow'unu",
+      "label": "mix"
+     },
+     "151": {
+      "turn": 9,
+      "start": 0,
+      "end": 6,
+      "word": "Kaan'a",
+      "label": "ne"
+     },
+     "154": {
+      "turn": 9,
+      "start": 27,
+      "end": 39,
+      "word": "tokenization",
+      "label": "en"
+     },
+     "159": {
+      "turn": 9,
+      "start": 69,
+      "end": 78,
+      "word": "logladığı",
+      "label": "mix"
+     },
+     "163": {
+      "turn": 9,
+      "start": 96,
+      "end": 104,
+      "word": "security",
+      "label": "en"
+     },
+     "164": {
+      "turn": 9,
+      "start": 105,
+      "end": 114,
+      "word": "review'da",
+      "label": "mix"
+     },
+     "188": {
+      "turn": 11,
+      "start": 48,
+      "end": 52,
+      "word": "case",
+      "label": "en"
+     },
+     "190": {
+      "turn": 11,
+      "start": 62,
+      "end": 69,
+      "word": "payment",
+      "label": "en"
+     },
+     "191": {
+      "turn": 11,
+      "start": 70,
+      "end": 80,
+      "word": "service'in",
+      "label": "mix"
+     },
+     "192": {
+      "turn": 11,
+      "start": 81,
+      "end": 87,
+      "word": "refund",
+      "label": "en"
+     },
+     "196": {
+      "turn": 11,
+      "start": 109,
+      "end": 115,
+      "word": "Mert'e",
+      "label": "ne"
+     },
+     "201": {
+      "turn": 11,
+      "start": 137,
+      "end": 141,
+      "word": "Mert",
+      "label": "ne"
+     },
+     "210": {
+      "turn": 12,
+      "start": 0,
+      "end": 5,
+      "word": "Burak",
+      "label": "ne"
+     },
+     "250": {
+      "turn": 13,
+      "start": 92,
+      "end": 102,
+      "word": "README'den",
+      "label": "mix"
+     },
+     "261": {
+      "turn": 14,
+      "start": 72,
+      "end": 79,
+      "word": "Reverse",
+      "label": "en"
+     },
+     "262": {
+      "turn": 14,
+      "start": 80,
+      "end": 91,
+      "word": "engineering",
+      "label": "en"
+     },
+     "271": {
+      "turn": 15,
+      "start": 28,
+      "end": 36,
+      "word": "Log'lara",
+      "label": "mix"
+     },
+     "273": {
+      "turn": 15,
+      "start": 46,
+      "end": 55,
+      "word": "tracing'e",
+      "label": "mix"
+     },
+     "276": {
+      "turn": 15,
+      "start": 68,
+      "end": 76,
+      "word": "business",
+      "label": "en"
+     },
+     "277": {
+      "turn": 15,
+      "start": 77,
+      "end": 84,
+      "word": "logic'i",
+      "label": "mix"
+     },
+     "282": {
+      "turn": 16,
+      "start": 19,
+      "end": 21,
+      "word": "PM",
+      "label": "abbr"
+     },
+     "285": {
+      "turn": 16,
+      "start": 36,
+      "end": 40,
+      "word": "Onur",
+      "label": "ne"
+     },
+     "287": {
+      "turn": 16,
+      "start": 46,
+      "end": 53,
+      "word": "payment",
+      "label": "en"
+     },
+     "288": {
+      "turn": 16,
+      "start": 54,
+      "end": 61,
+      "word": "gateway",
+      "label": "en"
+     },
+     "305": {
+      "turn": 17,
+      "start": 77,
+      "end": 80,
+      "word": "API",
+      "label": "abbr"
+     },
+     "306": {
+      "turn": 17,
+      "start": 81,
+      "end": 91,
+      "word": "contract'ı",
+      "label": "mix"
+     },
+     "309": {
+      "turn": 17,
+      "start": 108,
+      "end": 116,
+      "word": "internal",
+      "label": "en"
+     },
+     "326": {
+      "turn": 19,
+      "start": 0,
+      "end": 4,
+      "word": "Mert",
+      "label": "ne"
+     },
+     "339": {
+      "turn": 19,
+      "start": 92,
+      "end": 100,
+      "word": "sequence",
+      "label": "en"
+     },
+     "350": {
+      "turn": 21,
+      "start": 0,
+      "end": 8,
+      "word": "Sequence",
+      "label": "en"
+     },
+     "355": {
+      "turn": 21,
+      "start": 35,
+      "end": 39,
+      "word": "Data",
+      "label": "en"
+     },
+     "356": {
+      "turn": 21,
+      "start": 40,
+      "end": 44,
+      "word": "flow",
+      "label": "en"
+     },
+     "360": {
+      "turn": 21,
+      "start": 70,
+      "end": 76,
+      "word": "PAN'ın",
+      "label": "abbr"
+     },
+     "368": {
+      "turn": 22,
+      "start": 17,
+      "end": 24,
+      "word": "Payment",
+      "label": "en"
+     },
+     "369": {
+      "turn": 22,
+      "start": 25,
+      "end": 32,
+      "word": "service",
+      "label": "en"
+     },
+     "372": {
+      "turn": 22,
+      "start": 42,
+      "end": 48,
+      "word": "threat",
+      "label": "en"
+     },
+     "408": {
+      "turn": 25,
+      "start": 0,
+      "end": 3,
+      "word": "Ece",
+      "label": "ne"
+     },
+     "457": {
+      "turn": 28,
+      "start": 93,
+      "end": 101,
+      "word": "sprint'i",
+      "label": "mix"
+     },
+     "458": {
+      "turn": 28,
+      "start": 103,
+      "end": 110,
+      "word": "Mert'in",
+      "label": "ne"
+     },
+     "469": {
+      "turn": 29,
+      "start": 10,
+      "end": 18,
+      "word": "security",
+      "label": "en"
+     },
+     "470": {
+      "turn": 29,
+      "start": 19,
+      "end": 28,
+      "word": "item'ları",
+      "label": "mix"
+     },
+     "474": {
+      "turn": 29,
+      "start": 45,
+      "end": 50,
+      "word": "Audit",
+      "label": "en"
+     },
+     "476": {
+      "turn": 30,
+      "start": 0,
+      "end": 7,
+      "word": "Runbook",
+      "label": "en"
+     },
+     "478": {
+      "turn": 30,
+      "start": 11,
+      "end": 19,
+      "word": "rollback",
+      "label": "en"
+     },
+     "524": {
+      "turn": 34,
+      "start": 7,
+      "end": 15,
+      "word": "sequence",
+      "label": "en"
+     },
+     "538": {
+      "turn": 35,
+      "start": 27,
+      "end": 31,
+      "word": "Onur",
+      "label": "ne"
+     },
+     "542": {
+      "turn": 35,
+      "start": 63,
+      "end": 67,
+      "word": "Kaan",
+      "label": "ne"
+     },
+     "544": {
+      "turn": 35,
+      "start": 71,
+      "end": 76,
+      "word": "Selin",
+      "label": "ne"
+     },
+     "545": {
+      "turn": 35,
+      "start": 77,
+      "end": 85,
+      "word": "security",
+      "label": "en"
+     },
+     "550": {
+      "turn": 35,
+      "start": 122,
+      "end": 125,
+      "word": "Ece",
+      "label": "ne"
+     },
+     "551": {
+      "turn": 35,
+      "start": 126,
+      "end": 133,
+      "word": "runbook",
+      "label": "en"
+     },
+     "560": {
+      "turn": 35,
+      "start": 202,
+      "end": 206,
+      "word": "Mert",
+      "label": "ne"
+     },
+     "575": {
+      "turn": 37,
+      "start": 8,
+      "end": 14,
+      "word": "sprint",
+      "label": "en"
+     },
+     "589": {
+      "turn": 38,
+      "start": 9,
+      "end": 14,
+      "word": "audit",
+      "label": "en"
+     },
+     "591": {
+      "turn": 38,
+      "start": 18,
+      "end": 26,
+      "word": "incident",
+      "label": "en"
+     }
+    },
+    "phrases": [],
+    "segmenter": "sent-v1",
+    "blind": {
+     "task": null,
+     "decision": null,
+     "todo_broad": null
+    },
+    "items": {},
+    "missing": null,
+    "naturalness": null
+   },
+   "_at": 1795952201568,
+   "protocol": "v4",
+   "lang": {
+    "5": "en",
+    "6": "en",
+    "12": "mix",
+    "26": "ne",
+    "35": "ne",
+    "38": "mix",
+    "44": "en",
+    "45": "mix",
+    "55": "mix",
+    "64": "en",
+    "76": "mix",
+    "77": "en",
+    "80": "mix",
+    "82": "mix",
+    "83": "en",
+    "84": "en",
+    "91": "en",
+    "92": "en",
+    "93": "en",
+    "98": "ne",
+    "105": "en",
+    "109": "mix",
+    "117": "en",
+    "137": "en",
+    "141": "abbr",
+    "142": "mix",
+    "143": "en",
+    "144": "en",
+    "145": "mix",
+    "151": "ne",
+    "154": "en",
+    "159": "mix",
+    "163": "en",
+    "164": "mix",
+    "188": "en",
+    "190": "en",
+    "191": "mix",
+    "192": "en",
+    "196": "ne",
+    "201": "ne",
+    "210": "ne",
+    "250": "mix",
+    "261": "en",
+    "262": "en",
+    "271": "mix",
+    "273": "mix",
+    "276": "en",
+    "277": "mix",
+    "282": "abbr",
+    "285": "ne",
+    "287": "en",
+    "288": "en",
+    "305": "abbr",
+    "306": "mix",
+    "309": "en",
+    "326": "ne",
+    "339": "en",
+    "350": "en",
+    "355": "en",
+    "356": "en",
+    "360": "abbr",
+    "368": "en",
+    "369": "en",
+    "372": "en",
+    "408": "ne",
+    "457": "mix",
+    "458": "ne",
+    "469": "en",
+    "470": "mix",
+    "474": "en",
+    "476": "en",
+    "478": "en",
+    "524": "en",
+    "538": "ne",
+    "542": "ne",
+    "544": "ne",
+    "545": "en",
+    "550": "ne",
+    "551": "en",
+    "560": "ne",
+    "575": "en",
+    "589": "en",
+    "591": "en"
+   },
+   "phrases": [],
+   "mode": "lang",
+   "locked": true,
+   "finished": true,
+   "verdict": {},
+   "typeOk": {},
+   "typeFix": {},
+   "secOk": {},
+   "loc": {},
+   "err": {},
+   "owner": {},
+   "time": {},
+   "secAlt": {},
+   "btask": null,
+   "bdec": null,
+   "todo": null,
+   "missing": null,
+   "spots": [],
+   "natural": {},
+   "ratedAtLock": false,
+   "started_at": 1795951268844,
+   "locked_at": 1795952201566,
+   "finished_at": 1795952201566,
+   "active_ms": 815318,
+   "active_ms_by_mode": {
+    "cat": 0,
+    "lang": 815318,
+    "step2": 0
+   },
+   "lock_backs": 0,
+   "base": 0
+  },
+  "d9r2": {
+   "key": "d9r2",
+   "pos": 9,
+   "seed_id": "c0808f7a294298073ec9716dc7bf36d5f6592e14",
+   "lang_layer": true,
+   "transcript_sha256": "a7da17e40d74200fb91d579e60f877ec75b6d8587d5d3bd81ae0fb80a9e8c2cf",
+   "tokenizer": "tok-v1",
+   "segmenter": "sent-v1",
+   "page_version": "56eb0fcf2912",
+   "prompt_version": "c53c36817c12",
+   "manifest_sha256": "42cd50d0134ae399111415b0930ebde4e86eb2bcba5aa0c8eeeedf535ee78e73",
+   "status": "done",
+   "labels": {
+    "protocol": "v4",
+    "seed_id": "c0808f7a294298073ec9716dc7bf36d5f6592e14",
+    "annotator": "e2",
+    "read_locked": true,
+    "language": {
+     "1": {
+      "turn": 1,
+      "start": 12,
+      "end": 18,
+      "word": "sprint",
+      "label": "en"
+     },
+     "2": {
+      "turn": 1,
+      "start": 19,
+      "end": 29,
+      "word": "planning'e",
+      "label": "mix"
+     },
+     "8": {
+      "turn": 1,
+      "start": 69,
+      "end": 79,
+      "word": "compliance",
+      "label": "en"
+     },
+     "9": {
+      "turn": 1,
+      "start": 80,
+      "end": 91,
+      "word": "requirement",
+      "label": "en"
+     },
+     "11": {
+      "turn": 1,
+      "start": 98,
+      "end": 101,
+      "word": "SSO",
+      "label": "abbr"
+     },
+     "15": {
+      "turn": 1,
+      "start": 125,
+      "end": 130,
+      "word": "Kasım",
+      "label": "ne"
+     },
+     "19": {
+      "turn": 1,
+      "start": 151,
+      "end": 158,
+      "word": "sign-on",
+      "label": "en"
+     },
+     "24": {
+      "turn": 1,
+      "start": 181,
+      "end": 189,
+      "word": "sprint'e",
+      "label": "mix"
+     },
+     "27": {
+      "turn": 2,
+      "start": 0,
+      "end": 5,
+      "word": "Deniz",
+      "label": "ne"
+     },
+     "30": {
+      "turn": 2,
+      "start": 19,
+      "end": 24,
+      "word": "Kasım",
+      "label": "ne"
+     },
+     "33": {
+      "turn": 2,
+      "start": 38,
+      "end": 44,
+      "word": "SSO'yu",
+      "label": "abbr"
+     },
+     "38": {
+      "turn": 2,
+      "start": 78,
+      "end": 82,
+      "word": "auth",
+      "label": "en"
+     },
+     "41": {
+      "turn": 2,
+      "start": 102,
+      "end": 108,
+      "word": "custom",
+      "label": "en"
+     },
+     "42": {
+      "turn": 2,
+      "start": 110,
+      "end": 115,
+      "word": "token",
+      "label": "en"
+     },
+     "46": {
+      "turn": 2,
+      "start": 140,
+      "end": 143,
+      "word": "SSO",
+      "label": "abbr"
+     },
+     "48": {
+      "turn": 2,
+      "start": 151,
+      "end": 159,
+      "word": "identity",
+      "label": "en"
+     },
+     "49": {
+      "turn": 2,
+      "start": 160,
+      "end": 168,
+      "word": "provider",
+      "label": "en"
+     },
+     "52": {
+      "turn": 2,
+      "start": 190,
+      "end": 194,
+      "word": "SAML",
+      "label": "abbr"
+     },
+     "54": {
+      "turn": 2,
+      "start": 199,
+      "end": 203,
+      "word": "OIDC",
+      "label": "abbr"
+     },
+     "57": {
+      "turn": 3,
+      "start": 0,
+      "end": 4,
+      "word": "OIDC",
+      "label": "abbr"
+     },
+     "60": {
+      "turn": 3,
+      "start": 23,
+      "end": 27,
+      "word": "OIDC",
+      "label": "abbr"
+     },
+     "63": {
+      "turn": 3,
+      "start": 40,
+      "end": 44,
+      "word": "Okta",
+      "label": "ne"
+     },
+     "66": {
+      "turn": 4,
+      "start": 0,
+      "end": 4,
+      "word": "Okta",
+      "label": "ne"
+     },
+     "70": {
+      "turn": 4,
+      "start": 21,
+      "end": 25,
+      "word": "user",
+      "label": "en"
+     },
+     "76": {
+      "turn": 4,
+      "start": 64,
+      "end": 71,
+      "word": "migrate",
+      "label": "en"
+     },
+     "79": {
+      "turn": 4,
+      "start": 88,
+      "end": 100,
+      "word": "hash'lerimiz",
+      "label": "mix"
+     },
+     "88": {
+      "turn": 5,
+      "start": 0,
+      "end": 4,
+      "word": "Ebru",
+      "label": "ne"
+     },
+     "96": {
+      "turn": 5,
+      "start": 42,
+      "end": 53,
+      "word": "migration'ı",
+      "label": "mix"
+     },
+     "99": {
+      "turn": 5,
+      "start": 64,
+      "end": 74,
+      "word": "fintech'te",
+      "label": "mix"
+     },
+     "118": {
+      "turn": 6,
+      "start": 75,
+      "end": 80,
+      "word": "Kasım",
+      "label": "ne"
+     },
+     "121": {
+      "turn": 6,
+      "start": 95,
+      "end": 100,
+      "word": "Kasım",
+      "label": "ne"
+     },
+     "127": {
+      "turn": 6,
+      "start": 134,
+      "end": 144,
+      "word": "roadmap'te",
+      "label": "mix"
+     },
+     "133": {
+      "turn": 6,
+      "start": 168,
+      "end": 175,
+      "word": "feature",
+      "label": "en"
+     },
+     "135": {
+      "turn": 6,
+      "start": 181,
+      "end": 188,
+      "word": "Payment",
+      "label": "en"
+     },
+     "136": {
+      "turn": 6,
+      "start": 189,
+      "end": 194,
+      "word": "retry",
+      "label": "en"
+     },
+     "137": {
+      "turn": 6,
+      "start": 196,
+      "end": 199,
+      "word": "KYC",
+      "label": "abbr"
+     },
+     "138": {
+      "turn": 6,
+      "start": 200,
+      "end": 207,
+      "word": "webhook",
+      "label": "en"
+     },
+     "141": {
+      "turn": 6,
+      "start": 217,
+      "end": 226,
+      "word": "dashboard",
+      "label": "en"
+     },
+     "142": {
+      "turn": 7,
+      "start": 0,
+      "end": 4,
+      "word": "Mert",
+      "label": "ne"
+     },
+     "145": {
+      "turn": 7,
+      "start": 14,
+      "end": 23,
+      "word": "roadmap'i",
+      "label": "mix"
+     },
+     "152": {
+      "turn": 7,
+      "start": 64,
+      "end": 67,
+      "word": "SSO",
+      "label": "abbr"
+     },
+     "158": {
+      "turn": 8,
+      "start": 4,
+      "end": 13,
+      "word": "roadmap'i",
+      "label": "mix"
+     },
+     "164": {
+      "turn": 8,
+      "start": 58,
+      "end": 64,
+      "word": "SSO'yu",
+      "label": "abbr"
+     },
+     "168": {
+      "turn": 8,
+      "start": 82,
+      "end": 92,
+      "word": "compliance",
+      "label": "en"
+     },
+     "169": {
+      "turn": 8,
+      "start": 93,
+      "end": 98,
+      "word": "audit",
+      "label": "en"
+     },
+     "174": {
+      "turn": 9,
+      "start": 16,
+      "end": 26,
+      "word": "compliance",
+      "label": "en"
+     },
+     "180": {
+      "turn": 9,
+      "start": 79,
+      "end": 85,
+      "word": "single",
+      "label": "en"
+     },
+     "181": {
+      "turn": 9,
+      "start": 86,
+      "end": 93,
+      "word": "sign-on",
+      "label": "en"
+     },
+     "187": {
+      "turn": 9,
+      "start": 131,
+      "end": 134,
+      "word": "MFA",
+      "label": "abbr"
+     },
+     "190": {
+      "turn": 9,
+      "start": 148,
+      "end": 151,
+      "word": "SSO",
+      "label": "abbr"
+     },
+     "197": {
+      "turn": 9,
+      "start": 193,
+      "end": 196,
+      "word": "MFA",
+      "label": "abbr"
+     },
+     "199": {
+      "turn": 10,
+      "start": 0,
+      "end": 5,
+      "word": "Selin",
+      "label": "ne"
+     },
+     "207": {
+      "turn": 10,
+      "start": 54,
+      "end": 57,
+      "word": "SSO",
+      "label": "abbr"
+     },
+     "217": {
+      "turn": 11,
+      "start": 59,
+      "end": 67,
+      "word": "identity",
+      "label": "en"
+     },
+     "218": {
+      "turn": 11,
+      "start": 68,
+      "end": 76,
+      "word": "provider",
+      "label": "en"
+     },
+     "227": {
+      "turn": 11,
+      "start": 144,
+      "end": 147,
+      "word": "IdP",
+      "label": "abbr"
+     },
+     "235": {
+      "turn": 11,
+      "start": 189,
+      "end": 197,
+      "word": "IdP'mizi",
+      "label": "abbr"
+     },
+     "236": {
+      "turn": 11,
+      "start": 198,
+      "end": 201,
+      "word": "MFA",
+      "label": "abbr"
+     },
+     "248": {
+      "turn": 12,
+      "start": 35,
+      "end": 39,
+      "word": "auth",
+      "label": "en"
+     },
+     "250": {
+      "turn": 12,
+      "start": 52,
+      "end": 56,
+      "word": "TOTP",
+      "label": "abbr"
+     },
+     "253": {
+      "turn": 12,
+      "start": 71,
+      "end": 86,
+      "word": "migration'ından",
+      "label": "mix"
+     },
+     "268": {
+      "turn": 13,
+      "start": 28,
+      "end": 32,
+      "word": "auth",
+      "label": "en"
+     },
+     "278": {
+      "turn": 13,
+      "start": 87,
+      "end": 91,
+      "word": "TOTP",
+      "label": "abbr"
+     },
+     "293": {
+      "turn": 14,
+      "start": 43,
+      "end": 52,
+      "word": "sprint'te",
+      "label": "abbr"
+     },
+     "306": {
+      "turn": 15,
+      "start": 52,
+      "end": 61,
+      "word": "sprint'te",
+      "label": "mix"
+     },
+     "307": {
+      "turn": 15,
+      "start": 62,
+      "end": 66,
+      "word": "auth",
+      "label": "en"
+     },
+     "312": {
+      "turn": 15,
+      "start": 105,
+      "end": 110,
+      "word": "login",
+      "label": "en"
+     },
+     "313": {
+      "turn": 15,
+      "start": 111,
+      "end": 117,
+      "word": "flow'u",
+      "label": "mix"
+     },
+     "315": {
+      "turn": 15,
+      "start": 127,
+      "end": 137,
+      "word": "Regression",
+      "label": "en"
+     },
+     "326": {
+      "turn": 15,
+      "start": 198,
+      "end": 202,
+      "word": "OIDC",
+      "label": "abbr"
+     },
+     "327": {
+      "turn": 15,
+      "start": 203,
+      "end": 216,
+      "word": "provider'ları",
+      "label": "mix"
+     },
+     "329": {
+      "turn": 15,
+      "start": 234,
+      "end": 243,
+      "word": "migration",
+      "label": "en"
+     },
+     "332": {
+      "turn": 16,
+      "start": 0,
+      "end": 5,
+      "word": "Spike",
+      "label": "en"
+     },
+     "335": {
+      "turn": 16,
+      "start": 20,
+      "end": 25,
+      "word": "spike",
+      "label": "en"
+     },
+     "337": {
+      "turn": 16,
+      "start": 34,
+      "end": 40,
+      "word": "sprint",
+      "label": "en"
+     },
+     "351": {
+      "turn": 17,
+      "start": 59,
+      "end": 62,
+      "word": "IdP",
+      "label": "abbr"
+     },
+     "352": {
+      "turn": 17,
+      "start": 65,
+      "end": 69,
+      "word": "TOTP",
+      "label": "abbr"
+     },
+     "355": {
+      "turn": 17,
+      "start": 80,
+      "end": 88,
+      "word": "provider",
+      "label": "en"
+     },
+     "363": {
+      "turn": 18,
+      "start": 6,
+      "end": 13,
+      "word": "spike'a",
+      "label": "mix"
+     },
+     "367": {
+      "turn": 18,
+      "start": 37,
+      "end": 40,
+      "word": "MFA",
+      "label": "abbr"
+     },
+     "383": {
+      "turn": 19,
+      "start": 34,
+      "end": 43,
+      "word": "sprint'te",
+      "label": "mix"
+     },
+     "384": {
+      "turn": 19,
+      "start": 44,
+      "end": 47,
+      "word": "SSO",
+      "label": "abbr"
+     },
+     "390": {
+      "turn": 19,
+      "start": 84,
+      "end": 89,
+      "word": "spike",
+      "label": "en"
+     },
+     "392": {
+      "turn": 19,
+      "start": 99,
+      "end": 104,
+      "word": "Selin",
+      "label": "ne"
+     },
+     "393": {
+      "turn": 19,
+      "start": 105,
+      "end": 115,
+      "word": "compliance",
+      "label": "en"
+     },
+     "396": {
+      "turn": 19,
+      "start": 138,
+      "end": 142,
+      "word": "Mert",
+      "label": "ne"
+     },
+     "397": {
+      "turn": 19,
+      "start": 144,
+      "end": 155,
+      "word": "roadmap'ten",
+      "label": "mix"
+     },
+     "399": {
+      "turn": 19,
+      "start": 160,
+      "end": 169,
+      "word": "feature'ı",
+      "label": "mix"
+     },
+     "401": {
+      "turn": 19,
+      "start": 181,
+      "end": 189,
+      "word": "sprint'e",
+      "label": "mix"
+     },
+     "404": {
+      "turn": 21,
+      "start": 0,
+      "end": 11,
+      "word": "Dashboard'u",
+      "label": "mix"
+     },
+     "405": {
+      "turn": 21,
+      "start": 13,
+      "end": 20,
+      "word": "Payment",
+      "label": "en"
+     },
+     "406": {
+      "turn": 21,
+      "start": 21,
+      "end": 26,
+      "word": "retry",
+      "label": "en"
+     },
+     "408": {
+      "turn": 21,
+      "start": 30,
+      "end": 33,
+      "word": "KYC",
+      "label": "abbr"
+     },
+     "409": {
+      "turn": 21,
+      "start": 34,
+      "end": 41,
+      "word": "webhook",
+      "label": "en"
+     },
+     "415": {
+      "turn": 22,
+      "start": 29,
+      "end": 38,
+      "word": "dashboard",
+      "label": "en"
+     },
+     "424": {
+      "turn": 23,
+      "start": 24,
+      "end": 29,
+      "word": "spike",
+      "label": "en"
+     },
+     "437": {
+      "turn": 23,
+      "start": 104,
+      "end": 110,
+      "word": "sprint",
+      "label": "en"
+     },
+     "449": {
+      "turn": 24,
+      "start": 49,
+      "end": 52,
+      "word": "IdP",
+      "label": "abbr"
+     },
+     "450": {
+      "turn": 24,
+      "start": 55,
+      "end": 58,
+      "word": "MFA",
+      "label": "abbr"
+     },
+     "456": {
+      "turn": 25,
+      "start": 15,
+      "end": 20,
+      "word": "spike",
+      "label": "en"
+     },
+     "459": {
+      "turn": 25,
+      "start": 38,
+      "end": 42,
+      "word": "auth",
+      "label": "en"
+     },
+     "467": {
+      "turn": 25,
+      "start": 92,
+      "end": 100,
+      "word": "refactor",
+      "label": "en"
+     },
+     "474": {
+      "turn": 26,
+      "start": 15,
+      "end": 20,
+      "word": "spike",
+      "label": "en"
+     },
+     "475": {
+      "turn": 26,
+      "start": 21,
+      "end": 29,
+      "word": "task'ını",
+      "label": "mix"
+     },
+     "477": {
+      "turn": 26,
+      "start": 40,
+      "end": 44,
+      "word": "PR'ı",
+      "label": "abbr"
+     },
+     "480": {
+      "turn": 26,
+      "start": 56,
+      "end": 62,
+      "word": "review",
+      "label": "en"
+     },
+     "487": {
+      "turn": 27,
+      "start": 47,
+      "end": 52,
+      "word": "spike",
+      "label": "en"
+     },
+     "488": {
+      "turn": 27,
+      "start": 54,
+      "end": 59,
+      "word": "Selin",
+      "label": "ne"
+     },
+     "489": {
+      "turn": 27,
+      "start": 60,
+      "end": 70,
+      "word": "compliance",
+      "label": "en"
+     },
+     "494": {
+      "turn": 27,
+      "start": 107,
+      "end": 111,
+      "word": "Mert",
+      "label": "ne"
+     },
+     "495": {
+      "turn": 27,
+      "start": 112,
+      "end": 119,
+      "word": "roadmap",
+      "label": "en"
+     }
+    },
+    "phrases": [],
+    "segmenter": "sent-v1",
+    "blind": {
+     "task": null,
+     "decision": null,
+     "todo_broad": null
+    },
+    "items": {},
+    "missing": null,
+    "naturalness": null
+   },
+   "_at": 1795952596439,
+   "protocol": "v4",
+   "lang": {
+    "1": "en",
+    "2": "mix",
+    "8": "en",
+    "9": "en",
+    "11": "abbr",
+    "15": "ne",
+    "19": "en",
+    "24": "mix",
+    "27": "ne",
+    "30": "ne",
+    "33": "abbr",
+    "38": "en",
+    "41": "en",
+    "42": "en",
+    "46": "abbr",
+    "48": "en",
+    "49": "en",
+    "52": "abbr",
+    "54": "abbr",
+    "57": "abbr",
+    "60": "abbr",
+    "63": "ne",
+    "66": "ne",
+    "70": "en",
+    "76": "en",
+    "79": "mix",
+    "88": "ne",
+    "96": "mix",
+    "99": "mix",
+    "118": "ne",
+    "121": "ne",
+    "127": "mix",
+    "133": "en",
+    "135": "en",
+    "136": "en",
+    "137": "abbr",
+    "138": "en",
+    "141": "en",
+    "142": "ne",
+    "145": "mix",
+    "152": "abbr",
+    "158": "mix",
+    "164": "abbr",
+    "168": "en",
+    "169": "en",
+    "174": "en",
+    "180": "en",
+    "181": "en",
+    "187": "abbr",
+    "190": "abbr",
+    "197": "abbr",
+    "199": "ne",
+    "207": "abbr",
+    "217": "en",
+    "218": "en",
+    "227": "abbr",
+    "235": "abbr",
+    "236": "abbr",
+    "248": "en",
+    "250": "abbr",
+    "253": "mix",
+    "268": "en",
+    "278": "abbr",
+    "293": "abbr",
+    "306": "mix",
+    "307": "en",
+    "312": "en",
+    "313": "mix",
+    "315": "en",
+    "326": "abbr",
+    "327": "mix",
+    "329": "en",
+    "332": "en",
+    "335": "en",
+    "337": "en",
+    "351": "abbr",
+    "352": "abbr",
+    "355": "en",
+    "363": "mix",
+    "367": "abbr",
+    "383": "mix",
+    "384": "abbr",
+    "390": "en",
+    "392": "ne",
+    "393": "en",
+    "396": "ne",
+    "397": "mix",
+    "399": "mix",
+    "401": "mix",
+    "404": "mix",
+    "405": "en",
+    "406": "en",
+    "408": "abbr",
+    "409": "en",
+    "415": "en",
+    "424": "en",
+    "437": "en",
+    "449": "abbr",
+    "450": "abbr",
+    "456": "en",
+    "459": "en",
+    "467": "en",
+    "474": "en",
+    "475": "mix",
+    "477": "abbr",
+    "480": "en",
+    "487": "en",
+    "488": "ne",
+    "489": "en",
+    "494": "ne",
+    "495": "en"
+   },
+   "phrases": [],
+   "mode": "lang",
+   "locked": true,
+   "finished": true,
+   "verdict": {},
+   "typeOk": {},
+   "typeFix": {},
+   "secOk": {},
+   "loc": {},
+   "err": {},
+   "owner": {},
+   "time": {},
+   "secAlt": {},
+   "btask": null,
+   "bdec": null,
+   "todo": null,
+   "missing": null,
+   "spots": [],
+   "natural": {},
+   "ratedAtLock": false,
+   "started_at": 1795952202048,
+   "locked_at": 1795952596437,
+   "finished_at": 1795952596437,
+   "active_ms": 360828,
+   "active_ms_by_mode": {
+    "cat": 0,
+    "lang": 360828,
+    "step2": 0
+   },
+   "lock_backs": 0,
+   "base": 0
+  }
+ },
+ "skipped_protocol": []
+}

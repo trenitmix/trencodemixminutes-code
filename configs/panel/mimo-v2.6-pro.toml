@@ -1,0 +1,57 @@
+# Panel model: Xiaomi, XiaomiMiMo/MiMo-V2.6-Pro-RL, licence mit (Hugging Face model card). Same
+# rules as configs/llm.toml: every parameter the pinned provider's endpoint supports is pinned below
+# or listed in [not_sent]. Model, provider and supported parameters from the OpenRouter catalog
+# (2026-10-16).
+base_url_env = "TEACHER_BASE_URL"
+api_key_env = "TEACHER_API_KEY"
+endpoint = "/v1/chat/completions"
+model = "xiaomi/mimo-v2.6-pro-20260921"
+
+[provider]
+only = ["deepinfra"]
+allow_fallbacks = false
+require_parameters = true
+quantizations = ["fp8"]
+data_collection = "allow"  # only synthetic data is sent
+
+[run]
+concurrency = 16
+max_retries = 4
+retry_initial_s = 1.0
+retry_max_s = 30.0
+timeout_s = 600
+
+[not_sent]
+include_reasoning = "reasoning is disabled in every call (reasoning.enabled = false)"
+logit_bias = "no token is favoured or banned"
+response_format = "free text; the answer is parsed (trenitmix.eval.panel.parse), as the teacher's; JSON mode is off"
+stop = "the model stops by itself; a cut is detected from usage, not from a stop string"
+structured_outputs = "free text; the answer is parsed, as the teacher's"
+tool_choice = "no tool use"
+tools = "no tool use"
+
+# Judges answer at temperature 0 with a pinned seed; reasoning off, as the teacher. The other
+# sampling values are the API's neutral settings. max_tokens is the completion's whole budget.
+[calls.blind]
+temperature = 0.0
+top_p = 1.0
+top_k = 0
+min_p = 0.0
+frequency_penalty = 0.0
+presence_penalty = 0.0
+repetition_penalty = 1.0
+max_tokens = 8192
+seed = 42
+reasoning = { enabled = false }
+
+[calls.verify]
+temperature = 0.0
+top_p = 1.0
+top_k = 0
+min_p = 0.0
+frequency_penalty = 0.0
+presence_penalty = 0.0
+repetition_penalty = 1.0
+max_tokens = 8192
+seed = 42
+reasoning = { enabled = false }

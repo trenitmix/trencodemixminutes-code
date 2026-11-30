@@ -1,0 +1,38 @@
+# Data: pipeline stage outputs on disk (data/seeds/, data/raw/, ...) and the external gold sets
+# (W18, TurEngMix, UD BUTR), which are not redistributed. The pseudonymised human labels
+# (data/annotation/labels_raw_v1/, data/annotation/labels_raw_lang_v1/) cannot be regenerated and
+# are kept, with the labelling page they were given on (data/annotation/packets_v1/page/), which
+# the estimator reads.
+/data/*
+!/data/annotation/
+/data/annotation/*
+!/data/annotation/labels_raw_v1/
+!/data/annotation/labels_raw_lang_v1/
+!/data/annotation/packets_v1/
+/data/annotation/packets_v1/*
+!/data/annotation/packets_v1/page/
+
+# LLM call logs (logs/llm/) and run logs
+logs/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+*.egg-info/
+build/
+dist/
+
+# Tool caches
+.pytest_cache/
+.ruff_cache/
+
+# API keys
+.env
+
+# Local tool settings
+.claude/
+
+# Can et al. 2008 Turkish stopword list: not redistributed (its copyright status could not be
+# verified); README says how to rebuild it from the paper, MANIFEST.json holds its sha256.
+src/trenitmix/codemix/data/tr_stopwords_can2008.txt

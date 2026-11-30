@@ -1,0 +1,38 @@
+{
+ "source": "data/probe/det_t0/transcript.jsonl",
+ "cards": {
+  "36df2b7aae210d06049acfe9464c5d3b5d319a47": {
+   "repeats": 3,
+   "distinct": 3,
+   "within": 0.021276571639985798,
+   "temperature": 0.0
+  },
+  "4f0c711de71a223f8eec2e89f290f9fc00a7df73": {
+   "repeats": 3,
+   "distinct": 3,
+   "within": 0.015084342961230797,
+   "temperature": 0.0
+  },
+  "5900d690e82dce5828fd32c97a3f17a20f816a53": {
+   "repeats": 3,
+   "distinct": 3,
+   "within": 0.021799245432117236,
+   "temperature": 0.0
+  },
+  "903d9a72bc298b4042c9b73f37904cd2b5fed78f": {
+   "repeats": 3,
+   "distinct": 3,
+   "within": 0.02663142932419149,
+   "temperature": 0.0
+  }
+ },
+ "n_cards": 4,
+ "requests": 12,
+ "distinct_outputs": 12,
+ "temperature": 0.0,
+ "problems": 0,
+ "all_identical_cards": 0,
+ "within_mean": 0.02119789733938133,
+ "within_min": 0.015084342961230797,
+ "within_max": 0.02663142932419149
+}

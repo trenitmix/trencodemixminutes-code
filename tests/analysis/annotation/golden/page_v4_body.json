@@ -1,0 +1,332 @@
+{
+ "key": "p24c83826",
+ "pos": 0,
+ "seed_id": "24c838263bb4c410e9d7ba50add66c99b20500df",
+ "lang_layer": false,
+ "transcript_sha256": "cc0ce939a13a116932964d42b8146890de55c1a8cff2516c01e09f5e8271b4fc",
+ "tokenizer": "tok-v1",
+ "segmenter": "sent-v1",
+ "status": "done",
+ "labels": {
+  "protocol": "v4",
+  "seed_id": "24c838263bb4c410e9d7ba50add66c99b20500df",
+  "annotator": "Ayşe",
+  "read_locked": true,
+  "language": {},
+  "phrases": [],
+  "segmenter": "sent-v1",
+  "blind": {
+   "task": "no",
+   "decision": "no",
+   "todo_broad": "no"
+  },
+  "items": {
+   "summary/0": {
+    "section": "summary",
+    "support": "supported",
+    "loc": "cited",
+    "section_ok": null,
+    "type_ok": null,
+    "type_correct": null,
+    "owner": null,
+    "time": null,
+    "err": null,
+    "section_alt": null,
+    "complete": true
+   },
+   "summary/1": {
+    "section": "summary",
+    "support": "partial",
+    "loc": "adj",
+    "section_ok": null,
+    "type_ok": null,
+    "type_correct": null,
+    "owner": null,
+    "time": null,
+    "err": "fabricated",
+    "section_alt": null,
+    "complete": true
+   },
+   "summary/2": {
+    "section": "summary",
+    "support": "unsupported",
+    "loc": null,
+    "section_ok": null,
+    "type_ok": null,
+    "type_correct": null,
+    "owner": null,
+    "time": null,
+    "err": "detail",
+    "section_alt": null,
+    "complete": true
+   },
+   "summary/3": {
+    "section": "summary",
+    "support": "cannot_judge",
+    "loc": null,
+    "section_ok": null,
+    "type_ok": null,
+    "type_correct": null,
+    "owner": null,
+    "time": null,
+    "err": null,
+    "section_alt": null,
+    "complete": true
+   },
+   "decisions/0": {
+    "section": "decisions",
+    "support": "supported",
+    "loc": "else",
+    "section_ok": true,
+    "type_ok": null,
+    "type_correct": null,
+    "owner": null,
+    "time": null,
+    "err": null,
+    "section_alt": null,
+    "complete": true
+   },
+   "decisions/1": {
+    "section": "decisions",
+    "support": "supported",
+    "loc": "cited",
+    "section_ok": false,
+    "type_ok": null,
+    "type_correct": null,
+    "owner": null,
+    "time": null,
+    "err": null,
+    "section_alt": "follow_ups",
+    "complete": true
+   },
+   "decisions/2": {
+    "section": "decisions",
+    "support": "cannot_judge",
+    "loc": null,
+    "section_ok": true,
+    "type_ok": null,
+    "type_correct": null,
+    "owner": null,
+    "time": null,
+    "err": null,
+    "section_alt": null,
+    "complete": true
+   },
+   "actions/0": {
+    "section": "actions",
+    "support": "supported",
+    "loc": "cited",
+    "section_ok": true,
+    "type_ok": false,
+    "type_correct": "not_a_commitment",
+    "owner": "wrong",
+    "time": "ok",
+    "err": null,
+    "section_alt": null,
+    "complete": true
+   },
+   "actions/1": {
+    "section": "actions",
+    "support": "partial",
+    "loc": "cited",
+    "section_ok": true,
+    "type_ok": true,
+    "type_correct": null,
+    "owner": "ok",
+    "time": "none",
+    "err": "detail",
+    "section_alt": null,
+    "complete": true
+   },
+   "follow_ups/0": {
+    "section": "follow_ups",
+    "support": "supported",
+    "loc": "adj",
+    "section_ok": true,
+    "type_ok": null,
+    "type_correct": null,
+    "owner": null,
+    "time": null,
+    "err": null,
+    "section_alt": null,
+    "complete": true
+   },
+   "follow_ups/1": {
+    "section": "follow_ups",
+    "support": "unsupported",
+    "loc": null,
+    "section_ok": true,
+    "type_ok": null,
+    "type_correct": null,
+    "owner": null,
+    "time": null,
+    "err": "overgen",
+    "section_alt": null,
+    "complete": true
+   },
+   "open_questions/0": {
+    "section": "open_questions",
+    "support": "supported",
+    "loc": "cited",
+    "section_ok": true,
+    "type_ok": null,
+    "type_correct": null,
+    "owner": null,
+    "time": null,
+    "err": null,
+    "section_alt": null,
+    "complete": true
+   },
+   "risks/0": {
+    "section": "risks",
+    "support": "supported",
+    "loc": "cited",
+    "section_ok": true,
+    "type_ok": null,
+    "type_correct": null,
+    "owner": null,
+    "time": null,
+    "err": null,
+    "section_alt": null,
+    "complete": true
+   },
+   "risks/1": {
+    "section": "risks",
+    "support": "supported",
+    "loc": "cited",
+    "section_ok": true,
+    "type_ok": null,
+    "type_correct": null,
+    "owner": null,
+    "time": null,
+    "err": null,
+    "section_alt": null,
+    "complete": true
+   },
+   "risks/2": {
+    "section": "risks",
+    "support": "supported",
+    "loc": "cited",
+    "section_ok": true,
+    "type_ok": null,
+    "type_correct": null,
+    "owner": null,
+    "time": null,
+    "err": null,
+    "section_alt": null,
+    "complete": true
+   }
+  },
+  "missing": {
+   "any": true,
+   "spots": [
+    {
+     "turn": 5,
+     "cat": "task"
+    },
+    {
+     "turn": 9,
+     "cat": "decision"
+    }
+   ]
+  },
+  "naturalness": {
+   "conversation": 4,
+   "terms": 3,
+   "accept": 4
+  }
+ },
+ "protocol": "v4",
+ "lang": {},
+ "phrases": [],
+ "mode": "cat",
+ "locked": true,
+ "finished": true,
+ "verdict": {
+  "summary/0": "supported",
+  "summary/1": "partial",
+  "summary/2": "unsupported",
+  "summary/3": "cannot_judge",
+  "decisions/0": "supported",
+  "decisions/1": "supported",
+  "decisions/2": "cannot_judge",
+  "actions/0": "supported",
+  "actions/1": "partial",
+  "follow_ups/0": "supported",
+  "follow_ups/1": "unsupported",
+  "open_questions/0": "supported",
+  "risks/0": "supported",
+  "risks/1": "supported",
+  "risks/2": "supported"
+ },
+ "typeOk": {
+  "actions/0": false,
+  "actions/1": true
+ },
+ "typeFix": {
+  "actions/0": "not_a_commitment"
+ },
+ "secOk": {
+  "decisions/0": true,
+  "decisions/1": false,
+  "decisions/2": true,
+  "actions/0": true,
+  "actions/1": true,
+  "follow_ups/0": true,
+  "follow_ups/1": true,
+  "open_questions/0": true,
+  "risks/0": true,
+  "risks/1": true,
+  "risks/2": true
+ },
+ "loc": {
+  "summary/0": "cited",
+  "summary/1": "adj",
+  "decisions/0": "else",
+  "decisions/1": "cited",
+  "actions/0": "cited",
+  "actions/1": "cited",
+  "follow_ups/0": "adj",
+  "open_questions/0": "cited",
+  "risks/0": "cited",
+  "risks/1": "cited",
+  "risks/2": "cited"
+ },
+ "err": {
+  "summary/1": "fabricated",
+  "summary/2": "detail",
+  "actions/1": "detail",
+  "follow_ups/1": "overgen"
+ },
+ "owner": {
+  "actions/0": "wrong",
+  "actions/1": "ok"
+ },
+ "time": {
+  "actions/0": "ok"
+ },
+ "secAlt": {
+  "decisions/1": "follow_ups"
+ },
+ "btask": "no",
+ "bdec": "no",
+ "todo": "no",
+ "missing": "yes",
+ "spots": [
+  {
+   "turn": 5,
+   "cat": "task"
+  },
+  {
+   "turn": 9,
+   "cat": "decision"
+  }
+ ],
+ "natural": {
+  "conversation": 4,
+  "terms": 3,
+  "accept": 4
+ },
+ "ratedAtLock": true,
+ "lock_backs": 0
+}

@@ -1,0 +1,30 @@
+Aşağıda bir IT toplantısının transkripti (numaralı konuşma sıraları, JSON) ve bu toplantı
+için yazılmış bir tutanağın maddeleri var. Her maddenin kimliği ("id"), bölümü ("section"),
+varsa türü ("type"), metni ("text") ve dayandığı kanıtlar ("evidence": sıra numarası ve
+alıntı) verilmiş. Aksiyonlarda "owner" işin sahibi, "time" zamanıdır.
+
+Her maddeyi tek tek değerlendir:
+
+1. "support": Kanıt sıraları, her birinin bir önceki ve bir sonraki sırasıyla birlikte,
+   maddeyi destekliyor mu?
+   - "supported": maddenin her iddiası bu sıralarda var.
+   - "partial": iddiaların bir kısmı var, bir kısmı yok ya da abartılmış.
+   - "unsupported": bu sıralar maddeyi desteklemiyor.
+   - "cannot_judge": karar verilemiyor.
+   Aksiyonlarda sahip, iş ve varsa zaman da birer iddiadır. Atamada ("assignment") sahip
+   işi kabul etmeli ya da itiraz etmemelidir; sonraki sıralarda reddettiyse madde
+   desteklenmez. Açık sorularda ("open_questions"): soru bu sıralarda soruluyor VE toplantıda
+   cevapsız ya da çözümsüz kalıyorsa "supported".
+2. "elsewhere": "support" "partial" ya da "unsupported" ise ve madde transkriptin başka
+   sıralarında destekleniyorsa o sıraların numaraları; değilse []. "supported" ve
+   "cannot_judge" için [].
+3. "type_ok": Maddenin "type" alanı varsa, aşağıdaki tanımlara göre doğru mu: true ya da
+   false. "type" alanı olmayan maddelerde null.
+
+Yalnız şu JSON'u döndür; JSON dışında hiçbir şey yazma, kod bloğu işareti kullanma. Her madde
+için tam bir öğe olsun:
+
+{"items": [{"id": "...", "support": "...", "elsewhere": [], "type_ok": null}]}
+
+TANIMLAR
+$tanimlar

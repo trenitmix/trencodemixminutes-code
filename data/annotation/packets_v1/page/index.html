@@ -1,0 +1,1589 @@
+<title>Tutanak Etiket Masası</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&family=Fraunces:opsz,wght@9..144,600&display=swap">
+<style>
+/* Layout: a working desk. Header with the two-step rail, then the transcript as the main
+   sheet; a narrow ledger on the right lists what has been marked. Step 2 splits the sheet. */
+:root {
+  --bg: #f2f3f0; --sheet: #ffffff; --ink: #1a1f1d; --muted: #59625e; --line: #d5d9d3;
+  --accent: #0b6e5a; --accent-ink: #ffffff; --focus: #e3f0eb; --warn: #a2401f;
+  --c1: #d55e00; --c2: #e69f00; --c3: #a88f00; --c4: #009e73; --c5: #56b4e9; --c6: #0072b2; --c7: #cc79a7;
+  --l-en: #d6e8fa; --l-mix: #d6e8fa; --l-ne: #e7e7e1; --l-abbr: #f6e7b8; --l-phrase: #e4dcf3; --l-mixb: #2f6fb0;
+  --ui: "IBM Plex Sans", "Segoe UI", system-ui, sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+  --display: "Fraunces", Georgia, "Times New Roman", serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #121615; --sheet: #1b2120; --ink: #e8ece9; --muted: #9ba6a1; --line: #323d39;
+  --accent: #4fc7a4; --accent-ink: #0d1312; --focus: #20302b; --warn: #e48b6c;
+  --c1: #ff7a2e; --c2: #ffbb33; --c3: #e3cf4a; --c4: #33c493; --c5: #79c6f0; --c6: #4ea3e6; --c7: #e29ac3;
+  --l-en: #1d3a55; --l-mix: #1d3a55; --l-ne: #33362f; --l-abbr: #4d4119; --l-phrase: #382f52; --l-mixb: #7fb6ea;
+  color-scheme: dark; } }
+:root[data-theme="dark"] {
+  --bg: #121615; --sheet: #1b2120; --ink: #e8ece9; --muted: #9ba6a1; --line: #323d39;
+  --accent: #4fc7a4; --accent-ink: #0d1312; --focus: #20302b; --warn: #e48b6c;
+  --c1: #ff7a2e; --c2: #ffbb33; --c3: #e3cf4a; --c4: #33c493; --c5: #79c6f0; --c6: #4ea3e6; --c7: #e29ac3;
+  --l-en: #1d3a55; --l-mix: #1d3a55; --l-ne: #33362f; --l-abbr: #4d4119; --l-phrase: #382f52; --l-mixb: #7fb6ea;
+  color-scheme: dark; }
+body { background: var(--bg); color: var(--ink); font: 15px/1.55 var(--ui); -webkit-font-smoothing: antialiased; }
+.wrap { max-width: 1880px; margin: 0 auto; padding-block: 18px 40px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 14px; }
+header { display: flex; flex-wrap: wrap; gap: 12px 24px; align-items: baseline; justify-content: space-between; }
+h1 { font: 600 1.45rem/1.2 var(--display); margin: 0; text-wrap: balance; }
+.proto { font: 500 .72rem var(--mono); letter-spacing: .08em; text-transform: uppercase; color: var(--warn);
+  border: 1px solid var(--warn); border-radius: 3px; padding: 2px 6px; }
+.rail { display: flex; gap: 6px; flex-wrap: wrap; }
+.step { font: 500 .85rem var(--ui); padding: 6px 12px; border-radius: 4px; border: 1px solid var(--line); color: var(--muted); background: var(--sheet); }
+.step.on { border-color: var(--accent); color: var(--ink); box-shadow: inset 0 -2px 0 var(--accent); }
+.step.done { color: var(--accent); }
+.hint { color: var(--muted); font-size: .88rem; margin: 0; max-width: 78ch; }
+kbd { font: 500 .78rem var(--mono); border: 1px solid var(--line); border-bottom-width: 2px; border-radius: 3px; padding: 0 5px; background: var(--sheet); }
+.top { display: grid; grid-template-columns: minmax(0, 1fr) minmax(280px, 380px); gap: 14px; align-items: start; }
+.top > .ledger { max-height: calc(36vh + 48px); overflow-y: auto; }
+.desk { display: grid; gap: 14px; align-items: start; }
+.wide .turn { grid-template-columns: 2.6em minmax(0, 1fr); }
+.wide .turn > div:last-child { display: grid; grid-template-columns: 9.5em minmax(0, 1fr); gap: 12px; }
+.wide .who { padding-top: 3px; }
+.wide .txt { max-width: 120ch; }
+.desk.two { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+@media (max-width: 900px) { .top, .desk, .desk.two { grid-template-columns: minmax(0, 1fr); } .wide .turn > div:last-child { display: block; } }
+[hidden] { display: none !important; }
+.stack { display: grid; gap: 10px; }
+.band { display: grid; gap: 10px; padding: 10px 14px 12px; }
+.bandhead { display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: center; justify-content: space-between; }
+.bandhead h2 { margin: 0; }
+.bandbody { max-height: 36vh; overflow-y: auto; resize: vertical; display: grid; gap: 12px; padding-right: 4px; }
+.band.folded .bandbody { display: none; }
+#band2 .bandbody { max-height: 24vh; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 290px), 1fr)); gap: 10px; align-items: start; }
+.fold { font: 600 .78rem var(--ui); background: none; border: 1px solid var(--line); border-radius: 4px; color: var(--muted); cursor: pointer; padding: 4px 8px; }
+.side { position: sticky; top: env(safe-area-inset-top, 0px); max-height: 80vh; overflow-y: auto; }
+.pop .sep { border-top: 1px solid var(--line); margin: 4px 0 2px; font: 600 .7rem var(--ui); letter-spacing: .07em; text-transform: uppercase; color: var(--muted); padding: 4px 6px 0; }
+.howto { border: 1px solid var(--line); border-radius: 5px; padding: 8px 10px; background: var(--bg); font-size: .82rem; display: flex; flex-wrap: wrap; gap: 4px 20px; align-items: baseline; }
+.howto b { flex-basis: 100%; }
+.howto kbd { justify-self: start; }
+.howto b { font-size: .74rem; letter-spacing: .07em; text-transform: uppercase; color: var(--muted); }
+.howto div { display: flex; gap: 6px; align-items: baseline; }
+.ghead { font: 600 .74rem var(--ui); letter-spacing: .07em; text-transform: uppercase; color: var(--muted); margin: 4px 0 0; }
+.flow { font-size: .82rem; margin: 0; padding-left: 1.2em; display: grid; gap: 3px; }
+.card { border-left: 4px solid var(--cc); padding: 6px 8px 7px 10px; border-radius: 0 4px 4px 0; background: color-mix(in srgb, var(--cc) 7%, var(--sheet)); font-size: .84rem; display: grid; gap: 4px; }
+.card.hot { box-shadow: 0 0 0 2px var(--cc); }
+.card .t { font-weight: 600; display: flex; gap: 6px; align-items: baseline; }
+.card .ok, .card .no { display: grid; grid-template-columns: 1.1em minmax(0, 1fr); gap: 4px; }
+.card .ok::before { content: "✓"; color: var(--c4); font-weight: 700; }
+.card .no::before { content: "✗"; color: var(--c1); font-weight: 700; }
+.card .ex { font-style: italic; }
+.card mark { background: color-mix(in srgb, var(--cc) 35%, transparent); color: inherit; font-style: normal; font-weight: 600; border-radius: 2px; padding: 0 2px; }
+.card .to { color: var(--muted); }
+.card details summary { cursor: pointer; color: var(--muted); font-size: .76rem; }
+.card details p { margin: 4px 0 0; font: .76rem/1.45 var(--mono); white-space: pre-wrap; }
+.pending { font: 600 .68rem var(--ui); color: var(--warn); }
+.pop .hintline { font-size: .74rem; color: var(--muted); padding-left: 30px; margin-top: -3px; }
+.sheet { background: var(--sheet); border: 1px solid var(--line); border-radius: 6px; padding: 14px 16px; min-width: 0; }
+.scroll { max-height: 78vh; overflow-y: auto; }
+.turn { display: grid; grid-template-columns: 2.6em minmax(0, 1fr); gap: 10px; padding: 8px 6px; border-radius: 4px; }
+.turn + .turn { border-top: 1px solid color-mix(in srgb, var(--line) 55%, transparent); }
+.turn .no { font: 500 .8rem var(--mono); color: var(--muted); text-align: right; padding-top: 2px; font-variant-numeric: tabular-nums; }
+.who { font-weight: 600; font-size: .85rem; }
+.who span { font-weight: 400; color: var(--muted); }
+.txt { user-select: none; -webkit-user-select: none; font-size: 16.5px; line-height: 1.85; max-width: 78ch; }
+.w { cursor: pointer; border-radius: 3px; padding: 0 1px; }
+.w:hover { outline: 1px dashed var(--muted); }
+.w.l-en { background: var(--l-en); } .w.l-mix { background: var(--l-mix); outline: 1.5px dashed var(--l-mixb); outline-offset: -1px; }
+.w.l-ne { background: var(--l-ne); font-style: italic; } .w.l-abbr { background: var(--l-abbr); letter-spacing: .04em; }
+.w.l-phrase { background: var(--l-phrase); }
+.chip { display: inline-block; font: 700 .64rem/1 var(--mono); color: var(--sheet); background: var(--cc); border-radius: 3px; padding: 2px 3px; margin-right: 2px; vertical-align: .55em; user-select: none; }
+.w.sel { outline: 2px solid var(--accent); background: color-mix(in srgb, var(--accent) 18%, transparent); }
+.turn.ev { background: var(--focus); } .turn.near { background: color-mix(in srgb, var(--focus) 45%, transparent); }
+.turn.pick { cursor: crosshair; } .turn.pick:hover { outline: 1px solid var(--accent); }
+.turn.else { box-shadow: inset 3px 0 0 var(--c4); }
+.turn.spot { box-shadow: inset 4px 0 0 var(--c1); }
+#spots { display: grid; gap: 2px; }
+.ledger h2, .sheet h2 { font: 600 .78rem var(--ui); letter-spacing: .07em; text-transform: uppercase; color: var(--muted); margin: 0 0 8px; }
+.unit { display: grid; grid-template-columns: 10px minmax(0, 1fr) auto; gap: 8px; align-items: start; padding: 6px 0; border-top: 1px solid var(--line); font-size: .86rem; }
+.dot { width: 10px; height: 10px; border-radius: 50%; margin-top: 5px; }
+.unit .q { color: var(--muted); }
+.x { border: 0; background: none; color: var(--muted); cursor: pointer; font-size: 1rem; line-height: 1; }
+.legend { display: flex; flex-wrap: wrap; gap: 6px 10px; font-size: .8rem; color: var(--muted); }
+.sw { display: inline-block; width: 12px; height: 12px; border-radius: 2px; vertical-align: -2px; margin-right: 4px; }
+.pop { position: fixed; z-index: 10; background: var(--sheet); border: 1px solid var(--line); border-radius: 6px; padding: 8px;
+  box-shadow: 0 6px 24px color-mix(in srgb, var(--ink) 18%, transparent); display: grid; gap: 4px; width: min(330px, calc(100vw - 32px)); }
+.pop button { text-align: left; font: .86rem var(--ui); color: var(--ink); background: none; border: 1px solid transparent; border-radius: 4px; padding: 4px 6px; cursor: pointer; display: flex; gap: 8px; align-items: center; }
+.pop button:hover, .pop button:focus-visible { border-color: var(--line); background: var(--focus); outline: none; }
+.btn { font: 600 .9rem var(--ui); border-radius: 4px; padding: 8px 14px; cursor: pointer; border: 1px solid var(--accent); background: var(--accent); color: var(--accent-ink); }
+.btn:disabled { opacity: .45; cursor: not-allowed; }
+.btn.ghost { background: none; color: var(--accent); }
+.undo { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; min-width: 0; }
+.undo .btn { padding: 6px 10px; }
+.foot { position: sticky; bottom: env(safe-area-inset-bottom, 0px); z-index: 5; background: color-mix(in srgb, var(--bg) 92%, transparent); backdrop-filter: blur(6px); padding-block: 10px; border-top: 1px solid var(--line); display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: space-between; }
+label.chk { display: flex; gap: 8px; align-items: center; font-size: .9rem; border-radius: 4px; padding: 2px 6px; }
+label.chk.need { outline: 2px solid var(--warn); background: color-mix(in srgb, var(--warn) 12%, transparent); }
+.locks { display: flex; gap: 12px; align-items: center; flex-wrap: wrap; justify-content: flex-end; }
+.warn { color: var(--warn); font-weight: 600; }
+.item { padding: 8px 10px; border-radius: 5px; border: 1px solid transparent; cursor: pointer; display: grid; gap: 4px; }
+.item + .item { margin-top: 4px; }
+.item.cur { border-color: var(--accent); background: var(--focus); }
+.meta { font: .75rem var(--mono); color: var(--muted); display: flex; flex-wrap: wrap; gap: 4px 10px; }
+.verdict { font: 600 .72rem var(--ui); letter-spacing: .05em; text-transform: uppercase; padding: 1px 6px; border-radius: 3px; border: 1px solid currentColor; }
+.v-sup { color: var(--c4); } .v-else { color: var(--c5); } .v-part { color: var(--c3); } .v-uns { color: var(--c1); } .v-cj { color: var(--muted); } .v-type { color: var(--c7); }
+.keys { display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: .82rem; color: var(--muted); }
+details { font-size: .82rem; } pre { font: .74rem/1.45 var(--mono); overflow-x: auto; max-height: 260px; background: var(--bg); padding: 8px; border-radius: 4px; }
+.defs { white-space: pre-wrap; font-size: .82rem; max-height: 320px; overflow-y: auto; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+.s { border-radius: 3px; cursor: pointer; }
+#t1[data-mode="cat"] .s:hover { background: color-mix(in srgb, var(--ink) 6%, transparent); }
+.s.ssel { outline: 2px solid var(--ink); outline-offset: 1px; }
+#t1[data-mode="lang"] .s { cursor: text; }
+#t2 .s:hover { background: color-mix(in srgb, var(--ink) 6%, transparent); }
+#t2 .s.miss { outline: 2px solid var(--c1); outline-offset: 1px; }
+#t1 .s.todo { outline: 2px dashed var(--accent); outline-offset: 1px; }
+.verdict[data-owner], .verdict[data-time] { cursor: pointer; }
+.meta.own { color: var(--ink); }
+.nat { display: grid; gap: 8px; }
+.nat fieldset { border: 0; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 6px 12px; align-items: center; }
+.nat legend { font-weight: 600; padding: 0; margin-bottom: 4px; width: 100%; }
+.nat label { display: inline-flex; gap: 4px; align-items: center; }
+.modes .btn[aria-selected="true"] { background: var(--ink); color: var(--sheet); }
+.modes .btn[aria-selected="true"] kbd, .modes .btn[aria-pressed="true"] kbd { background: transparent; color: inherit; border-color: currentColor; }
+/* two different copies of one packet (user request 2026-11-12): the page asks which to go on
+   with and blocks the desk meanwhile, so no answer is given to a copy about to be set aside */
+#conflict { position: fixed; inset: 0; z-index: 30; display: grid; place-items: center; padding: 16px; background: color-mix(in srgb, var(--ink) 45%, transparent); }
+#conflict .box { max-width: 620px; display: grid; gap: 10px; }
+#conflict .btn { text-align: left; }
+#exportbox textarea, #importbox textarea { width: 100%; min-height: 8em; font: .8rem var(--mono); background: var(--bg); color: var(--ink); border: 1px solid var(--line); border-radius: 4px; }
+#legend { display: grid; gap: 3px; }
+#legend .cat .one { color: var(--ink); }
+#legend .cat .ex { color: var(--muted); font-style: italic; }
+/* the practice walk-through and the "what now" line (user decision 2026-10-18) */
+/* sticky at the top: the sticky footer (lock, finish) stays uncovered */
+#coach { position: sticky; z-index: 6; top: env(safe-area-inset-top, 0px); margin: 0 0 12px; max-width: 760px; background: var(--sheet); color: var(--ink); border: 2px solid var(--accent); border-radius: 8px;
+  padding: 12px 14px; box-shadow: 0 6px 24px rgb(0 0 0 / .18); display: grid; gap: 8px; font-size: .92rem; line-height: 1.45; }
+#coach .ch { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; font-size: .74rem; letter-spacing: .07em; text-transform: uppercase; color: var(--muted); }
+#coach .ok { color: var(--accent); font-weight: 600; }
+#coach .row { display: flex; gap: 8px; justify-content: flex-end; flex-wrap: wrap; }
+.nowline { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin: 8px 0 0; font-size: .85rem; }
+.nowline .lbl { font-size: .74rem; letter-spacing: .07em; text-transform: uppercase; color: var(--muted); }
+.nowline span.st { border: 1px solid var(--line); border-radius: 999px; padding: 2px 10px; color: var(--muted); }
+.nowline span.st.on { border-color: var(--accent); color: var(--ink); background: var(--focus); font-weight: 600; }
+.nowline span.st.done { color: var(--accent); }
+</style>
+
+<div class="wrap">
+  <header>
+    <div style="display:grid; gap:6px">
+      <h1>Tutanak etiket masası</h1>
+      <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap">
+        <span class="meta" id="recmeta"></span>
+        <span class="meta" id="pktprogress" hidden></span>
+        <span class="meta" id="save" aria-live="polite"></span>
+        <button class="btn ghost" id="export">Etiketlerimi indir</button>
+        <button class="btn ghost" id="import">Etiketlerimi yükle</button>
+      </div>
+    </div>
+    <nav class="rail" aria-label="Adımlar">
+      <span class="step" id="s0">Ad</span>
+      <span class="step" id="s1">1 · Kör okuma</span>
+      <span class="step" id="s2">2 · Yan yana doğrulama</span>
+    </nav>
+  </header>
+  <section id="exportbox" class="sheet" hidden style="margin:0 0 12px; display:grid; gap:8px; max-width:760px">
+    <p style="margin:0"><b>Bu sayfa dosya kaydedemiyor.</b> Etiketleriniz aşağıda metin olarak duruyor. Uzun metin kopyalanırken kesilebildiği için metin parçalara bölündü: <b>her parçayı ayrı ayrı</b> kendi düğmesiyle kopyalayıp size verilen adrese e-postayla gönderin. Geri yüklerken her parçayı ayrı yükleyin.</p>
+    <div id="exportparts" style="display:grid; gap:10px"></div>
+    <div><button class="btn ghost" id="exportclose">Kapat</button> <span class="hint" id="exportnote"></span></div>
+  </section>
+  <section id="importbox" class="sheet" hidden style="margin:0 0 12px; display:grid; gap:8px; max-width:760px">
+    <p style="margin:0"><b>Daha önce indirdiğiniz etiketleri geri yükleyin.</b> Dosyayı seçin ya da metnin tamamını aşağıya yapıştırın. Burada daha yeni kaydı olan bir paket değişmez.</p>
+    <input type="file" id="importfile" accept=".json,application/json">
+    <textarea id="importtext" placeholder="{&quot;format&quot;: &quot;etiket-export-v1&quot;, …}"></textarea>
+    <div><button class="btn" id="importgo">Yükle</button> <button class="btn ghost" id="importclose">Kapat</button> <span class="hint" id="importnote" aria-live="polite"></span></div>
+  </section>
+  <div id="conflict" hidden role="dialog" aria-modal="true" aria-labelledby="conflicthead">
+    <div class="sheet box">
+      <p style="margin:0" id="conflicthead"><b>Bu paketin iki farklı kaydı var.</b> Hangisiyle devam etmek istersiniz?</p>
+      <p class="hint" style="margin:0">Seçmediğiniz kayıt silinmez: kenara ayrılır ve “Etiketlerimi indir” dosyasına girer.</p>
+      <p class="meta" style="margin:0" id="conflictkey"></p>
+      <button class="btn" id="conflicta"></button>
+      <button class="btn" id="conflictb"></button>
+    </div>
+  </div>
+  <aside id="coach" hidden aria-live="polite" aria-label="Alıştırma rehberi">
+  <div class="ch"><span>Alıştırma · kaydedilmez</span><span id="coachstep"></span></div>
+  <div id="coachtext"></div>
+  <div class="row"><button class="btn ghost" id="coachback">Önceki adım</button><button class="btn" id="coachnext" hidden>Devam</button></div>
+  </aside>
+
+  <section id="p0" class="sheet" style="max-width:520px; display:grid; gap:10px">
+    <h2 style="font: 600 1.1rem var(--display); margin:0">Etiketlemeye başlamadan</h2>
+    <p class="hint">Birden çok kişi etiketliyor. Etiketleriniz adınızla kaydedilir; başkasının etiketlerini görmezsiniz.</p>
+    <label for="who" style="font-weight:600">Adınız</label>
+    <input id="who" type="text" autocomplete="name" placeholder="örn. Olcay" style="font: 1rem var(--ui); padding: 8px 10px; border: 1px solid var(--line); border-radius: 4px; background: var(--sheet); color: var(--ink)">
+    <div id="consenttext" class="hint" style="display:grid; gap:6px; border:1px solid var(--line); border-radius:6px; padding:8px 10px">
+      <b>Onay</b>
+      <span>Kaydedilenler: verdiğiniz etiketler, her adımın zamanı ve sayfanın size verdiği kimlik. Adınız yayımlanmaz; etiketler bir takma kimlikle, CC BY 4.0 lisansıyla korpusla birlikte yayımlanır.</span>
+      <span>Katılım gönüllüdür; istediğiniz zaman bırakabilirsiniz. O ana kadar verdiğiniz etiketlerin kullanılmamasını isterseniz aşağıdaki adrese yazın.</span>
+      <span><b>Etiketlerken hiçbir yapay zekâ aracı (ChatGPT gibi sohbet modelleri, çeviri ya da özet araçları) kullanmayın.</b> Kararlar sizin okumanız olmalı.</span>
+      <span>İletişim: olcayozz@gmail.com</span>
+    </div>
+    <label class="chk"><input type="checkbox" id="consent"> Okudum; bu koşullarla etiketlemeyi kabul ediyorum</label>
+    <label class="chk"><input type="checkbox" id="pilotbox"> Pilot paketlerini etiketliyorum (yalnız pilot ekibi; kılavuzu sınamak için 5 paket)</label>
+    <button class="btn" id="start" disabled>Başla</button>
+  </section>
+
+  <section id="pq" class="sheet" style="max-width:520px; display:grid; gap:10px" hidden>
+    <p class="hint" style="margin:0">Her paket bir toplantı: önce transkripti okuyup birkaç soruyu cevaplarsınız, sonra tutanağın maddelerini doğrularsınız. Bir paketi bitirince sıradaki kendiliğinden açılır; istediğiniz zaman bırakabilirsiniz, kaldığınız yer saklanır.</p>
+    <p class="hint warn" id="nologin" hidden style="margin:0"></p>
+    <p class="hint" id="practicedone" hidden style="margin:0"><b>Alıştırma bitti.</b> Sıradaki paket gerçek bir paket; etiketleriniz kaydedilir.</p>
+    <button class="btn" id="nextpkt">Sıradaki paket</button>
+    <button class="btn ghost" id="practiceagain">Alıştırmayı yeniden aç</button>
+  </section>
+
+  <section id="pdone" class="sheet" style="max-width:520px" hidden>
+    <p id="alldone" style="margin:0">Bütün paketleriniz bitti. Teşekkürler!</p>
+  </section>
+
+  <section id="p1" hidden>
+    <p class="hint" id="h1">Transkripti baştan sona okuyun; sonra aşağıdaki soruları cevaplayın. Tutanak bu adımda gösterilmez.</p>
+    <p class="nowline" id="now1" aria-live="polite"></p>
+    <div class="modes" id="modes" role="tablist" style="margin-top:8px; display:flex; gap:6px; align-items:center"><button class="btn ghost" id="mcat" role="tab" hidden>Kategori</button><button class="btn ghost" id="mlang" role="tab">Dil <kbd>L</kbd></button><button class="btn ghost" id="mgroup" hidden aria-pressed="false">Kelime grubu <kbd>G</kbd></button><span class="hint" id="modehint"></span></div>
+    <div class="legend" id="legend" style="margin-top:8px"></div>
+    <div class="top" style="margin-top:10px">
+      <div class="sheet band folded" id="band1">
+        <div class="bandhead"><h2>Rehber · tanımlar ve örnekler</h2><button class="fold" id="fold1">? Ayrıntılı kılavuz</button></div>
+        <div class="bandbody" id="g1"></div>
+      </div>
+      <aside class="sheet ledger" id="ledger" aria-label="Birimler">
+        <h2>Dil</h2>
+        <div id="langcount" class="hint"></div>
+        <div id="phrases"></div>
+        <details style="margin-top:12px"><summary>Bütün tanım dosyası (teacher ve panelle aynı metin)</summary><div class="defs" id="defs"></div></details>
+      </aside>
+    </div>
+    <div class="sheet scroll wide" id="t1" style="margin-top:12px"></div>
+    <div class="sheet" id="locksum" hidden style="margin-top:12px; max-width:720px; display:grid; gap:8px">
+      <p style="margin:0"><b>Tutanağı görmeden önce</b>, transkripti okuduktan sonra cevaplayın.</p>
+      <div class="q"><p style="margin:0"><b>1. Toplantıda bir görev var mı?</b> Birine somut bir iş verildi ve o kişi kabul etti ya da itiraz etmedi (Görev A), ya da biri somut bir işi kaçamaksız üstlendi (Görev B). Kaçamaklı söz (“belki bakarım”), sahipsiz çağrı (“biri baksın”), toplantı işi, erteleme ve planlama görev değildir.</p>
+        <label class="chk"><input type="radio" name="btask" id="btask-yes" value="yes"> Evet</label> <label class="chk"><input type="radio" name="btask" id="btask-no" value="no"> Hayır</label></div>
+      <div class="q"><p style="margin:0"><b>2. Toplantıda bir karar alındı mı?</b> Toplantı neyin yapılacağını seçti ya da kararı kimin, nasıl vereceğini belirledi. Öneri (“deneyebiliriz”) ve erteleme (“sonraya bırakalım”) karar değildir.</p>
+        <label class="chk"><input type="radio" name="bdec" id="bdec-yes" value="yes"> Evet</label> <label class="chk"><input type="radio" name="bdec" id="bdec-no" value="no"> Hayır</label></div>
+      <div class="q"><p style="margin:0" id="todoq"><b>3. Bu toplantıdan sonra birinin yapılacaklar listesine yazacağı bir iş var mı?</b> Yukarıdaki tanımları düşünmeden, sezginizle.</p>
+        <label class="chk"><input type="radio" name="todo" id="todo-yes" value="yes"> Evet</label> <label class="chk"><input type="radio" name="todo" id="todo-no" value="no"> Hayır</label></div>
+      <div class="nat" id="natlock"><p class="hint" style="margin:0">Konuşmanın kendisi için, 1 hiç katılmıyorum · 5 tamamen katılıyorum.</p></div>
+      <div><button class="btn" id="lsok" disabled>Tutanağa geç</button> <span class="hint">Geçtikten sonra bu cevaplar değişmez.</span></div>
+    </div>
+    <div class="foot" style="margin-top:12px">
+      <label class="chk" id="scanlabel"><input type="checkbox" id="scanned"> <span id="scantext">Transkripti baştan sona taradım; kaçırdığım İngilizce kelime ya da birim yok.</span></label>
+      <span class="undo"><button class="btn ghost" id="undo" disabled title="Ctrl/⌘ + Z">↶ Geri al</button><button class="btn ghost" id="redo" disabled title="Ctrl/⌘ + Shift + Z">↷ Yinele</button><span class="hint" id="last" aria-live="polite"></span></span>
+      <span class="locks"><span class="hint warn" id="locknote" aria-live="polite"></span><button class="btn" id="lock">Paketi bitir</button></span>
+    </div>
+  </section>
+
+  <section id="p2" hidden>
+    <p class="hint">Sağda tutanağın her maddesi. <b>Gösterilen kanıt sıraları</b> solda koyu, ±1 komşular açık vurgulu. Her madde için düğmelere tıklayın ya da tuşlara basın; madde bitince sonrakine kendiliğinden geçer.</p>
+    <p class="nowline" id="now2" aria-live="polite"></p>
+    <div class="keys" style="margin-top:8px">
+      <span><kbd>D</kbd> destekli</span><span><kbd>K</kbd> kısmen</span><span><kbd>Y</kbd> desteksiz</span><span><kbd>?</kbd> karar verilemez</span><span><kbd>E</kbd>/<kbd>H</kbd> bölüm doğru/yanlış (özet dışında)</span><span><kbd>R</kbd>/<kbd>T</kbd> aksiyonda tür doğru/yanlış</span><span><kbd>1</kbd>–<kbd>4</kbd> sıradaki numaralı soru: destek nerede · ne yanlış · sahip · zaman</span><span><kbd>↑</kbd><kbd>↓</kbd> gezin</span>
+    </div>
+    <div class="sheet band folded" id="band2" style="margin-top:10px">
+      <div class="bandhead"><h2>Rehber · kararlar ve bu maddenin türü</h2><button class="fold" id="fold">? Ayrıntılı kılavuz</button></div>
+      <div class="bandbody" id="g2"></div>
+    </div>
+    <div class="desk two" id="desk2" style="margin-top:12px">
+      <div class="sheet scroll" id="t2"></div>
+      <div class="sheet scroll" id="items"></div>
+    </div>
+    <div class="sheet nat" id="natural" style="margin-top:12px; max-width:720px">
+      <div class="q"><p style="margin:0"><b>Tutanakta eksik bir karar ya da görev var mı?</b> Toplantıda alınan bir karar ya da verilen/üstlenilen bir görev tutanağa hiç girmemişse Evet. (Tanımlar okuma sorularındakilerle aynı.)</p>
+        <label class="chk"><input type="radio" name="missing" id="missing-yes" value="yes"> Evet</label> <label class="chk"><input type="radio" name="missing" id="missing-no" value="no"> Hayır</label>
+        <p class="hint" id="spothint" hidden style="margin:4px 0 0">Evet: soldaki transkriptte eksik olan sıraya tıklayın, sonra türünü seçin (1 görev · 2 karar · 3 açık soru · 4 takip · 5 diğer). Birden çok yer ekleyebilirsiniz.</p>
+        <div id="spots"></div></div>
+      <p class="hint" style="margin:0">Bütün maddelerden sonra: 1 hiç katılmıyorum · 5 tamamen katılıyorum.</p>
+    </div>
+    <div class="foot" style="margin-top:12px">
+      <button class="btn ghost" id="back">Okuma cevaplarıma bak (salt okunur)</button>
+      <span class="locks"><span class="hint" id="progress"></span><button class="btn" id="finish" disabled>Paketi bitir, sıradakine geç</button></span>
+    </div>
+  </section>
+
+  <details class="sheet"><summary>Bu paketin etiket kaydı (yeniden kullanılabilir biçim)</summary><pre id="out"></pre></details>
+</div>
+
+<script>
+let REC = null; // the open packet (pilot.json / packets/NNN.json)
+const DEFS = "Taahhüt türleri:\n- assignment (atama): Bir konuşmacı belirli bir kişiye somut bir iş veriyor ve o kişi kabul ediyor ya da itiraz etmiyor. Örnek: \"Mert, sen config'e bakar mısın?\" — \"Tamam, bakarım.\"\n- self_commitment (kesin üstlenme): Konuşmacı somut bir işi kaçamaksız kendisi üstleniyor. Örnek: \"Yarın log'ları ben toplarım.\"\n- hedged (kaçamaklı söz): Niyet bildiren ama bağlamayan ya da koşullu söz. Tek bir kaçamak sözcüğü (\"belki\", \"galiba\", \"bir bakarım\", \"fırsat bulursam\", \"vakit olursa\") sözü hedged yapar. Örnek: \"Ben de biraz bakınırım belki metrics tarafına.\"\n- unowned (sahipsiz çağrı): Herkese ya da belirsiz birine yöneltilmiş çağrı; işi tek bir kişi üstlenmiyor. Örnek: \"Herkes kendi tarafında bir kez daha gözden geçirsin.\"\n- meeting_chore (toplantı işi): Toplantının kendisiyle ilgili iş: not tutmak ya da paylaşmak, davet atmak, toplantıyı yeniden planlamak. Kesin üstlenilse bile bu türdür. Örnek: \"Notlarımı ekipte paylaşırım.\"\n- deferral (erteleme): Bir konu sonraya ya da başka bir toplantıya bırakılıyor; ortada birinin yapacağı somut bir iş yok. Örnek: \"Bunu bir sonraki toplantıya taşıyalım.\"\n- scheduling (planlama): İleride bir toplantının ya da etkinliğin zamanı belirleniyor; kimse somut bir iş üstlenmiyor. Örnek: \"Perşembe tekrar bir araya gelelim.\"\n\nTaahhüt kuralları:\n1. İşi başkası verdiyse assignment, kişi kendisi üstlendiyse self_commitment.\n2. Kaçamak yoksa ve iş somutsa self_commitment; tek bir kaçamak sözcüğü varsa hedged.\n3. Toplantı işi kesin üstlenilse bile meeting_chore'dur.\n4. Soru yetmez: soru biçimindeki bir istek (\"bakar mısın?\") cevapsız kalır ya da reddedilirse assignment değildir. Buyruk biçimindeki bir atamaya (\"Ece, approval gate'i sen ekle\") itiraz edilmezse atama kabul edilmiş sayılır.\n5. Toplantı sırasında yapılıp bitirilen iş (\"şimdi ekrana açıyorum\") taahhüt değildir.\n6. Teşhis testi: \"Bu iş o kişinin yapılacaklar listesinde çıkar mı?\" Çıkmıyorsa assignment ya da self_commitment değildir.\nGörev yalnız assignment ve self_commitment'tır.\n\nKarar türleri:\n- substantive (esas karar): Toplantıda bir seçenek seçildi. Örnek: \"Tamam, Redis ile gidiyoruz.\"\n- procedural (usul kararı): Kararın nasıl ya da kim tarafından verileceği belirlendi. Örnek: \"Son kararı mimari kurul versin.\"\nErteleme, planlama, kararsızlık beyanı ve öneri karar değildir.\n";
+const OFFICIAL = {"assignment": "- assignment (atama): Bir konuşmacı belirli bir kişiye somut bir iş veriyor ve o kişi kabul ediyor ya da itiraz etmiyor. Örnek: \"Mert, sen config'e bakar mısın?\" — \"Tamam, bakarım.\"", "self_commitment": "- self_commitment (kesin üstlenme): Konuşmacı somut bir işi kaçamaksız kendisi üstleniyor. Örnek: \"Yarın log'ları ben toplarım.\"", "hedged": "- hedged (kaçamaklı söz): Niyet bildiren ama bağlamayan ya da koşullu söz. Tek bir kaçamak sözcüğü (\"belki\", \"galiba\", \"bir bakarım\", \"fırsat bulursam\", \"vakit olursa\") sözü hedged yapar. Örnek: \"Ben de biraz bakınırım belki metrics tarafına.\"", "unowned": "- unowned (sahipsiz çağrı): Herkese ya da belirsiz birine yöneltilmiş çağrı; işi tek bir kişi üstlenmiyor. Örnek: \"Herkes kendi tarafında bir kez daha gözden geçirsin.\"", "meeting_chore": "- meeting_chore (toplantı işi): Toplantının kendisiyle ilgili iş: not tutmak ya da paylaşmak, davet atmak, toplantıyı yeniden planlamak. Kesin üstlenilse bile bu türdür. Örnek: \"Notlarımı ekipte paylaşırım.\"", "deferral": "- deferral (erteleme): Bir konu sonraya ya da başka bir toplantıya bırakılıyor; ortada birinin yapacağı somut bir iş yok. Örnek: \"Bunu bir sonraki toplantıya taşıyalım.\"", "scheduling": "- scheduling (planlama): İleride bir toplantının ya da etkinliğin zamanı belirleniyor; kimse somut bir iş üstlenmiyor. Örnek: \"Perşembe tekrar bir araya gelelim.\"", "substantive": "- substantive (esas karar): Toplantıda bir seçenek seçildi. Örnek: \"Tamam, Redis ile gidiyoruz.\"", "procedural": "- procedural (usul kararı): Kararın nasıl ya da kim tarafından verileceği belirlendi. Örnek: \"Son kararı mimari kurul versin.\"", "rule2": "2. Kaçamak yoksa ve iş somutsa self_commitment; tek bir kaçamak sözcüğü varsa hedged.", "rule4": "4. Soru yetmez: soru biçimindeki bir istek (\"bakar mısın?\") cevapsız kalır ya da reddedilirse assignment değildir. Buyruk biçimindeki bir atamaya (\"Ece, approval gate'i sen ekle\") itiraz edilmezse atama kabul edilmiş sayılır.", "rule5": "5. Toplantı sırasında yapılıp bitirilen iş (\"şimdi ekrana açıyorum\") taahhüt değildir.", "rule6": "6. Teşhis testi: \"Bu iş o kişinin yapılacaklar listesinde çıkar mı?\" Çıkmıyorsa assignment ya da self_commitment değildir.", "notdecision": "Erteleme, planlama, kararsızlık beyanı ve öneri karar değildir.", "mv_decisions": "- decisions: Toplantıda verilmiş kararlar; türleri aşağıdaki tanımlarda. Bir konuyu sonraya, başka bir sprint'e ya da başka bir toplantıya bırakmak karar DEĞİLDİR: o \"follow_ups\"a \"deferral\" olarak yazılır.", "mv_open_questions": "- open_questions: Toplantı bittiğinde hâlâ cevapsız ya da çözümsüz kalan sorular. Toplantıda cevaplanan ya da bir kararla kapanan soru açık soru DEĞİLDİR; yazmadan önce sonraki sıralarda cevabı olup olmadığına bak. Kanıt, sorunun sorulduğu sıradır.", "mv_risks": "- risks: Toplantıda biri tarafından dile getirilmiş risk ya da endişe. Senin tahminin risk değildir.", "mv_summary": "- summary: 2–4 öğe; HER ÖĞE TEK BİR CÜMLEDİR ve kendi kanıtını taşır. Birden çok cümleyi tek öğeye koyma. Toplantının konusu ve vardığı yer. Kararları ve aksiyonları tek tek sayma.", "v_supported": "- \"supported\": maddenin her iddiası bu sıralarda var.", "v_partial": "- \"partial\": iddiaların bir kısmı var, bir kısmı yok ya da abartılmış.", "v_unsupported": "- \"unsupported\": bu sıralar maddeyi desteklemiyor.", "v_cannot": "- \"cannot_judge\": karar verilemiyor.", "v_elsewhere": "2. \"elsewhere\": \"support\" \"partial\" ya da \"unsupported\" ise ve madde transkriptin başka sıralarında destekleniyorsa o sıraların numaraları; değilse []. \"supported\" ve \"cannot_judge\" için [].", "v_type": "3. \"type_ok\": Maddenin \"type\" alanı varsa, aşağıdaki tanımlara göre doğru mu: true ya da false. \"type\" alanı olmayan maddelerde null.", "v_assign": "Atamada (\"assignment\") sahip işi kabul etmeli ya da itiraz etmemelidir; sonraki sıralarda reddettiyse madde desteklenmez.", "v_oq": "Açık sorularda (\"open_questions\"): soru bu sıralarda soruluyor VE toplantıda cevapsız ya da çözümsüz kalıyorsa \"supported\"."};
+const PRACTICE = {"key": "practice", "pos": 0, "seed_id": "practice", "lang": false, "practice": true, "turns": [{"turn": 1, "name": "Elif", "role": "Ürün yöneticisi", "text": "Başlayalım. Login sayfasındaki hata için ne yapıyoruz?"}, {"turn": 2, "name": "Mert", "role": "Backend geliştirici", "text": "Dünkü deploy'u geri aldım, hata şu an görünmüyor."}, {"turn": 3, "name": "Elif", "role": "Ürün yöneticisi", "text": "Tamam, düzeltmeyi feature flag arkasında çıkarıyoruz."}, {"turn": 4, "name": "Mert", "role": "Backend geliştirici", "text": "Ben testleri yarın yazarım, sonra code review'a açarım."}, {"turn": 5, "name": "Elif", "role": "Ürün yöneticisi", "text": "Ayşe, sen de Jira'daki release notlarını günceller misin?"}, {"turn": 6, "name": "Ayşe", "role": "Test mühendisi", "text": "Olur, hallederim."}, {"turn": 7, "name": "Ayşe", "role": "Test mühendisi", "text": "Bir de cache tarafı yine sorun çıkarabilir."}, {"turn": 8, "name": "Mert", "role": "Backend geliştirici", "text": "Cache için ayrı bir ticket'ı da ben açarım."}], "items": [{"id": "summary/0", "section": "summary", "type": null, "text": "Ekip login hatasını konuştu; düzeltme feature flag arkasında çıkacak.", "evidence": [1, 3]}, {"id": "decisions/0", "section": "decisions", "type": "substantive", "text": "Düzeltme feature flag arkasında çıkarılacak.", "evidence": [3]}, {"id": "actions/0", "section": "actions", "type": "self_commitment", "text": "Mert — Testleri yazıp code review'a açmak — yarın", "evidence": [4], "has_time": true, "has_owner": true}, {"id": "actions/1", "section": "actions", "type": "assignment", "text": "Ayşe — Jira'daki release notlarını güncellemek — bugün", "evidence": [5, 6], "has_time": true, "has_owner": true}, {"id": "risks/0", "section": "risks", "type": null, "text": "Cache tarafı yeniden sorun çıkarabilir; ekip bu yüzden sürümü bir hafta erteledi.", "evidence": [6]}], "sents": [[[0, 11], [12, 54]], [[0, 49]], [[0, 53]], [[0, 55]], [[0, 57]], [[0, 17]], [[0, 43]], [[0, 43]]], "segmenter": "sent-v1", "transcript_sha256": "3de74dcd8ac0d58fb8f0007a1fdfd49d8ecda4a71b38bf3166bf74a52585c70f"}; // build_page.practice(): a made-up meeting, walked through, never saved
+const CATS = [
+  { k: "1", id: "task_A", name: "Görev A · atama", c: "--c1", code: "A", one: "Belirli bir kişiye somut bir iş verildi; kişi kabul etti ya da itiraz etmedi.", ex: "“Selin, sen test ortamını hazırlar mısın?” — “Olur.”" },
+  { k: "2", id: "task_B", name: "Görev B · üstlenme", c: "--c2", code: "B", one: "Konuşan kişi somut bir işi kendisi, kaçamaksız üstlendi.", ex: "“Release notlarını cumaya ben yazarım.”" },
+  { k: "3", id: "follow_up", name: "Takip notu", c: "--c3", code: "T", one: "Görev olmayan söz: kaçamaklı, sahipsiz, toplantı işi, erteleme ya da planlama.", ex: "“Belki ben de log tarafına bir göz atarım.”" },
+  { k: "4", id: "decision", name: "Karar", c: "--c4", code: "K", one: "Toplantı neyin yapılacağını ya da kararı kimin vereceğini seçti.", ex: "“Tamam, Redis ile devam ediyoruz.”" },
+  { k: "5", id: "open_question", name: "Açık soru", c: "--c6", code: "S", one: "Sorulan ve toplantı sonunda hâlâ cevapsız kalan soru; önemsiz görünse de.", ex: "“Bu tabloyu kim temizleyecek?” — sonuna kadar cevap yok" },
+  { k: "6", id: "risk", name: "Risk / endişe", c: "--c7", code: "R", one: "Konuşanlardan birinin söylediği risk ya da endişe.", ex: "“Bu değişiklik gece batch'ini yavaşlatabilir.”" },
+];
+const LANG = [null, "en", "mix", "ne", "abbr"];
+const LANGNAME = { en: "İngilizce kelime", mix: "İngilizce kelime + Türkçe ek", ne: "İsim (ürün, şirket, kişi)", abbr: "Kısaltma (SLO, API)", phrase: "İngilizce kelime grubu" };
+const TYPENAME = { assignment: "atama (Görev A)", self_commitment: "üstlenme (Görev B)", hedged: "kaçamaklı söz",
+  unowned: "sahipsiz çağrı", meeting_chore: "toplantı işi", deferral: "erteleme", scheduling: "planlama",
+  substantive: "bir seçenek seçildi", procedural: "kimin/nasıl karar vereceği" };
+const SEC = { summary: "Özet", decisions: "Karar", actions: "Aksiyon", follow_ups: "Takip", open_questions: "Açık soru", risks: "Risk" };
+const $ = (id) => document.getElementById(id);
+const el = (t, a = {}, txt) => { const e = document.createElement(t); for (const [k, v] of Object.entries(a)) e.setAttribute(k, v); if (txt !== undefined) e.textContent = txt; return e; };
+
+// Words: one global index per word; non-words (spaces, punctuation) are kept as plain text.
+// The word split is versioned (TOKENIZER): saved labels hold word indices for restoring the page
+// and character offsets (labels.*) for reuse, so a changed split cannot silently misplace them.
+const TOKENIZER = "tok-v1";
+const WORDS = [];
+const SENTS = []; // sentences (sent-v1, from the packet file): {turn, ti, n, start, end}
+let TOK = [];
+function tokenize(turns, sents) {
+  WORDS.length = 0; SENTS.length = 0;
+  return turns.map((t, ti) => {
+    const ss = (sents && sents[ti]) || [[0, t.text.length]];
+    const first = SENTS.length;
+    ss.forEach(([a, b], n) => SENTS.push({ turn: t.turn, ti, n, start: a, end: b }));
+    const sidAt = (pos) => { for (let i = first; i < SENTS.length; i++) if (pos >= SENTS[i].start && pos < SENTS[i].end) return i; return null; };
+    const parts = [];
+    for (const m of t.text.matchAll(/([\p{L}\p{N}][\p{L}\p{N}'’._/-]*[\p{L}\p{N}]|[\p{L}\p{N}])|([^\p{L}\p{N}]+)/gu)) {
+      if (m[1]) { parts.push({ w: WORDS.length, sid: sidAt(m.index) }); WORDS.push({ turn: t.turn, text: m[1], start: m.index, end: m.index + m[1].length }); }
+      else parts.push({ s: m[2], sid: sidAt(m.index) });
+    }
+    return parts;
+  });
+}
+// protocol v3 (user decision 2026-10-18): reading questions before the minutes (btask, bdec,
+// todo), then per item support, section and (actions) type, then "missing" and the ratings.
+// cats stays empty: the sentence categories of protocol v2 are no longer asked.
+// protocol v4 (user decision 2026-10-18, the report's recommendations): where the support is
+// (loc), what is wrong (err), owner and time of an action, and the missed spots (spots)
+const state = { who: "", lang: {}, cats: {}, phrases: [], mode: "cat", locked: false, finished: false, verdict: {}, typeOk: {}, typeFix: {}, secOk: {}, loc: {}, err: {}, owner: {}, time: {}, secAlt: {}, btask: null, bdec: null, todo: null, missing: null, spots: [], natural: {}, cur: 0 };
+// step 1 selection (category mode): sentence indices into SENTS
+let sel = [], anchor = null;
+let nextId = 1;
+
+function catOf(id) { return CATS.find((c) => c.id === id); }
+function renderLegend() {
+  const L = $("legend"); L.textContent = "";
+  // the short guide (spec §4.5, decision 16): one line and one example per category
+  for (const [k, v] of PKT && !PKT.lang ? [] : Object.entries(LANGNAME)) { const s = el("span"); const sw = el("span", { class: `sw w l-${k}` }); sw.style.cursor = "default"; s.append(sw, v); L.append(s); }
+}
+function wordClass(i) {
+  const cls = ["w"]; const l = state.lang[i];
+  if (l) cls.push(`l-${l}`);
+  if (state.phrases.some((s) => inSpan(s, i))) cls.push("l-phrase");
+  if (grp && grp.start === i) cls.push("sel");
+  return cls.join(" ");
+}
+function renderTranscript(box, mode) {
+  box.textContent = "";
+  if (mode === 1) box.dataset.mode = state.locked ? "cat" : state.mode;
+  const it = REC.items[state.cur];
+  const ev = new Set(mode === 2 && it ? it.evidence : []);
+  const near = new Set([...ev].flatMap((t) => [t - 1, t + 1]));
+  REC.turns.forEach((t, ti) => {
+    const row = el("div", { class: "turn", "data-turn": t.turn });
+    if (ev.has(t.turn)) row.classList.add("ev"); else if (near.has(t.turn)) row.classList.add("near");
+    if (mode === 2 && state.missing === "yes") { row.classList.add("pick"); if (state.spots.some((x) => x.turn === t.turn)) row.classList.add("spot"); }
+    const body = el("div");
+    const who = el("div", { class: "who" }, `${t.name} `); who.append(el("span", {}, t.role));
+    const txt = el("div", { class: "txt" });
+    // reading: words inside sentence spans; the minutes step shows the plain transcript
+    let cur = null, curSid = null;
+    for (const p of TOK[ti]) {
+      let host = txt;
+      if (mode === 1 && p.sid !== null) {
+        if (p.sid !== curSid) { curSid = p.sid; cur = el("span", { class: "s", "data-s": p.sid }); txt.append(cur); }
+        host = cur;
+      } else if (mode === 1) curSid = null;
+      if (p.s !== undefined) { host.append(p.s); continue; }
+      host.append(el("span", { class: mode === 1 ? wordClass(p.w) : "w", "data-w": p.w }, WORDS[p.w].text));
+    }
+    body.append(who, txt);
+    row.append(el("div", { class: "no" }, String(t.turn)), body);
+    box.append(row);
+  });
+}
+// Undo for step 1: every change snapshots the language marks and units first.
+const past = [], future = [];
+const copy = () => ({ lang: { ...state.lang }, cats: JSON.parse(JSON.stringify(state.cats)), phrases: state.phrases.map((x) => ({ ...x, segs: x.segs.map((g) => g.slice()) })) });
+function record(label) { past.push({ ...copy(), label }); if (past.length > 300) past.shift(); future.length = 0; $("last").textContent = label; }
+function travel(from, to, verb) {
+  if (state.locked || !from.length) return;
+  const h = from.pop(); to.push({ ...copy(), label: h.label });
+  state.lang = h.lang; state.cats = h.cats; state.phrases = h.phrases; $("last").textContent = `${verb}: ${h.label}`; refresh();
+}
+const undo = () => travel(past, future, "Geri alındı"), redo = () => travel(future, past, "Yinelendi");
+function renderUnits() {
+  const n = { en: 0, mix: 0, ne: 0, abbr: 0 }; for (const v of Object.values(state.lang)) n[v]++;
+  $("langcount").textContent = `İngilizce ${n.en} · İngilizce + ek ${n.mix} · isim ${n.ne} · kısaltma ${n.abbr} · kelime grubu ${state.phrases.length} · geri kalan ${WORDS.length - Object.keys(state.lang).length} kelime Türkçe sayılır`;
+  const P = $("phrases"); P.textContent = "";
+  for (const ph of state.phrases) {
+    const row = el("div", { class: "unit" }); row.append(el("span", { class: "q" }, `“${WORDS.slice(ph.segs[0][0], ph.segs[0][1] + 1).map((w) => w.text).join(" ")}”`));
+    const x = el("button", { class: "x", title: "Sil", "aria-label": "Sil" }, "×"); x.disabled = state.locked;
+    x.onclick = () => { record("İngilizce kelime grubu silindi"); state.phrases = state.phrases.filter((y) => y !== ph); refresh(); };
+    row.append(x); P.append(row);
+  }
+}
+function setMode() { state.mode = PKT && PKT.lang ? "lang" : "cat"; sel = []; anchor = null; grp = null; refresh(); } // a language packet is marked in language mode only
+// pilot feedback 2026-10-18: annotators could not drag. A phrase is also made by clicks: the
+// "Kelime grubu" button (G), then the group's first and last word in one turn. grp: null (off) or
+// {start: word index or null, note: "" | "turn"}; it is page state only, never saved.
+let grp = null;
+function groupClick(w) {
+  if (grp.start === null) { grp = { start: w, note: "" }; }
+  else if (w === grp.start) { grp = { start: null, note: "" }; }
+  else if (WORDS[w].turn !== WORDS[grp.start].turn) { grp.note = "turn"; }
+  else {
+    const [a, b] = [Math.min(grp.start, w), Math.max(grp.start, w)];
+    record(`İngilizce kelime grubu eklendi · sıra ${WORDS[a].turn}`); state.phrases.push({ id: nextId++, segs: [[a, b]] });
+    grp = null;
+  }
+  refresh();
+}
+$("mgroup").onclick = () => { grp = grp ? null : { start: null, note: "" }; refresh(); $("mgroup").blur(); };
+$("mcat").onclick = () => setMode(); $("mlang").onclick = () => setMode();
+
+// Step 1 gestures. Category mode: click a sentence (Shift: a range), 1-6 toggles a category.
+// Language mode: click a word = cycle its language; drag across words of one turn = English
+// phrase; right click = the word's language menu.
+let down = null, pop = null;
+const inSpan = (s, i) => s.segs.some(([a, b]) => i >= a && i <= b);
+const spanTurns = (segs) => [...new Set(segs.flatMap(([a, b]) => WORDS.slice(a, b + 1).map((w) => w.turn)))].sort((x, y) => x - y);
+function closePop() { if (pop) { pop.remove(); pop = null; } refresh(); }
+function wordAt(e) { const t = e.target.closest?.(".w"); return t ? Number(t.dataset.w) : null; }
+const langMode = () => !state.locked && state.mode === "lang" && $("locksum").hidden;
+$("t1").addEventListener("mousedown", (e) => { if (!langMode() || e.button !== 0) return; const w = wordAt(e); if (w === null) return; if (pop) closePop(); down = { w, x: e.clientX, y: e.clientY }; e.preventDefault(); });
+$("t1").addEventListener("contextmenu", (e) => {
+  if (!langMode()) return; const w = wordAt(e); if (w === null) return; e.preventDefault();
+  if (pop) closePop();
+  openMenu(e.clientX, e.clientY, w);
+});
+$("t1").addEventListener("mousemove", (e) => { if (!down) return; const w = wordAt(e); if (w === null) return; down.last = w; const [a, b] = [Math.min(down.w, w), Math.max(down.w, w)]; document.querySelectorAll("#t1 .w").forEach((x) => { const i = +x.dataset.w; x.classList.toggle("sel", i >= a && i <= b); }); });
+window.addEventListener("mouseup", (e) => {
+  if (!down) return; const start = down; down = null;
+  const moved = Math.abs(e.clientX - start.x) + Math.abs(e.clientY - start.y) > 4;
+  const w = wordAt(e) ?? (moved && start.last !== undefined ? start.last : null);
+  if (w === null || (w === start.w && !moved)) {
+    if (w === start.w && grp) return groupClick(w);
+    if (w === start.w) { const cur = LANG.indexOf(state.lang[w] || null); const nx = LANG[(cur + 1) % LANG.length]; record(`“${WORDS[w].text}” → ${nx ? LANGNAME[nx] : "Türkçe"}`); if (nx) state.lang[w] = nx; else delete state.lang[w]; }
+    refresh(); return;
+  }
+  const [a, b] = [Math.min(start.w, w), Math.max(start.w, w)];
+  if (b > a && WORDS[a].turn === WORDS[b].turn) { record(`İngilizce kelime grubu eklendi · sıra ${WORDS[a].turn}`); state.phrases.push({ id: nextId++, segs: [[a, b]] }); }
+  refresh();
+});
+function openMenu(x, y, word) {
+  pop = el("div", { class: "pop", role: "menu" });
+  pop.append(el("div", { class: "sep" }, `Dil: “${WORDS[word].text}”`));
+  for (const [k, v] of [["q", "en"], ["w", "mix"], ["e", "ne"], ["r", "abbr"], ["0", null]]) {
+    const b = el("button", {}); const sw = el("span", { class: "sw" }); sw.style.background = v ? `var(--l-${v})` : "var(--sheet)";
+    b.append(el("kbd", {}, k), sw, v ? LANGNAME[v] : "Türkçe (işareti kaldır)"); b.dataset.k = k;
+    b.onclick = () => { record(`“${WORDS[word].text}” → ${v ? LANGNAME[v] : "Türkçe"}`); if (v) state.lang[word] = v; else delete state.lang[word]; closePop(); };
+    if ((state.lang[word] || null) === v) b.setAttribute("aria-current", "true");
+    pop.append(b);
+  }
+  const cancel = el("button", {}, "Vazgeç (Esc)"); cancel.onclick = () => closePop(); pop.append(cancel);
+  document.body.append(pop);
+  const r = pop.getBoundingClientRect();
+  pop.style.left = Math.max(8, Math.min(x + 8, innerWidth - r.width - 8)) + "px";
+  pop.style.top = Math.max(8, Math.min(y + 8, innerHeight - r.height - 8)) + "px";
+  pop.querySelector("button").focus();
+}
+document.addEventListener("keydown", (e) => {
+  if (!$("conflict").hidden) return; // the copy question waits for its answer
+  if (pop) {
+    if (e.key === "Escape") return closePop();
+    const b = [...pop.querySelectorAll("button")].find((x) => x.dataset.k === e.key.toLowerCase() && !x.hidden);
+    if (b) { e.preventDefault(); b.click(); }
+    return;
+  }
+  if (!REC) return;
+  if (!state.locked) {
+    // reading: only a language packet takes keys (undo, group, Esc)
+    if (e.target.closest?.("input, textarea") || state.mode !== "lang") return;
+    if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "z") { e.preventDefault(); (e.shiftKey ? redo : undo)(); return; }
+    if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "y") { e.preventDefault(); redo(); return; }
+    if (e.ctrlKey || e.metaKey || e.altKey) return;
+    if (e.key.toLowerCase() === "g") { grp = grp ? null : { start: null, note: "" }; refresh(); return; }
+    if (e.key === "Escape" && grp) { grp = null; refresh(); return; }
+    return;
+  }
+  if (e.target.closest?.("input, textarea")) return; // a radio answer keeps its own keys
+  if (e.ctrlKey || e.metaKey || e.altKey) return;
+  if (e.key === "ArrowDown") { e.preventDefault(); move(1); refresh(); return; }
+  if (e.key === "ArrowUp") { e.preventDefault(); move(-1); refresh(); return; }
+  if (answer(e.key.toLowerCase())) e.preventDefault();
+});
+// One answer for the focused item, from a key or from its buttons (touch screens, review of the
+// pilot 2026-10-18). Returns whether the key meant something here.
+const VERDICT = { d: "supported", k: "partial", y: "unsupported", "?": "cannot_judge" };
+function answer(k) {
+  const it = REC.items[state.cur]; if (!it) return false;
+  if (VERDICT[k]) state.verdict[it.id] = VERDICT[k];
+  else if ((k === "e" || k === "h") && sectioned(it)) state.secOk[it.id] = k === "e";
+  else if (k === "r" && typed(it)) { state.typeOk[it.id] = true; delete state.typeFix[it.id]; }
+  else if (k === "t" && typed(it)) state.typeOk[it.id] = false;
+  else if (/^[1-9]$/.test(k)) { // a digit answers the item's first open numbered question
+    const q = numbered(it).find((x) => !state[x.k][it.id]);
+    if (!q || !q.opts[+k - 1]) return false;
+    state[q.k][it.id] = q.opts[+k - 1][0];
+  }
+  else return false;
+  if (complete(it)) move(1); // move on only when the item is fully judged
+  refresh();
+  return true;
+}
+// Step 2 asks the type only for action items (user decision 2026-10-17, spec decision 13).
+const TYPES = {
+  actions: [["assignment", "atama (Görev A)"], ["self_commitment", "üstlenme (Görev B)"], ["not_a_commitment", "görev değil"]],
+};
+const typed = (it) => it.section === "actions" && !!it.type;
+// every item but a summary asks whether it sits in the right section (protocol v3; not blind:
+// the annotator sees the item's section)
+const sectioned = (it) => it.section !== "summary";
+// The numbered questions (protocol v4) the item asks with its current answers, in the order a
+// digit answers them. Owner and time are asked only when the item names them; otherwise "none".
+const LOC = [["cited", "alıntılanan sırada"], ["adj", "yalnız komşu sırada (±1)"], ["else", "yalnız başka yerde"]];
+const ERR = [["fabricated", "uydurma"], ["detail", "yanlış ayrıntı (kişi, sayı, tarih)"], ["overgen", "abartı / aşırı genelleme"], ["other", "diğer"]];
+const OKW = [["ok", "doğru"], ["wrong", "yanlış"]];
+// the section a wrongly placed item belongs in (section_alt; needed for the U9 lenient reading)
+const SECALT = [["decisions", "karar"], ["actions", "aksiyon (görev)"], ["follow_ups", "takip"], ["open_questions", "açık soru"], ["risks", "risk"], ["none", "hiçbiri: tutanakta olmamalı"]];
+const held = (v) => v === "supported" || v === "partial";
+function numbered(it) {
+  const v = state.verdict[it.id], q = [];
+  if (held(v)) q.push({ k: "loc", opts: LOC, label: "Destek nerede?" });
+  if (v === "partial" || v === "unsupported") q.push({ k: "err", opts: ERR, label: "Ne yanlış?" });
+  if (sectioned(it) && state.secOk[it.id] === false) q.push({ k: "secAlt", opts: SECALT.filter(([x]) => x !== it.section), label: "Doğru bölüm:" });
+  if (typed(it) && state.typeOk[it.id] === false) q.push({ k: "typeFix", opts: TYPES[it.section], label: "Doğru tür:" });
+  if (it.section === "actions" && held(v)) {
+    if (it.has_owner !== false) q.push({ k: "owner", opts: OKW, label: "Sahip doğru mu?" });
+    if (it.has_time !== false) q.push({ k: "time", opts: OKW, label: "Zaman doğru mu?" });
+  }
+  return q;
+}
+const asks = (it, k) => numbered(it).some((q) => q.k === k);
+function complete(it) {
+  if (!state.verdict[it.id]) return false;
+  if (sectioned(it) && state.secOk[it.id] === undefined) return false;
+  if (typed(it) && state.typeOk[it.id] === undefined) return false;
+  return numbered(it).every((q) => !!state[q.k][it.id]);
+}
+// owner and time of an action: "none" when the item names none, null when not asked
+function ownerTime(it, k) {
+  if (it.section !== "actions" || !held(state.verdict[it.id])) return null;
+  if (it[k === "owner" ? "has_owner" : "has_time"] === false) return "none";
+  return state[k][it.id] || null;
+}
+function setAnswer(it, k, v) {
+  state[k][it.id] = v;
+  if (complete(it)) move(1);
+  refresh();
+}
+const NAT = [["conversation", "Konuşma gerçek bir iş toplantısı gibi akıyor."],
+  ["terms", "İngilizce terimler, Türkçe konuşan bir BT ekibinin kullanacağı gibi kullanılmış."],
+  ["accept", "Bu tutanağı bu toplantının tutanağı olarak kabul ederim."]];
+const natDone = () => NAT.every(([k]) => state.natural[k]);
+const AT_LOCK = ["conversation", "terms"]; // asked before the minutes are seen
+function renderNatural(N = $("natural"), keys = ["accept"]) {
+  // rebuilt when the asked keys change (a packet locked on an older page lacks the lock ratings)
+  if (N.dataset.keys !== keys.join()) { N.querySelectorAll("fieldset").forEach((f) => f.remove()); N.dataset.keys = keys.join(); }
+  if (!N.querySelector("fieldset")) for (const [k, q] of NAT.filter(([x]) => keys.includes(x))) {
+    const f = el("fieldset"); f.append(el("legend", {}, q));
+    for (let v = 1; v <= 5; v++) {
+      const l = el("label"); const r = el("input", { type: "radio", name: `nat-${k}`, value: String(v) });
+      r.onchange = () => { state.natural = { ...state.natural, [k]: v }; lockReady(); refresh(); };
+      l.append(r, String(v)); f.append(l);
+    }
+    N.append(f);
+  }
+  for (const k of keys) for (const r of N.querySelectorAll(`input[name="nat-${k}"]`)) r.checked = Number(r.value) === state.natural[k];
+}
+function lockReady() {
+  $("lsok").disabled = !state.btask || !state.bdec || !state.todo || !AT_LOCK.every((k) => state.natural[k]);
+}
+function move(d) { state.cur = Math.max(0, Math.min(REC.items.length - 1, state.cur + d)); }
+const VNAME = { supported: ["destekli", "v-sup"], partial: ["kısmen", "v-part"], unsupported: ["desteksiz", "v-uns"], cannot_judge: ["karar verilemez", "v-cj"] };
+function choice(label, on, key, title) {
+  const b = el("button", { class: "verdict pick " + (on ? "v-type" : "v-cj"), type: "button", "data-k": key, title });
+  b.append(el("kbd", {}, key.toUpperCase()), " " + label);
+  b.onclick = (e) => { e.stopPropagation(); answer(key); };
+  return b;
+}
+function pick(it, q, v, label, n) {
+  const b = el("button", { class: "verdict pick " + (state[q.k][it.id] === v ? "v-type" : "v-cj"), type: "button", "data-q": q.k, "data-v": v });
+  b.append(el("kbd", {}, String(n)), " " + label);
+  b.onclick = (e) => { e.stopPropagation(); setAnswer(it, q.k, v); };
+  return b;
+}
+function askRow(d, it, k) {
+  const q = numbered(it).find((x) => x.k === k); if (!q) return;
+  const row = el("div", { class: "meta ask" }); row.append(q.label);
+  q.opts.forEach(([v, nm], n) => row.append(pick(it, q, v, nm, n + 1)));
+  d.append(row);
+}
+const ANAME = { loc: Object.fromEntries(LOC), err: Object.fromEntries(ERR) };
+function renderItems() {
+  const B = $("items"); B.textContent = ""; B.append(el("h2", {}, "Tutanak"));
+  const nth = {}; // shown number: the item's place in its section (a planted item has a later id)
+  REC.items.forEach((it, i) => {
+    nth[it.section] = (nth[it.section] || 0) + 1;
+    const cur = i === state.cur;
+    const d = el("div", { class: "item" + (cur ? " cur" : ""), "data-id": it.id, "data-ev": it.evidence.join(",") });
+    const m = el("div", { class: "meta" }); m.append(`${SEC[it.section]} ${nth[it.section]}`);
+    if (typed(it)) m.append(el("span", {}, `tür: ${TYPENAME[it.type] || it.type}`)); m.append(el("span", {}, `kanıt: ${it.evidence.join(", ")}`));
+    const v = state.verdict[it.id]; if (v) m.append(el("span", { class: `verdict ${VNAME[v][1]}` }, VNAME[v][0]));
+    if (sectioned(it) && state.secOk[it.id] !== undefined) m.append(el("span", { class: "verdict " + (state.secOk[it.id] ? "v-sup" : "v-type") }, state.secOk[it.id] ? "bölüm doğru" : "bölüm yanlış"));
+    if (typed(it) && state.typeOk[it.id] !== undefined) {
+      const ok = state.typeOk[it.id];
+      m.append(el("span", { class: "verdict " + (ok ? "v-sup" : "v-type") }, ok ? "tür doğru" : `tür yanlış${state.typeFix[it.id] ? " → " + TYPES[it.section].find((x) => x[0] === state.typeFix[it.id])[1] : ""}`));
+    }
+    for (const k of ["loc", "err"]) if (asks(it, k) && state[k][it.id]) m.append(el("span", { class: "verdict v-cj" }, ANAME[k][state[k][it.id]]));
+    for (const k of ["owner", "time"]) { const x = ownerTime(it, k); if (x) m.append(el("span", { class: "verdict v-cj" }, `${k === "owner" ? "sahip" : "zaman"}: ${x === "ok" ? "doğru" : x === "wrong" ? "yanlış" : "yok"}`)); }
+    d.append(m, el("div", {}, it.text));
+    if (cur) { // the questions of the focused item, as buttons (keys do the same)
+      const a = el("div", { class: "meta ask" }); a.append("Destek:");
+      for (const [k, id] of Object.entries(VERDICT)) a.append(choice(VNAME[id][0], v === id, k));
+      d.append(a);
+      askRow(d, it, "loc"); askRow(d, it, "err");
+      if (sectioned(it)) {
+        const q = el("div", { class: "meta ask" }); q.append(`Bölüm doğru mu (${SEC[it.section]})?`);
+        q.append(choice("doğru", state.secOk[it.id] === true, "e"), choice("yanlış", state.secOk[it.id] === false, "h"));
+        d.append(q);
+        askRow(d, it, "secAlt");
+      }
+      if (typed(it)) {
+        const t = el("div", { class: "meta ask" }); t.append(`Tür doğru mu (${TYPENAME[it.type] || it.type})?`);
+        t.append(choice("doğru", state.typeOk[it.id] === true, "r"), choice("yanlış", state.typeOk[it.id] === false, "t"));
+        d.append(t);
+        askRow(d, it, "typeFix");
+      }
+      askRow(d, it, "owner"); askRow(d, it, "time");
+    }
+    d.onclick = () => { state.cur = i; refresh(); };
+    B.append(d);
+  });
+  const n = REC.items.filter(complete).length;
+  $("progress").textContent = `${n} / ${REC.items.length} madde yargılandı`;
+  B.querySelector(".item.cur")?.scrollIntoView({ block: "nearest" });
+}
+// A part as character offsets inside its turn's text: independent of the page's word split.
+function turnText(n) { return REC.turns.find((t) => t.turn === n).text; }
+function splitByTurn(a, b) {
+  const out = []; let s = a;
+  for (let i = a + 1; i <= b + 1; i++) if (i > b || WORDS[i].turn !== WORDS[s].turn) { out.push([s, i - 1]); s = i; }
+  return out;
+}
+function charPart([a, b]) { const t = WORDS[a].turn; return { turn: t, start: WORDS[a].start, end: WORDS[b].end, text: turnText(t).slice(WORDS[a].start, WORDS[b].end) }; }
+function exportObj() {
+  return {
+    protocol: "v4", seed_id: REC.seed_id, annotator: state.who || null, read_locked: state.locked,
+    language: Object.fromEntries(Object.entries(state.lang).map(([i, v]) => [i, { turn: WORDS[i].turn, start: WORDS[i].start, end: WORDS[i].end, word: WORDS[i].text, label: v }])),
+    phrases: state.phrases.map((s) => ({ turns: spanTurns(s.segs), parts: s.segs.flatMap(([a, b]) => splitByTurn(a, b)).map(charPart) })),
+    segmenter: PKT.segmenter || null,
+    blind: { task: state.btask, decision: state.bdec, todo_broad: state.todo },
+    items: Object.fromEntries(REC.items.filter((it) => state.verdict[it.id]).map((it) => [it.id, {
+      section: it.section, support: state.verdict[it.id],
+      loc: asks(it, "loc") ? state.loc[it.id] || null : null,
+      section_ok: sectioned(it) ? (state.secOk[it.id] ?? null) : null,
+      type_ok: typed(it) ? (state.typeOk[it.id] ?? null) : null, type_correct: asks(it, "typeFix") ? state.typeFix[it.id] || null : null,
+      owner: ownerTime(it, "owner"), time: ownerTime(it, "time"),
+      err: asks(it, "err") ? state.err[it.id] || null : null,
+      section_alt: asks(it, "secAlt") ? state.secAlt[it.id] || null : null, complete: complete(it) }])),
+    missing: state.missing ? { any: state.missing === "yes", spots: state.missing === "yes" ? state.spots.map((x) => ({ turn: x.turn, cat: x.cat })) : [] } : null,
+    naturalness: natDone() ? { ...state.natural } : null,
+  };
+}
+function output() { $("out").textContent = JSON.stringify(exportObj(), null, 1); }
+// Guide: plain wording with examples; each card also carries the official text (OFFICIAL,
+// copied by the build script from tanimlar.txt, minutes_v2.txt and verify.txt).
+const GUIDE1 = [
+  { head: "Bir iş sözü geçti: Görev A, Görev B, yoksa Takip mi?", intro: "Biri bir iş yapacağını söylediğinde ya da birine iş verildiğinde bu soruları yukarıdan aşağı sorun. İlk “evet”te durun; o etiketi verin.", flow: [
+    "İş toplantının kendisiyle mi ilgili (not almak, davet atmak, toplantıyı başka güne almak)? Evet → Takip",
+    "Söz kaçamaklı ya da koşullu mu (belki, galiba, bir bakarım, fırsat bulursam, vakit olursa)? Evet → Takip",
+    "İşin belli bir sahibi yok mu (herkes, ekip, biri)? Evet → Takip",
+    "İşi başkası mı verdi ve kişi kabul etti ya da itiraz etmedi? Evet → Görev A · atama",
+    "Kişi işi kendisi mi üstlendi? Evet → Görev B · üstlenme",
+    "Hiçbiri değilse görev değildir. Kontrol: bu iş o kişinin yapılacaklar listesine yazılır mı? Yazılmıyorsa etiket vermeyin."] },
+  { key: "task_A", c: "--c1", k: "1", name: "Görev A · atama",
+    plain: "Biri, belirli bir kişiye somut bir iş verir. O kişi kabul eder ya da itiraz etmez.",
+    ok: ["“Burak, sen deploy notlarına bakar mısın?” — “Tamam, bakarım.”", "“Ece, approval gate'i sen ekle.” (itiraz gelmiyor)"],
+    no: [["“Burak, bakar mısın?” cevapsız kalıyor ya da Burak reddediyor", "görev değil"],
+         ["Atama sıra 3'te, kabul sıra 6'da", "iki cümleye de Görev A verin"]],
+    off: ["assignment", "rule4", "rule6"] },
+  { key: "task_B", c: "--c2", k: "2", name: "Görev B · üstlenme",
+    plain: "Konuşan kişi somut bir işi kendisi, kaçamaksız üstlenir.",
+    ok: ["“Yarın log'ları ben toplarım.”"],
+    no: [["“Log'lara belki bir bakarım.”", "Takip (kaçamaklı)"], ["“Notlarımı ekipte paylaşırım.”", "Takip (toplantı işi)"],
+         ["“Şimdi ekrana açıyorum.” (toplantıda yapılıp bitiyor)", "hiçbiri"]],
+    off: ["self_commitment", "rule2", "rule5"] },
+  { key: "follow_up", c: "--c3", k: "3", name: "Takip notu",
+    plain: "Görev olmayan söz ya da takip: kaçamaklı söz, sahipsiz çağrı, toplantı işi, erteleme, planlama.",
+    ok: ["Kaçamaklı: “Ben de biraz bakınırım belki metrics tarafına.”", "Sahipsiz: “Herkes kendi tarafında bir kez daha gözden geçirsin.”",
+         "Toplantı işi (kesin olsa bile): “Notlarımı ekipte paylaşırım.”", "Toplantıyı başka güne almak da toplantı işidir: “Toplantıyı perşembeye alalım, daveti ben atarım.”",
+         "Erteleme, ertelenen soru dahil: “Bu maddeyi gelecek haftanın gündemine bırakalım.”", "Planlama: “Perşembe tekrar bir araya gelelim.”"],
+    no: [["“Bunu sonraya bırakalım”", "Takip (erteleme), karar değil"]],
+    off: ["hedged", "unowned", "meeting_chore", "deferral", "scheduling"] },
+  { key: "decision", c: "--c4", k: "4", name: "Karar",
+    plain: "Toplantı bir konuda neyin yapılacağını seçti ya da kararı kimin/nasıl vereceğini belirledi.",
+    ok: ["“Tamam, Redis ile gidiyoruz.”", "“Rollback'i bu akşam yapıyoruz.”", "“Redis mi Memcached mi, son kararı mimari kurul versin.”", "“Benchmark sonucuna göre karar verelim.”"],
+    no: [["“Redis'i deneyebiliriz.” (öneri)", "karar değil"], ["“Emin değilim, düşünelim.”", "karar değil"],
+         ["“Bunu bir sonraki sprint'e bırakalım.”", "Takip (erteleme)"], ["“Bunu cuma öğleden sonra tekrar konuşuruz.”", "Takip (planlama)"]],
+    off: ["substantive", "procedural", "notdecision", "mv_decisions"] },
+  { key: "open_question", c: "--c6", k: "5", name: "Açık soru",
+    plain: "Toplantıda sorulan ve toplantı bittiğinde hâlâ cevapsız ya da çözümsüz kalan soru. Sorunun sorulduğu yeri seçin.",
+    ok: ["“Rollback'i kim onaylayacak?” — toplantının sonuna kadar cevap yok"],
+    no: [["Aynı soru sonra cevaplanıyor ya da bir kararla kapanıyor", "açık soru değil"],
+         ["Transkriptin sonunu okumadan", "işaretlemeyin; cevap sonra gelebilir"], ["Soru açıkça sonraki toplantıya bırakılıyor", "Takip (erteleme)"]],
+    off: ["mv_open_questions"] },
+  { key: "risk", c: "--c7", k: "6", name: "Risk / endişe",
+    plain: "Konuşanlardan birinin dile getirdiği risk ya da endişe; ikisi tek kategoridir. Cevap bekleyen bir soruysa Açık soru'dur.",
+    ok: ["“Bu değişiklik prod'da latency'yi artırabilir.”"],
+    no: [["Kimse söylemiyor ama siz riskli buluyorsunuz", "işaretlemeyin"]],
+    off: ["mv_risks"] },
+];
+const GUIDE1_LANG = [
+  { key: "en", c: "--l-en", k: "1×", name: "İngilizce kelime",
+    plain: "Tek bir İngilizce kelime; Türkçe ek almamış. İngilizce dolgu sözcükleri de (okay, so, yeah).",
+    ok: ["Bugün [[deploy]] yapamıyoruz, [[latency]] çok yüksek.", "[[Okay]], devam edelim."],
+    no: [["Dünkü [[deploy'u]] geri alalım.", "ek almış: İngilizce kelime + Türkçe ek"], ["Yeni [[proje]] için [[sistem]] kuralım.", "Türkçe yazımla yerleşmiş: işaretlemeyin"]] },
+  { key: "mix", c: "--l-mix", k: "2×", name: "İngilizce kelime + Türkçe ek",
+    plain: "İngilizce kök + Türkçe ek, kesmeli ya da kesmesiz. Kelimenin tamamını işaretleyin.",
+    ok: ["Dünkü [[deploy'u]] geri almamız lazım.", "Branch'i dün [[merge'ledim]].", "Gece [[deployladık]], sorun yok."],
+    no: [["[[Kafka'ya]] yazan servis düştü.", "isim"], ["[[API'ye]] istek gitmiyor.", "kısaltma"]] },
+  { key: "ne", c: "--l-ne", k: "3×", name: "İsim (ürün, şirket, kişi)",
+    plain: "Ürün, servis, şirket ve kişi adları. Ek alsa da isimdir.",
+    ok: ["[[Kafka'ya]] yazan servis düştü.", "[[Jira]]'da ticket açtım.", "[[Burak]], sen deploy notlarına bakar mısın?"], no: [] },
+  { key: "abbr", c: "--l-abbr", k: "4×", name: "Kısaltma (SLO, API)",
+    plain: "Tamamı büyük harf, en az iki harf. Ek alsa da kısaltmadır.",
+    ok: ["Bu ay [[SLO'yu]] tutturamadık.", "[[API]] cevap vermiyor."], no: [] },
+  { key: "phrase", c: "--l-phrase", k: "G", name: "İngilizce kelime grubu (dil modunda “Kelime grubu”, G)",
+    plain: "Art arda iki ya da daha çok İngilizce kelime, birlikte tek bir anlam taşıyor. Dil modunda “Kelime grubu” düğmesine (G) basın, sonra grubun ilk ve son kelimesine tıklayın. Fareyle sürüklemek de olur.",
+    ok: ["Asıl [[root cause]] başka yerde.", "Bu hafta [[on call]] kim?"],
+    no: [["Akşam [[deploy]] penceresi açık mı?", "tek kelime: tıklayın, İngilizce kelime"]] },
+];
+const GUIDE2 = [
+  { key: "supported", c: "--c4", k: "D", name: "Destekli",
+    plain: "Maddenin her iddiası koyu vurgulu sıralarda (ve ±1 komşularında) var. Aksiyonda iddia iştir: iş konuşuldu ve biri işi üstlendi ya da iş birine verildi; sahip ve zamanın doğruluğu desteği değiştirmez. İşi kimse üstlenmediyse, kimseye verilmediyse ya da kişi işi sonra reddettiyse madde desteklenmez: iş konuşulduysa K, hiç konuşulmadıysa Y. Pencerenin dışına yalnız iki şey için bakın: kişinin işi sonra reddetmesi ve açık sorunun toplantıda cevaplanması. D ya da K'dan sonra desteğin yerini seçin: 1 alıntılanan (koyu) sırada, 2 yalnız ±1 komşuda, 3 yalnız başka yerde.",
+    ok: ["Madde “Ali config'i günceller”; sıralarda Ali “config'i güncellerim” diyor"], no: [], off: ["v_supported"] },
+  { key: "partial", c: "--c3", k: "K", name: "Kısmen",
+    plain: "İddiaların bir kısmı var, bir kısmı yok ya da abartılmış.",
+    ok: ["Madde “Ali config'i günceller ve deploy eder”; konuşmada yalnız güncelleme geçiyor", "Aksiyon maddesi: iş konuşuluyor ama kimse üstlenmiyor ya da kişi sonra reddediyor"], no: [], off: ["v_partial", "v_assign"] },
+  { key: "unsupported", c: "--c1", k: "Y", name: "Desteksiz",
+    plain: "Transkriptte maddeyi destekleyen bir şey yok. Destek yalnız başka yerdeyse de D ya da K seçin, yer olarak 3 · başka yerde.",
+    ok: ["Maddedeki iş toplantıda hiç konuşulmuyor", "Açık soru toplantıda cevaplanmış"], no: [], off: ["v_unsupported", "v_oq"] },
+  { key: "cannot_judge", c: "--muted", k: "?", name: "Karar verilemez", plain: "Transkriptten karar verilemiyor.", ok: ["Madde o kadar belirsiz ki konuşmadaki hangi söze dayandığı anlaşılmıyor"], no: [], off: ["v_cannot"] },
+  { key: "err", c: "--c1", k: "1–4", name: "Ne yanlış? (kısmen ve desteksizde)",
+    plain: "1 uydurma: transkriptte hiç geçmeyen bir şey. 2 yanlış ayrıntı: kişi, sayı, tarih ya da ad yanlış. 3 abartı: söylenenden daha kesin ya da daha geniş. 4 diğer.", ok: ["Madde bir tarih veriyor ama toplantıda başka bir gün söylendi → 2"], no: [] },
+  { key: "ownertime", c: "--c5", k: "1 / 2", name: "Sahip ve zaman (aksiyonda, destekli ya da kısmen)",
+    plain: "Maddede yazan sahip ve zaman transkriptle uyuyor mu: 1 doğru, 2 yanlış. Maddede sahip ya da zaman yazmıyorsa sorulmaz. Bu cevaplar desteği değiştirmez.", ok: ["Madde “bugün” diyor ama toplantıda zaman söylenmedi → zaman 2"], no: [] },
+  { key: "type", c: "--c7", k: "R / T", name: "Tür doğru mu? (aksiyon maddelerinde zorunlu)",
+    plain: "Yalnız aksiyonlarda: R tür doğru. T tür yanlış; sonra 1 atama, 2 üstlenme, 3 görev değil. Türün tanımı yandaki kartta.", ok: ["Madde “atama” diyor ama konuşmada kişi işi kendisi üstleniyor (üstlenme olmalı)"], no: [], off: ["v_type"] },
+  { key: "section", c: "--c6", k: "E / H", name: "Bölüm doğru mu? (özet dışındaki maddelerde)",
+    plain: "Madde doğru bölümde mi: karar mı, aksiyon mu, takip mi, açık soru mu, risk mi? Tanımlar üstteki “bu maddenin türü” kartında ve okuma sorularında. Emin değilseniz maddenin dayandığı söze göre karar verin. H'den sonra doğru bölümü seçin; madde hiçbir bölüme ait değilse “hiçbiri”.",
+    ok: ["Madde “Aksiyon” bölümünde ama konuşmada kişi “belki bakarım” diyor (kaçamaklı söz, takip olmalı) → H"], no: [] },
+];
+const SECCARD = { decisions: () => "decision",
+  actions: (t) => t === "self_commitment" ? "task_B" : "task_A", follow_ups: () => "follow_up",
+  open_questions: () => "open_question", risks: () => "risk", summary: () => null };
+
+function fmt(text) {
+  const span = el("span", { class: "ex" });
+  text.split(/(\[\[.*?\]\])/).forEach((part) => { if (part.startsWith("[[")) span.append(el("mark", {}, part.slice(2, -2))); else if (part) span.append(part); });
+  return span;
+}
+function cardEl(g, hot) {
+  const d = el("div", { class: "card" + (hot ? " hot" : "") }); d.style.setProperty("--cc", `var(${g.c})`);
+  const t = el("div", { class: "t" }); if (g.k) t.append(el("kbd", {}, g.k)); t.append(g.name); d.append(t);
+  d.append(el("div", {}, g.plain));
+  for (const s of g.subs || []) { const r = el("div", { class: "ok" }); const b = el("span"); b.append(el("kbd", {}, s[0]), ` ${s[2]}: `, el("span", { class: "ex" }, s[3])); r.append(b); d.append(r); }
+  for (const x of g.ok || []) { const r = el("div", { class: "ok" }); r.append(fmt(x)); d.append(r); }
+  for (const [x, to] of g.no || []) { const r = el("div", { class: "no" }); const b = el("span"); b.append(fmt(x), el("span", { class: "to" }, ` → ${to}`)); r.append(b); d.append(r); }
+  if (g.pending) d.append(el("div", { class: "pending" }, g.pending));
+  if (g.off?.length) { const det = el("details"); det.append(el("summary", {}, "Resmi tanım (teacher ve panelin gördüğü metin)")); for (const o of g.off) det.append(el("p", {}, OFFICIAL[o])); d.append(det); }
+  return d;
+}
+function howto(step) {
+  const h = el("div", { class: "howto" }); h.append(el("b", {}, "Nasıl yapılır"));
+  const rows = step === 1 ? (PKT.lang ? [
+    ["Tıkla", "Kelimenin dili: İngilizce → İngilizce + Türkçe ek → isim → kısaltma → Türkçe"],
+    ["G", "Kelime grubu: G'ye ya da “Kelime grubu” düğmesine basın, sonra grubun ilk ve son kelimesine tıklayın (aynı sırada; sürüklemek de olur)"],
+    ["Sağ tık", "Kelimenin dilini doğrudan seç"], ["×", "Sağ üstteki listeden kelime grubunu sil"], ["Ctrl/⌘ + Z", "Son işlemi geri al (Shift ile yinele)"],
+    ["Bitir", "Baştan sona taradıktan sonra kutuyu işaretleyip “Paketi bitir”"]] : [
+    ["Oku", "Transkripti baştan sona okuyun"], ["Cevapla", "Alttaki üç soruyu ve iki puanı cevaplayın; tanımlar aşağıdaki kartlarda"],
+    ["Tutanağa geç", "Cevaplar tamamlanınca; geçtikten sonra değişmez"]]) : [
+    ["D K Y ?", "Destekli · kısmen · desteksiz · karar verilemez"], ["1 2 3", "Destek nerede: alıntılanan sıra · yalnız komşu · yalnız başka yerde"], ["1–4", "Kısmen ya da desteksizse ne yanlış"],
+    ["E / H", "Bölüm doğru mu (özet dışında); yanlışsa 1–6 ile doğru bölüm"], ["R / T", "Aksiyonda tür doğru / yanlış; yanlışsa 1, 2, 3 ile doğru tür"], ["1 / 2", "Aksiyonda sahip ve zaman doğru / yanlış"],
+    ["Tıklama", "Aynı cevaplar seçili maddenin düğmelerinde de var"], ["↑ ↓", "Maddeler arasında gezin"],
+    ["Geçiş", "Madde tam yargılanınca sonrakine kendiliğinden geçer"], ["Son", "Eksik karar/görev sorusu (Evet ise eksik sıraya tıklayın) ve puan, sonra “Paketi bitir”"]];
+  for (const [k, v] of rows) { const r = el("div"); r.append(el("kbd", {}, k), el("span", {}, v)); h.append(r); }
+  return h;
+}
+function section(G, head, nodes) {
+  if (head) G.append(el("p", { class: "ghead" }, head));
+  const g = el("div", { class: "grid" }); g.append(...nodes); G.append(g);
+}
+function renderGuide(step) {
+  const G = $(step === 1 ? "g1" : "g2"); G.textContent = ""; G.append(howto(step));
+  if (step === 1) {
+    const flow = GUIDE1.find((g) => g.flow);
+    if (PKT.lang) section(G, "Dil (işaretlenmeyen kelime Türkçe sayılır)", GUIDE1_LANG.map((g) => cardEl(g)));
+    else {
+      section(G, "Tanımlar (okuma soruları ve tutanaktaki bölümler)", GUIDE1.filter((g) => !g.flow).map((g) => cardEl(g)));
+      if (flow) { const box = el("div", { class: "stack" }); box.append(el("div", { class: "hint" }, flow.intro)); const ol = el("ol", { class: "flow" }); for (const f of flow.flow) ol.append(el("li", {}, f)); box.append(ol); section(G, flow.head, [box]); }
+    }
+  } else {
+    const it = REC.items[state.cur];
+    const v = it && state.verdict[it.id];
+    const key = it && SECCARD[it.section](it.type);
+    const typeCard = key ? cardEl(GUIDE1.find((x) => x.key === key), true)
+      : it ? cardEl({ c: "--muted", name: "Özet", plain: "Toplantının konusu ve vardığı yer; tek cümle. Türü yoktur.", ok: ["“Ekip search servisindeki latency artışını konuştu; sebep product feed'deki bozuk kayıtlar.”"], off: ["mv_summary"] }, true) : null;
+    section(G, null, [...(typeCard ? [typeCard] : []), ...GUIDE2.map((g) => cardEl(g, g.key === v))]);
+  }
+}
+
+function refresh() {
+  if (!REC) return;
+  // reading: a language packet is marked word by word; any other packet asks the reading
+  // questions under the transcript (protocol v3)
+  const langPkt = !!PKT.lang;
+  $("ledger").hidden = !langPkt; $("modes").hidden = !langPkt;
+  for (const id of ["scanlabel", "lock"]) $(id).hidden = !langPkt;
+  document.querySelector("#p1 .undo").hidden = !langPkt;
+  $("locksum").hidden = langPkt || state.locked;
+  if (!state.locked) {
+    renderTranscript($("t1"), 1); if (langPkt) renderUnits(); if (!$("g1").childElementCount) renderGuide(1);
+    if (!langPkt) { renderNatural($("natlock"), AT_LOCK); syncRadios(); lockReady(); }
+  } else { renderTranscript($("t2"), 2); renderItems(); renderGuide(2); renderNatural($("natural"), NAT.map(([k]) => k).filter((k) => k === "accept" || !state.ratedAtLock)); syncRadios(); }
+  if ($("scanned").checked) { $("locknote").textContent = ""; $("scanlabel").classList.remove("need"); }
+  $("mcat").setAttribute("aria-selected", String(state.mode !== "lang")); $("mlang").setAttribute("aria-selected", String(state.mode === "lang"));
+  $("modehint").textContent = state.mode !== "lang" ? ""
+    : !grp ? "Dil modu: kelimeye tıklayın; her tık kelimenin dilini değiştirir. Kelime grubu için “Kelime grubu” düğmesine (G) basın, sonra grubun ilk ve son kelimesine tıklayın."
+    : grp.note === "turn" ? "Grup aynı sıradaki kelimelerden olur: aynı sıradan son kelimeye tıklayın (vazgeçmek için Esc)."
+    : grp.start === null ? "Kelime grubu: grubun ilk kelimesine tıklayın (vazgeçmek için Esc)."
+    : "Şimdi grubun son kelimesine tıklayın. İlk kelimeye yeniden tıklamak seçimi bırakır.";
+  const summary = !$("locksum").hidden; // the lock summary never edits step 1 (review v2-3, RD)
+  $("undo").disabled = summary || state.locked || !past.length; $("redo").disabled = summary || state.locked || !future.length;
+  $("mlang").disabled = summary;
+  $("mgroup").hidden = state.mode !== "lang" || summary || state.locked; $("mgroup").setAttribute("aria-pressed", String(!!grp));
+  $("s0").className = "step " + (state.who ? "done" : "on");
+  $("s1").className = "step " + (!state.who ? "" : state.locked ? "done" : "on"); $("s2").className = "step " + (state.locked ? "on" : "");
+  $("finish").disabled = !state.locked || !REC.items.every(complete) || !missingDone() || !natDone();
+  renderSpots(); renderNow(); renderCoach();
+  output();
+  persist();
+}
+$("scanned").onchange = refresh;
+const fold = (band, btn) => () => { const f = $(band).classList.toggle("folded"); $(btn).textContent = f ? "? Ayrıntılı kılavuz" : "Kılavuzu gizle"; };
+$("undo").onclick = undo; $("redo").onclick = redo;
+$("fold1").onclick = fold("band1", "fold1"); $("fold").onclick = fold("band2", "fold");
+// consent (review v4r1 RD F6): the box must be ticked; its first time is kept (db, export)
+let consentedAt = null;
+const canStart = () => !!$("who").value.trim() && $("consent").checked;
+$("who").oninput = () => { $("start").disabled = !canStart(); };
+$("consent").onchange = () => { $("start").disabled = !canStart(); };
+$("who").onkeydown = (e) => { if (e.key === "Enter" && canStart()) $("start").click(); };
+$("start").onclick = async () => {
+  $("start").disabled = true; await ready;
+  state.who = $("who").value.trim(); consentedAt = consentedAt || Date.now();
+  MODE = location.hash === "#dil" ? "dil" : location.hash === "#dil2" ? "dil2" : $("pilotbox").checked ? "pilot" : "queue";
+  if (db) db.doc(`ann/${uid}`).set({ name: state.who, consented_at: consentedAt, ...(practicedAt ? { practiced_at: practicedAt } : {}) }).catch(() => setSave("Ad kaydedilemedi", true));
+  await nextPacket();
+};
+// a language packet ends here (no minutes); every other packet goes on with "Tutanağa geç"
+$("lock").onclick = async () => {
+  if (!$("scanned").checked) { $("locknote").textContent = "Bitirmek için önce soldaki kutuyu işaretleyin: transkripti baştan sona taradığınızı onaylar."; $("scanlabel").classList.add("need"); $("scanned").focus(); return; }
+  if (pop) closePop();
+  state.locked = true; state.locked_at = Date.now(); state.finished = true; state.finished_at = Date.now();
+  refresh(); await flush(); await nextPacket(true);
+};
+const missingDone = () => state.missing === "no" || (state.missing === "yes" && state.spots.length > 0);
+const SPOTCAT = [["task", "görev"], ["decision", "karar"], ["open", "açık soru"], ["followup", "takip"], ["other", "diğer"]];
+function renderSpots() {
+  const on = state.locked && state.missing === "yes";
+  $("spothint").hidden = !on;
+  const S = $("spots"); S.textContent = "";
+  if (!on) return;
+  for (const sp of state.spots) {
+    const row = el("div", { class: "unit" }); row.append(el("span", { class: "dot" }), el("span", {}, `sıra ${sp.turn} · ${Object.fromEntries(SPOTCAT)[sp.cat]}`));
+    const x = el("button", { class: "x", title: "Sil", "aria-label": "Sil" }, "×");
+    x.onclick = () => { state.spots = state.spots.filter((y) => y !== sp); refresh(); };
+    row.append(x); S.append(row);
+  }
+}
+// a click on a turn of the minutes step's transcript adds a missed spot (only after "Evet")
+$("t2").addEventListener("click", (e) => {
+  if (!REC || !state.locked || state.missing !== "yes") return;
+  const row = e.target.closest?.(".turn"); if (!row) return;
+  const turn = Number(row.dataset.turn);
+  if (pop) closePop();
+  pop = el("div", { class: "pop", role: "menu" });
+  pop.append(el("div", { class: "sep" }, `Sıra ${turn}: eksik olan ne?`));
+  SPOTCAT.forEach(([id, nm], n) => {
+    const b = el("button", {}); b.append(el("kbd", {}, String(n + 1)), nm); b.dataset.k = String(n + 1);
+    b.onclick = () => { if (!state.spots.some((x) => x.turn === turn && x.cat === id)) state.spots = [...state.spots, { turn, cat: id }]; closePop(); };
+    pop.append(b);
+  });
+  const cancel = el("button", {}, "Vazgeç (Esc)"); cancel.onclick = () => closePop(); pop.append(cancel);
+  document.body.append(pop);
+  const r = pop.getBoundingClientRect();
+  pop.style.left = Math.max(8, Math.min(e.clientX + 8, innerWidth - r.width - 8)) + "px";
+  pop.style.top = Math.max(8, Math.min(e.clientY + 8, innerHeight - r.height - 8)) + "px";
+  pop.querySelector("button").focus();
+});
+const RADIOS = { btask: "btask", bdec: "bdec", todo: "todo", missing: "missing" };
+function syncRadios() { for (const [k, name] of Object.entries(RADIOS)) for (const r of document.querySelectorAll(`input[name="${name}"]`)) { r.checked = r.value === state[k]; r.disabled = k !== "missing" && state.locked; } }
+for (const [k, name] of Object.entries(RADIOS)) for (const r of document.querySelectorAll(`input[name="${name}"]`)) r.onchange = () => { if (k !== "missing" && state.locked) return; state[k] = r.value; lockReady(); refresh(); };
+$("lsok").onclick = () => {
+  if ($("lsok").disabled || state.locked) return;
+  state.ratedAtLock = true; // the dialogue ratings were given here, before the minutes
+  state.locked = true; state.locked_at = Date.now(); $("p1").hidden = true; $("p2").hidden = false; refresh(); flush();
+};
+$("finish").onclick = async () => {
+  if ($("finish").disabled) return;
+  state.finished = true; state.finished_at = Date.now();
+  if (PKT.practice) { refresh(); practiceDone(); return; } // never saved, never queued
+  refresh(); await flush(); await nextPacket(true);
+};
+$("back").onclick = () => { const v = $("p1").hidden; $("p1").hidden = !v; $("locksum").hidden = !v; $("back").textContent = v ? "Doğrulamaya dön" : "Okuma cevaplarıma bak (salt okunur)"; if (v) { renderTranscript($("t1"), 1); syncRadios(); } };
+$("defs").textContent = DEFS;
+// the legend is drawn when a packet opens (it depends on the packet's language layer)
+
+
+// ---- Practice (user decision 2026-10-18: annotators knew the labels but not how to label). A
+// made-up packet opens before the first real one; COACH walks it step by step, each step done
+// when the page's own state shows it, and nothing of it is saved. "What now" lines (now1, now2)
+// name the current step in every packet.
+const verdictOf = (id) => state.verdict[id];
+const COACH = [
+  { btn: "Başlayalım", t: "Kısa, uydurma bir toplantıyı birlikte etiketleyeceğiz; burada yaptıklarınız kaydedilmez. Her paket iki adımdır: <b>önce</b> transkripti okuyup tutanağı görmeden birkaç soruyu cevaplarsınız; <b>sonra</b> tutanağın her maddesini transkriptle karşılaştırırsınız." },
+  { btn: "Okudum", t: "Transkripti baştan sona okuyun (8 sıra). Tanımlar <b>“? Ayrıntılı kılavuz”</b> düğmesinde." },
+  { t: "Soru 1: <b>Toplantıda bir görev var mı?</b> Sıra 4'te Mert testleri kendisi üstleniyor, sıra 5–6'da Elif Ayşe'ye iş veriyor ve Ayşe kabul ediyor. <b>Evet</b>'i seçin.", done: () => state.btask === "yes" },
+  { t: "Soru 2: <b>Karar alındı mı?</b> Sıra 3: “düzeltmeyi feature flag arkasında çıkarıyoruz” bir karar. <b>Evet</b>'i seçin.", done: () => state.bdec === "yes" },
+  { t: "Soru 3: tanımları düşünmeden, <b>sezginizle</b> cevaplayın: birinin yapılacaklar listesine yazacağı bir iş var mı? Burada <b>Evet</b>.", done: () => !!state.todo },
+  { t: "İki puanı verin (1 hiç katılmıyorum · 5 tamamen katılıyorum), sonra <b>“Tutanağa geç”</b>e basın. Geçtikten sonra bu cevaplar değişmez.", done: () => state.locked },
+  { t: "<b>Tutanak.</b> Sağda maddeler, solda transkript. Seçili maddenin dayandığı sıralar koyu, komşuları açık vurgulu. İlk madde (özet) sıra 1 ve 3'e dayanıyor ve doğru: <b>destekli</b> (<kbd>D</kbd>). Sonra <b>destek nerede?</b> Koyu sıralarda: <kbd>1</kbd>.", done: () => !!verdictOf("summary/0") && !!state.loc["summary/0"] },
+  { t: "Karar maddesi: <kbd>D</kbd>, yer <kbd>1</kbd>. Sonra <b>bölüm doğru mu?</b> Bu bir karar ve Karar bölümünde: <b>doğru</b> (<kbd>E</kbd>).", done: () => !!verdictOf("decisions/0") && !!state.loc["decisions/0"] && state.secOk["decisions/0"] !== undefined },
+  { t: "Aksiyon: Mert testleri yarın yazacak. <kbd>D</kbd>, yer <kbd>1</kbd>, bölüm <kbd>E</kbd>, tür doğru (“üstlenme”) <kbd>R</kbd>. Sonra <b>sahip</b> doğru <kbd>1</kbd>, <b>zaman</b> (“yarın”, sıra 4) doğru <kbd>1</kbd>.", done: () => complete(REC.items.find((x) => x.id === "actions/0")) },
+  { t: "Aksiyon: Ayşe release notlarını güncelleyecek. <b>Destek yalnız işe bakar</b>; iş transkriptte var: <kbd>D</kbd>, yer <kbd>1</kbd>, bölüm <kbd>E</kbd>, tür atama, doğru <kbd>R</kbd>. Sahip Ayşe, doğru <kbd>1</kbd>. Maddede “bugün” yazıyor ama toplantıda zaman söylenmedi: zaman <b>yanlış</b> <kbd>2</kbd>.", done: () => state.time["actions/1"] === "wrong" && complete(REC.items.find((x) => x.id === "actions/1")) },
+  { t: "Risk maddesi sıra 6'yı gösteriyor ama cache riski sıra 7'de, yani <b>yalnız komşu sırada</b>. Ayrıca “sürümü bir hafta erteledi” toplantıda hiç geçmiyor. <b>Kısmen</b> (<kbd>K</kbd>), yer <kbd>2</kbd> (komşu), ne yanlış: <b>uydurma</b> <kbd>1</kbd>, bölüm doğru <kbd>E</kbd>.", done: () => verdictOf("risks/0") === "partial" && state.loc["risks/0"] === "adj" && state.err["risks/0"] === "fabricated" && state.secOk["risks/0"] !== undefined },
+  { t: "Sıra 8'de Mert ticket açmayı üstleniyor ama tutanakta yok. Alttaki <b>“eksik karar ya da görev var mı?”</b> sorusunda <b>Evet</b>'i seçin, sonra soldaki transkriptte <b>sıra 8</b>'e tıklayıp <b>1 · görev</b>'i seçin.", done: () => state.spots.some((x) => x.turn === 8 && x.cat === "task") },
+  { t: "Gerçek paketlerde: madde transkriptte hiç yoksa <kbd>Y</kbd> ve ne yanlış; yanlış bölümdeyse <kbd>H</kbd> ve doğru bölümün rakamı. Son olarak puanı verin ve <b>“Paketi bitir”</b>e basın.", done: () => state.finished },
+];
+let coachAt = 0, coachHold = -1; // coachHold: a step reopened with "back" waits for "Devam"
+function renderCoach() {
+  const on = !!(PKT && PKT.practice && !state.finished);
+  $("coach").hidden = !on; if (!on) return;
+  while (coachAt !== coachHold && coachAt < COACH.length - 1 && COACH[coachAt].done && COACH[coachAt].done()) coachAt++;
+  const c = COACH[coachAt], met = !!(c.done && c.done());
+  $("coachstep").textContent = `${coachAt + 1} / ${COACH.length}`;
+  $("coachtext").innerHTML = c.t; // fixed strings above, never data
+  $("coachnext").hidden = !c.btn && !(met && coachAt < COACH.length - 1); $("coachnext").textContent = c.btn || "Devam";
+  $("coachback").disabled = coachAt === 0;
+}
+$("coachnext").onclick = () => { coachHold = -1; coachAt = Math.min(COACH.length - 1, coachAt + 1); renderCoach(); $("coachnext").blur(); };
+$("coachback").onclick = () => { coachAt = Math.max(0, coachAt - 1); coachHold = coachAt; renderCoach(); $("coachback").blur(); };
+// practised: this browser, or the annotator's own db document (another device)
+let practicedAt = null;
+const practiced = () => { try { if (localStorage.getItem("etiket:practiced")) return true; } catch (e) {} return !!practicedAt; };
+function openPractice() {
+  $("practicedone").hidden = true;
+  openPacket(JSON.parse(JSON.stringify(PRACTICE)), null, 0);
+  coachAt = 0; coachHold = -1; renderCoach();
+}
+function practiceDone() {
+  practicedAt = Date.now();
+  try { localStorage.setItem("etiket:practiced", String(practicedAt)); } catch (e) {}
+  if (db) db.doc(`ann/${uid}`).set({ name: state.who, consented_at: consentedAt, practiced_at: practicedAt }).catch(() => {});
+  REC = null; PKT = null; $("coach").hidden = true;
+  for (const id of ["p0", "p1", "p2", "pdone"]) $(id).hidden = true;
+  $("pq").hidden = false; $("practicedone").hidden = false;
+}
+$("practiceagain").onclick = () => openPractice();
+function chips(box, label, steps, at) {
+  box.textContent = ""; box.append(el("span", { class: "lbl" }, label));
+  steps.forEach((t, i) => box.append(el("span", { class: "st" + (i === at ? " on" : i < at ? " done" : "") }, `${i + 1} · ${t}`)));
+}
+function renderNow() {
+  if (!REC) return;
+  if (!state.locked && PKT.lang) {
+    chips($("now1"), "Şimdi", ["İngilizce kelimeleri işaretle", "“Taradım” kutusu", "Paketi bitir"], $("scanned").checked ? 2 : 0);
+  } else if (!state.locked) {
+    const answered = state.btask && state.bdec && state.todo, rated = AT_LOCK.every((k) => state.natural[k]);
+    const begun = state.btask || state.bdec || state.todo || AT_LOCK.some((k) => state.natural[k]);
+    const at = !begun ? 0 : !answered ? 1 : !rated ? 2 : 3;
+    chips($("now1"), "Şimdi", ["Transkripti oku", "Soruları cevapla", "Puanları ver", "Tutanağa geç"], at);
+  } else {
+    const it = REC.items[state.cur];
+    const steps = ["Destek: D / K / Y", "Yer, ne yanlış: 1–4", "Bölüm: E / H (yanlışsa doğrusu)", "Aksiyonda tür: R / T", "Sahip, zaman: 1 / 2", "Eksik var mı + puan", "Paketi bitir"];
+    const open = (k) => asks(it, k) && !state[k][it.id];
+    let at;
+    if (REC.items.every(complete)) at = missingDone() && natDone() ? 6 : 5;
+    else if (!it || !state.verdict[it.id]) at = 0;
+    else if (open("loc") || open("err")) at = 1;
+    else if (sectioned(it) && (state.secOk[it.id] === undefined || open("secAlt"))) at = 2;
+    else if (typed(it) && (state.typeOk[it.id] === undefined || open("typeFix"))) at = 3;
+    else at = 4;
+    chips($("now2"), "Şimdi", steps, at);
+  }
+}
+
+// ---- Saving: every change goes to this browser (localStorage) and to the artifact db, under
+// ann/<uid>/packets/<key>. On opening a packet the newer of the two copies wins.
+// <merge>
+// local.base is the _at of the db copy the local one was made from: a local copy wins only when
+// it is newer AND was made from the newest db copy (a stale tab's copy never wins).
+function pickNewer(local, remote) {
+  if (!local) return { body: remote || null, push: false };
+  if (!remote) return { body: local, push: true };
+  const fromNewest = (local.base || 0) >= (remote._at || 0);
+  return fromNewest && (local._at || 0) > (remote._at || 0) ? { body: local, push: true } : { body: remote, push: false };
+}
+// No answer is ever lost (user request 2026-11-12). Two different copies of one packet are
+// compared by their answers (SIG without the lock and finish flags): when one holds every answer
+// of the other it is the one to go on with; when each holds an answer the other lacks, the
+// annotator is asked. The copy that gives way is kept aside (keepAside), never dropped.
+const ANSWERS = ["lang", "phrases", "verdict", "typeOk", "typeFix", "secOk", "loc", "err", "owner", "time", "secAlt", "btask", "bdec", "todo", "missing", "spots", "natural", "ratedAtLock"];
+const given = (x) => x !== null && x !== undefined && x !== false;
+const answers = (b) => ANSWERS.reduce((n, k) => n + (!given(b[k]) ? 0 : typeof b[k] === "object" ? Object.keys(b[k]).length : 1), 0);
+// covers(a, b): every answer of b is in a, with the same value
+function covers(a, b) {
+  return ANSWERS.every((k) => {
+    const x = b[k], y = a[k];
+    if (!given(x)) return true;
+    if (typeof x !== "object") return x === y;
+    return given(y) && typeof y === "object" && Object.keys(x).every((i) => JSON.stringify(x[i]) === JSON.stringify(y[i]));
+  });
+}
+const STAGE = { open: 0, locked: 1, done: 2 };
+const stage = (b) => STAGE[b.status] ?? 0;
+const same = (a, b) => covers(a, b) && covers(b, a) && stage(a) === stage(b);
+// "a" or "b" when one copy holds all of the other's answers (the same answers: the further on,
+// then the newer); null when each holds an answer the other lacks, so only the annotator can say
+function settleRule(a, b) {
+  const ab = covers(a, b), ba = covers(b, a);
+  if (ab && ba) return stage(a) !== stage(b) ? (stage(a) > stage(b) ? "a" : "b") : (a._at || 0) >= (b._at || 0) ? "a" : "b";
+  return ab ? "a" : ba ? "b" : null;
+}
+// </merge>
+const PROTOCOL = "v4";
+const PAGE_VERSION = "56eb0fcf2912"; // also the guide version: covers the guide texts
+const PROMPT_VERSION = "c53c36817c12"; // sha256 of tanimlar.txt (teacher, panel and page)
+const MANIFEST_SHA256 = "42cd50d0134ae399111415b0930ebde4e86eb2bcba5aa0c8eeeedf535ee78e73"; // results/annotation/packets_v1.json
+// pilot or queue: the box on the name screen decides; a link opened with #pilot ticks it
+// (claude.ai passes the hash only when the link is opened with it)
+let MODE = "queue";
+const DIL2 = 5;
+$("pilotbox").checked = location.hash === "#pilot";
+const KEEP = ["protocol", "lang", "phrases", "mode", "locked", "finished", "verdict", "typeOk", "typeFix", "secOk", "loc", "err", "owner", "time", "secAlt", "btask", "bdec", "todo", "missing", "spots", "natural", "ratedAtLock", "started_at", "locked_at", "finished_at", "active_ms", "active_ms_by_mode", "lock_backs"];
+const SIG = ["lang", "phrases", "locked", "finished", "verdict", "typeOk", "typeFix", "secOk", "loc", "err", "owner", "time", "secAlt", "btask", "bdec", "todo", "missing", "spots", "natural", "ratedAtLock"];
+let db = null, uid = "local", PKT = null, writing = Promise.resolve(), lastSig = null, activeMs = 0, lastTick = Date.now();
+// baseFor[key]: _at of the db copy this tab works on (the one it last read or wrote)
+const baseFor = {}, baseOf = (k) => baseFor[k] || 0;
+// discardBefore[key]: when another copy was chosen over this tab's; older snapshots of this tab
+// waiting to be written are not written
+const discardBefore = {};
+let timer = null, claimAt = 0;
+const DEBOUNCE_MS = 1500, CLAIM_EVERY_MS = 3600 * 1000;
+window.__saved = 0;
+// active time, also per mode (spec §5.1, decision 21): the time before an event goes to the mode
+// the page was in until that event
+const modeMs = { cat: 0, lang: 0, step2: 0 };
+const curMode = () => (state.locked ? "step2" : state.mode === "lang" ? "lang" : "cat");
+for (const ev of ["mousedown", "keydown"]) document.addEventListener(ev, () => {
+  const now = Date.now();
+  if (!document.hidden && now - lastTick < 120000 && PKT) { activeMs += now - lastTick; modeMs[curMode()] += now - lastTick; }
+  lastTick = now;
+}, true);
+document.addEventListener("visibilitychange", () => { lastTick = Date.now(); });
+function setSave(text, warn) { $("save").textContent = text; $("save").style.color = warn ? "var(--warn)" : ""; }
+const sig = () => JSON.stringify(SIG.map((k) => state[k]));
+function snapshot() {
+  const body = { key: PKT.key, pos: PKT.pos, seed_id: PKT.seed_id, lang_layer: !!PKT.lang,
+    transcript_sha256: PKT.transcript_sha256, tokenizer: TOKENIZER, segmenter: PKT.segmenter || null, page_version: PAGE_VERSION,
+    prompt_version: PROMPT_VERSION, manifest_sha256: MANIFEST_SHA256,
+    status: state.finished ? "done" : state.locked ? "locked" : "open", labels: exportObj(), _at: Date.now() };
+  for (const k of KEEP) body[k] = state[k] ?? null;
+  body.protocol = "v4";
+  body.active_ms = (state.active_ms || 0) + activeMs;
+  const prev = state.active_ms_by_mode || {};
+  body.active_ms_by_mode = Object.fromEntries(Object.keys(modeMs).map((k) => [k, (prev[k] || 0) + modeMs[k]]));
+  body.lock_backs = state.lock_backs || 0;
+  return body;
+}
+const localKey = (key) => `etiket:${uid}:${key}`;
+function save() {
+  // this browser at once (with the base it was made from); the db after a pause (one write per
+  // burst of clicks, db.d.ts), or at once on lock, finish and when the tab is hidden
+  const body = snapshot(); body.base = baseOf(PKT.key);
+  try { localStorage.setItem(localKey(PKT.key), JSON.stringify(body)); }
+  catch (e) { setSave("Bu tarayıcıya kaydedilemedi: “Etiketlerimi indir” ile dosyaya alın", true); }
+  if (!db) { setSave("Yalnız bu tarayıcıya kaydedildi", true); return; }
+  clearTimeout(timer);
+  timer = setTimeout(flush, DEBOUNCE_MS);
+}
+function flush() {
+  clearTimeout(timer); timer = null;
+  if (!db || !PKT || PKT.practice) return writing;
+  const key = PKT.key, path = `ann/${uid}/packets/${key}`;
+  let body = snapshot();
+  const claimBody = MODE === "queue" && !linked() && PKT.pos > 0 && (state.locked !== claimLocked || state.finished || body._at - claimAt > CLAIM_EVERY_MS)
+    ? { uid, at: body._at, done: state.finished } : null; // keeps the claim alive, rarely
+  writing = writing.then(async () => {
+    if ((body._at || 0) <= (discardBefore[key] || 0)) return;
+    const cur = await db.doc(path).get();
+    const theirs = cur.exists ? cur.data() : null;
+    if (theirs && (theirs._at || 0) > baseOf(key) && !same(body, theirs)) {
+      // another tab or device saved other work: the annotator is asked unless one copy holds
+      // the other (user request 2026-11-12; this tab used to stop saving)
+      const mine = PKT && PKT.key === key ? snapshot() : body;
+      if (await settle(key, mine, "tab", theirs, "other") === theirs) {
+        discardBefore[key] = Date.now(); baseFor[key] = theirs._at || 0;
+        try { localStorage.setItem(localKey(key), JSON.stringify({ ...theirs, base: theirs._at || 0 })); } catch (e) {}
+        if (PKT && PKT.key === key) openPacket(PKT, theirs, theirs._at || 0);
+        setSave("Öteki kayıtla devam ediliyor; bu sekmedeki kenara ayrıldı");
+        return;
+      }
+      body = mine;
+    }
+    body.base = baseOf(key);
+    await db.doc(path).set(body);
+    baseFor[key] = body._at;
+    if (claimBody) { await db.doc(`claims/${key}`).set(claimBody); claimAt = body._at; claimLocked = state.locked; }
+    window.__saved++; setSave("Kaydedildi");
+  }).catch(() => setSave("Kaydedilemedi; sayfayı kapatmayın, bir sonraki işlemde yeniden denenecek", true));
+  return writing;
+}
+let claimLocked = false;
+document.addEventListener("visibilitychange", () => { if (document.hidden && timer) flush(); });
+window.addEventListener("pagehide", () => { if (timer) flush(); });
+// ---- Queue (spec §4.2-4.4): packets are handed out in queue order; claims/<key> says who has
+// one. My open packet comes first; then the second copy of a finished shared packet (to anyone
+// but its first annotator); then the first free packet. A packet untouched for ABANDON_MS is free.
+// <queue>
+const ABANDON_MS = 7 * 24 * 3600 * 1000;
+function nextKey(queue, claims, me, now) {
+  for (const [k, c] of Object.entries(claims)) if (c.uid === me && !c.done) return k;
+  // a claim names its owner and time; one without them (an acquire that never set) is free
+  const free = (c) => !c || !c.uid || typeof c.at !== "number" || (!c.done && now - c.at > ABANDON_MS);
+  for (const q of queue) {
+    if (q.role !== "overlap") continue;
+    const a = claims[q.key];
+    if (a && a.done && a.uid !== me && free(claims[q.key + "b"])) return q.key + "b";
+  }
+  for (const q of queue) if (free(claims[q.key])) return q.key;
+  return null;
+}
+// </queue>
+let QUEUE = null;
+const CHUNKS = {};
+async function claim(key) {
+  const ref = db.doc(`claims/${key}`);
+  const r = await ref.acquire({ holder: uid, ttlMs: 5000 });
+  if (!r.acquired) return false;
+  const cur = await ref.get(); const c = cur.exists ? cur.data() : null;
+  if (c && c.uid !== uid && (c.done || Date.now() - c.at <= ABANDON_MS)) return false;
+  await ref.set({ uid, at: Date.now(), done: false });
+  return true;
+}
+async function takeNext() {
+  const lost = {};
+  for (let tries = 0; tries < 20; tries++) {
+    // every claim (the queue has well under 1000 packets) plus mine on their own, so my open
+    // packet is never missed however the store pages a collection
+    const [all, mine] = await Promise.all([db.collection("claims").limit(1000).get(),
+      db.collection("claims").where("uid", "==", uid).limit(100).get()]);
+    const claims = Object.fromEntries([...all.docs, ...mine.docs].map((d) => [d.id, d.data()]));
+    Object.assign(claims, lost);
+    const key = nextKey(QUEUE, claims, uid, Date.now());
+    if (!key) return null;
+    if (claims[key]?.uid === uid || await claim(key)) return key;
+    lost[key] = { uid: "?", at: Date.now(), done: false }; // someone else got it: try the next one
+  }
+  return null;
+}
+async function packetFor(key) {
+  const base = key.endsWith("b") ? key.slice(0, -1) : key;
+  const q = QUEUE.find((x) => x.key === base);
+  CHUNKS[q.chunk] = CHUNKS[q.chunk] || await loadJson(`packets/${String(q.chunk).padStart(3, "0")}.json`);
+  const p = CHUNKS[q.chunk].find((x) => x.key === base);
+  return key === base ? p : { ...p, key };
+}
+async function openFromQueue() {
+  if (!db || linked()) return openLocal();
+  $("nextpkt").disabled = true;
+  try {
+    let key;
+    try { key = await takeNextOnce(); }
+    catch (e) { // a transient db error (db.d.ts: retry once after a short randomized delay)
+      await new Promise((r) => setTimeout(r, 300 + Math.random() * 500));
+      key = await takeNextOnce();
+    }
+    if (!key) return showDone();
+    const p = await packetFor(key);
+    const m = await savedFor(key);
+    openPacket(p, m.body, m.remoteAt);
+    persist(true); flush();
+  } catch (e) {
+    setSave("Paket alınamadı; bağlantınızı denetleyip birazdan yeniden deneyin", true);
+  } finally { $("nextpkt").disabled = false; }
+}
+
+// ---- Without signing in (user decision 2026-10-18): no db, no claims. The link names the
+// packets: #q<a>-<b> the first copies at queue positions a..b, #b<a>-<b> the second copies of the
+// shared packets among them. Labels stay in this browser (uid "local") and leave by export.
+let ASSIGN = null;
+// a packet list from the link (#e<n>, #q, #b): used signed in too, then without queue claims
+const linked = () => /^#(e[1-9]$|[qb]\d)/.test(location.hash);
+async function localKeys() {
+  // protocol v4: #e1..#e4 name one annotator's list (build_page.assign: random within strata,
+  // second copies spread among the first ones)
+  const e = /^#e([1-9])$/.exec(location.hash);
+  const m = /^#([qb])(\d+)-(\d+)$/.exec(location.hash);
+  if (!e && !m) return null;
+  QUEUE = QUEUE || await loadJson("queue.json"); // packetFor() finds a packet's chunk here
+  if (e) { ASSIGN = ASSIGN || await loadJson("assign.json"); return ASSIGN.annotators[e[1]] || []; }
+  const [lo, hi] = [Number(m[2]), Number(m[3])];
+  const inRange = QUEUE.filter((q) => q.pos >= lo && q.pos <= hi);
+  return m[1] === "q" ? inRange.map((q) => q.key) : inRange.filter((q) => q.role === "overlap").map((q) => q.key + "b");
+}
+async function openLocal() {
+  const keys = await localKeys();
+  if (!keys) {
+    REC = null; PKT = null;
+    for (const id of ["p0", "p1", "p2", "pdone"]) $(id).hidden = true;
+    $("pq").hidden = false; $("nologin").hidden = false;
+    $("nologin").textContent = "Giriş yapmadan çalışıyorsunuz: sayfayı size verilen bağlantıyla açın (sonu #e1 ya da #q1-20 gibi biten). Bu bağlantı hangi paketleri etiketleyeceğinizi söyler.";
+    return;
+  }
+  // progress (user request 2026-11-08): the first unfinished packet opens; the header shows its
+  // place in the list and how many are done
+  const saved = [];
+  for (const key of keys) saved.push(await savedFor(key));
+  const done = saved.filter((m) => m.body && m.body.status === "done").length;
+  const i = saved.findIndex((m) => !m.body || m.body.status !== "done");
+  $("pktprogress").hidden = false;
+  $("pktprogress").textContent = i < 0 ? `${keys.length} paketin hepsi tamamlandı` : `Paket ${i + 1} / ${keys.length} · ${done} tamamlandı`;
+  if (i < 0) return showDone();
+  const m = saved[i];
+  openPacket(await packetFor(keys[i]), m.body, m.remoteAt); if (m.push) { persist(true); flush(); }
+}
+// ---- Copies of a packet (user request 2026-11-12): nothing an annotator did is ever lost.
+const WHERE = { local: "Bu tarayıcıdaki kayıt", db: "Hesabınızdaki kayıt", file: "Dosyadaki kayıt",
+  tab: "Bu sekmedeki kayıt", other: "Başka bir sekmede ya da cihazda kaydedilen", guest: "Giriş yapmadan bu tarayıcıda kaydedilen" };
+const STAGENAME = { open: "okuma adımında", locked: "tutanak adımında", done: "bitmiş" };
+const describe = (b, where) => `${WHERE[where]}: ${STAGENAME[b.status] || "?"}, ${answers(b)} cevap, ${new Date(b._at || 0).toLocaleString("tr-TR")}`;
+let asking = Promise.resolve();
+// one question at a time; the dialog covers the desk until it is answered
+function ask(key, a, aw, b, bw) {
+  const run = () => new Promise((resolve) => {
+    $("conflictkey").textContent = `Kayıt ${key}`;
+    $("conflicta").textContent = describe(a, aw); $("conflictb").textContent = describe(b, bw);
+    $("conflict").hidden = false; $("conflicta").focus();
+    const done = (x) => { $("conflict").hidden = true; $("conflicta").onclick = $("conflictb").onclick = null; resolve(x); };
+    $("conflicta").onclick = () => done("a"); $("conflictb").onclick = () => done("b");
+  });
+  const p = asking.then(run); asking = p; return p;
+}
+// a copy that gives way: <key>:replaced-<_at> here, <key>-replaced-<_at> in the db
+// (labels_from_db skips a file whose name is not its key; an export lists it under archived)
+async function keepAside(key, body) {
+  if (!body || !answers(body)) return;
+  const tag = `replaced-${body._at || 0}`;
+  try { localStorage.setItem(localKey(key) + ":" + tag, JSON.stringify(body)); }
+  catch (e) { setSave("Bu tarayıcıya kaydedilemedi: “Etiketlerimi indir” ile dosyaya alın", true); }
+  if (db) { try { await db.doc(`ann/${uid}/packets/${key}-${tag}`).set(body); } catch (e) {} }
+}
+// which of two copies to go on with (aw, bw: where each comes from, for the question); the
+// other is kept aside unless it is the same
+async function settle(key, a, aw, b, bw) {
+  if (!a || !b) return a || b;
+  const win = (settleRule(a, b) || await ask(key, a, aw, b, bw)) === "a" ? a : b;
+  const lose = win === a ? b : a;
+  if (!same(win, lose)) await keepAside(key, lose);
+  return win;
+}
+// the order of two copies that only the annotator could settle, for listing: the further on, the
+// more answers, the newer
+const ahead = (a, b) => !b || stage(a) > stage(b) || (stage(a) === stage(b)
+  && (answers(a) > answers(b) || (answers(a) === answers(b) && (a._at || 0) > (b._at || 0))));
+// every copy this browser and the account hold (any uid of this browser, the db, the copies kept
+// aside): per packet the copy to go on with under packets, every other one under archived with the
+// name it is kept under (kept_as). The same copy found twice is listed once.
+async function collectAll() {
+  const best = {}, rest = [], seen = new Set();
+  const once = (b) => { const id = `${b.key}|${b._at}|${b.status}|${JSON.stringify(ANSWERS.map((k) => b[k] ?? null))}`; if (seen.has(id)) return false; seen.add(id); return true; };
+  const offer = (b, keptAs) => {
+    if (!b || typeof b !== "object" || b.key === undefined || !once(b)) return;
+    if (keptAs || b.protocol !== PROTOCOL) { rest.push(keptAs ? { ...b, kept_as: keptAs } : b); return; }
+    const k = String(b.key), cur = best[k];
+    if (!cur) { best[k] = b; return; }
+    if (same(b, cur)) { if ((b._at || 0) > (cur._at || 0)) best[k] = b; return; } // one copy saved twice
+    const r = settleRule(b, cur), win = r === "a" || (r === null && ahead(b, cur)) ? b : cur;
+    best[k] = win; rest.push(win === b ? cur : b);
+  };
+  try {
+    for (let i = 0; i < localStorage.length; i++) {
+      const k = localStorage.key(i);
+      if (!k || !k.startsWith("etiket:") || k === "etiket:practiced") continue;
+      const [, key, ...tag] = k.slice("etiket:".length).split(":");
+      let b = null; try { b = JSON.parse(localStorage.getItem(k)); } catch (e) {}
+      offer(b, tag.length ? `${key}:${tag.join(":")}` : null);
+    }
+  } catch (e) {}
+  if (db) {
+    const snap = await db.collection(`ann/${uid}/packets`).limit(1000).get();
+    for (const d of snap.docs) { const b = d.data(); offer(b, b && d.id !== String(b.key) ? d.id : null); }
+  }
+  const order = (a, b) => String(a.key).localeCompare(String(b.key), "tr", { numeric: true }) || (a._at || 0) - (b._at || 0);
+  return { packets: Object.values(best).sort(order), archived: rest.sort(order) };
+}
+async function exportLabels() {
+  await ready;
+  if (timer) await flush(); // the open packet's last answers go into the file too
+  let packets = [], archived = [];
+  try { ({ packets, archived } = await collectAll()); }
+  catch (e) { setSave("Hesabınızdaki kayıtlar okunamadı; bağlantınızı denetleyip yeniden deneyin", true); return; }
+  const name = (state.who || $("who").value || "etiketleyici").trim();
+  const head = { format: "etiket-export-v1", name, consented_at: consentedAt, practiced_at: practicedAt, page_version: PAGE_VERSION, exported_at: new Date().toISOString() };
+  const text = JSON.stringify({ ...head, packet_count: packets.length, archived_count: archived.length, packets, archived }, null, 1);
+  const filename = `etiketler_${name.replace(/[^\p{L}\p{N}-]+/gu, "_")}_${new Date().toISOString().slice(0, 10)}.json`;
+  let dl = null;
+  try { dl = window.claude && window.claude.use ? await window.claude.use("downloads") : null; } catch (e) { dl = null; }
+  if (dl) {
+    try { await dl.save({ filename, data: text }); setSave(`Dosya kaydedildi: ${packets.length} paket`); return; }
+    catch (e) { if (e && e.code === "declined") { setSave("İndirme iptal edildi", true); return; } }
+  }
+  showParts(exportParts(head, packets, archived));
+  $("exportnote").textContent = `${packets.length} paket`;
+}
+// The text to copy when no file can be saved comes in parts short enough for any text box (user
+// report 2026-11-12: a copied export was cut at 65 536 characters and lost three packets). Each
+// part is a whole export of its own, on one line; its head says how many packets it holds, so an
+// import tells a part that was cut.
+const PART_CHARS = 30000;
+function exportParts(head, packets, archived) {
+  const items = [...packets.map((b) => ["packets", b]), ...archived.map((b) => ["archived", b])];
+  const groups = [];
+  let cur = [], size = 0;
+  for (const it of items) {
+    const n = JSON.stringify(it[1]).length;
+    if (cur.length && size + n > PART_CHARS) { groups.push(cur); cur = []; size = 0; }
+    cur.push(it); size += n;
+  }
+  if (cur.length || !groups.length) groups.push(cur);
+  return groups.map((g, i) => {
+    const of = (w) => g.filter(([x]) => x === w).map(([, b]) => b);
+    const [p, a] = [of("packets"), of("archived")];
+    return JSON.stringify({ ...head, part: i + 1, parts: groups.length, packet_count: p.length, archived_count: a.length, packets: p, archived: a });
+  });
+}
+function showParts(parts) {
+  const box = $("exportparts"); box.textContent = "";
+  parts.forEach((t, i) => {
+    const d = el("div", { style: "display:grid; gap:4px" });
+    const ta = el("textarea", { readonly: "", id: i ? `exporttext${i + 1}` : "exporttext" }); ta.value = t;
+    const b = el("button", { class: "btn", type: "button" }, parts.length > 1 ? `Parça ${i + 1}'i kopyala` : "Metni kopyala");
+    const note = el("span", { class: "hint" }, `Parça ${i + 1} / ${parts.length} · ${t.length} karakter`);
+    b.onclick = () => {
+      try { navigator.clipboard.writeText(ta.value).then(() => { note.textContent = `Parça ${i + 1} / ${parts.length} kopyalandı`; }, () => { ta.select(); note.textContent = "Kopyalanamadı: metin seçili, Ctrl/⌘ + C ile kopyalayın"; }); }
+      catch (e) { ta.select(); note.textContent = "Metin seçili, Ctrl/⌘ + C ile kopyalayın"; }
+    };
+    const row = el("div"); row.append(b, " ", note);
+    d.append(ta, row); box.append(d);
+  });
+  $("exportbox").hidden = false;
+  $("exporttext").focus(); $("exporttext").select();
+}
+$("export").onclick = () => exportLabels();
+$("exportclose").onclick = () => { $("exportbox").hidden = true; };
+// ---- Import (user request 2026-11-08): a file saved with "Etiketlerimi indir" brings its packets
+// back into this browser and, when signed in, into the account, whatever browser saved it. Each
+// packet goes through settle() with the copy here, so a copy that gives way is kept aside; the
+// file's archived copies are kept too. The keys are those unpack_export.py accepts.
+const IMPORT_KEY = /^(?:[1-9][0-9]*b?|p[0-9a-f]{8}|d[1-9][0-9]*(?:r2)?)$/;
+// a file cut short (user report 2026-11-12: a copied export ended at 65 536 characters): the
+// packets that are whole are taken, the cut one and what followed are not in the text
+function salvage(text) {
+  const at = text.indexOf('"packets"'), open = at < 0 ? -1 : text.indexOf("[", at);
+  if (!/"format"\s*:\s*"etiket-export-v1"/.test(text) || open < 0) return null;
+  const head = text.slice(0, at), field = (k) => { const m = new RegExp(`"${k}"\\s*:\\s*("(?:[^"\\\\]|\\\\.)*"|\\d+)`).exec(head); return m ? JSON.parse(m[1]) : null; };
+  const packets = [];
+  let depth = 0, start = -1, str = false, esc = false;
+  for (let i = open + 1; i < text.length; i++) {
+    const c = text[i];
+    if (str) { if (esc) esc = false; else if (c === "\\") esc = true; else if (c === '"') str = false; continue; }
+    if (c === '"') str = true;
+    else if (c === "{") { if (depth++ === 0) start = i; }
+    else if (c === "}") { if (--depth === 0) { try { packets.push(JSON.parse(text.slice(start, i + 1))); } catch (e) {} } }
+    else if (c === "]" && depth === 0) break;
+  }
+  return { format: "etiket-export-v1", name: field("name"), consented_at: field("consented_at"), part: field("part"), parts: field("parts"), packet_count: field("packet_count"), packets, archived: [] };
+}
+async function importLabels(text) {
+  await ready;
+  // the open packet's pending db write goes out before anything is compared
+  if (timer) await flush();
+  let doc = null, cut = false;
+  try { doc = JSON.parse(text); } catch (e) { doc = salvage(text); cut = !!doc; }
+  if (!doc || doc.format !== "etiket-export-v1" || !Array.isArray(doc.packets)) return "Bu metin bir “Etiketlerimi indir” dosyası değil";
+  // the head says how many packets the file holds: fewer means the text was cut
+  if (typeof doc.packet_count === "number" && doc.packets.length < doc.packet_count) cut = true;
+  let took = 0, kept = 0, bad = 0, aside = 0;
+  for (const body of doc.packets) {
+    if (!body || !IMPORT_KEY.test(String(body.key)) || body.protocol !== PROTOCOL || !(body.status in STAGE)) { bad++; continue; }
+    const key = String(body.key);
+    let m;
+    try { m = await savedFor(key); } catch (e) { bad++; continue; }
+    if (await settle(key, body, "file", m.body, m.push ? "local" : "db") !== body) { kept++; continue; }
+    // saved now: a tab still working on an older copy sees a newer one and asks
+    const copy = { ...body, file_at: body._at || 0, _at: Date.now(), base: m.remoteAt };
+    try { if (db) await db.doc(`ann/${uid}/packets/${key}`).set(copy); } catch (e) { bad++; continue; }
+    try { localStorage.setItem(localKey(key), JSON.stringify(copy)); } catch (e) {}
+    baseFor[key] = db ? copy._at : baseOf(key);
+    took++;
+  }
+  for (const b of Array.isArray(doc.archived) ? doc.archived : []) {
+    if (!b || !IMPORT_KEY.test(String(b.key))) continue;
+    const tag = `file-${b._at || 0}`;
+    try { if (!localStorage.getItem(localKey(b.key) + ":" + tag)) localStorage.setItem(localKey(b.key) + ":" + tag, JSON.stringify(b)); } catch (e) {}
+    if (db) { try { const r = db.doc(`ann/${uid}/packets/${b.key}-${tag}`); if (!(await r.get()).exists) await r.set(b); } catch (e) {} }
+    aside++;
+  }
+  // a finished packet in the file means the practice was done in the browser that saved it
+  // (user report 2026-11-09: #e1 restored 11 packets, then got the practice again)
+  let practice = false;
+  if (!practiced() && doc.packets.some((b) => b && b.status === "done")) {
+    practicedAt = Date.now(); practice = true;
+    try { localStorage.setItem("etiket:practiced", String(practicedAt)); } catch (e) {}
+    // the same three fields Başla writes; skipped before a consent is known, so it never blanks one
+    if (db && consentedAt) db.doc(`ann/${uid}`).set({ name: state.who || $("who").value.trim(), consented_at: consentedAt, practiced_at: practicedAt }).catch(() => {});
+    if (PKT && PKT.practice) { REC = null; PKT = null; $("coach").hidden = true; }
+  }
+  if ((took || !PKT) && state.who) await openFromQueue();
+  return (doc.parts > 1 ? `Parça ${doc.part} / ${doc.parts}: ` : "")
+    + (cut ? `Dosya kesik (${text.length} karakterde bitiyor${typeof doc.packet_count === "number" ? `; ${doc.packet_count} paketten ${doc.packets.length} paket okunabildi` : ""}): tamamı okunabilen paketler alındı, eksikler için dosyayı yeniden alın. ` : "")
+    + `${took} paket yüklendi` + (practice ? ", alıştırma yapılmış sayıldı" : "") + (kept ? `, ${kept} pakette buradaki kayıt kaldı` : "")
+    + (aside ? `, ${aside} eski kopya saklandı` : "") + (bad ? `, ${bad} paket alınamadı` : "");
+}
+$("import").onclick = () => { $("importbox").hidden = false; $("importnote").textContent = ""; };
+$("importclose").onclick = () => { $("importbox").hidden = true; };
+$("importfile").onchange = async () => { const f = $("importfile").files[0]; if (f) $("importtext").value = await f.text(); };
+$("importgo").onclick = async () => {
+  $("importgo").disabled = true;
+  try { $("importnote").textContent = await importLabels($("importtext").value); }
+  finally { $("importgo").disabled = false; }
+};
+async function takeNextOnce() { QUEUE = QUEUE || await loadJson("queue.json"); return takeNext(); }
+function showDone() {
+  REC = null; PKT = null;
+  for (const id of ["p0", "p1", "p2", "pq"]) $(id).hidden = true;
+  $("pdone").hidden = false;
+}
+function persist(force) {
+  if (!PKT || !state.who || PKT.practice) return; // the practice packet is never saved
+  const s = sig(); if (!force && s === lastSig) return;
+  lastSig = s; save();
+}
+async function savedFor(key) {
+  const read = (k) => { try { return JSON.parse(localStorage.getItem(k) || "null"); } catch (e) { return null; } };
+  let local = read(localKey(key)), remote = null;
+  if (db) { try { const d = await db.doc(`ann/${uid}/packets/${key}`).get(); remote = d.exists ? d.data() : null; } catch (e) {} }
+  const remoteAt = remote ? remote._at || 0 : 0;
+  // a body saved by an older protocol's page is no v4 answer: kept aside under <key>:<protocol>
+  // here and <key>-<protocol> in the db (no protocol field: the v1/v2 pages), and labelled again
+  if (local && local.protocol !== PROTOCOL) {
+    const tag = local.protocol || "v2";
+    try {
+      if (!localStorage.getItem(localKey(key) + ":" + tag)) localStorage.setItem(localKey(key) + ":" + tag, JSON.stringify(local));
+      localStorage.removeItem(localKey(key)); // so an export never lists it as an answer
+    } catch (e) {}
+    local = null;
+  }
+  if (remote && remote.protocol !== PROTOCOL) {
+    try { const a = db.doc(`ann/${uid}/packets/${key}-${remote.protocol || "v2"}`); if (!(await a.get()).exists) await a.set(remote); } catch (e) {}
+    remote = null;
+  }
+  let body;
+  if (local && remote && (local.base || 0) < remoteAt && !same(local, remote)) {
+    body = await settle(key, local, "local", remote, "db"); // two lines of work: ask unless one holds the other
+  } else {
+    body = pickNewer(local, remote).body; // this browser's copy made from the newest db copy, or the db's
+    const other = body === local ? remote : local;
+    if (body && other && !same(body, other) && !covers(body, other)) await keepAside(key, other);
+  }
+  // labels made in this browser before signing in (uid "local") join the account once; the copy
+  // moves aside under its own name so it is asked about only once
+  const guest = uid !== "local" ? read(`etiket:local:${key}`) : null;
+  if (guest && guest.protocol === PROTOCOL) {
+    body = await settle(key, guest, "guest", body, body === local ? "local" : "db");
+    try { localStorage.setItem(`etiket:local:${key}:joined-${guest._at || 0}`, JSON.stringify(guest)); localStorage.removeItem(`etiket:local:${key}`); } catch (e) {}
+  }
+  // this browser keeps the copy chosen, so the same question is not asked again
+  if (body && body !== local) { try { localStorage.setItem(localKey(key), JSON.stringify({ ...body, base: remoteAt })); } catch (e) {} }
+  return { body, push: !!body && body !== remote, remoteAt };
+}
+function openPacket(pkt, saved, remoteAt) {
+  if (timer) flush(); // the packet left behind: its pending db write goes out first
+  REC = pkt; PKT = pkt; TOK = tokenize(pkt.turns, pkt.sents);
+  Object.assign(state, { lang: {}, cats: {}, phrases: [], mode: pkt.lang ? "lang" : "cat", locked: false, finished: false, verdict: {}, typeOk: {}, typeFix: {}, secOk: {}, loc: {}, err: {}, owner: {}, time: {}, secAlt: {},
+    btask: null, bdec: null, todo: null, missing: null, spots: [], natural: {}, ratedAtLock: false, cur: 0, started_at: Date.now(), locked_at: null, finished_at: null, active_ms: 0, active_ms_by_mode: {}, lock_backs: 0 });
+  if (saved) for (const k of KEEP) if (saved[k] !== undefined && saved[k] !== null) state[k] = JSON.parse(JSON.stringify(saved[k]));
+  past.length = 0; future.length = 0; activeMs = 0; lastTick = Date.now();
+  for (const k of Object.keys(modeMs)) modeMs[k] = 0;
+  $("locksum").hidden = true;
+  if (!pkt.lang) state.mode = "cat";
+  sel = []; anchor = null;
+  nextId = Math.max(0, ...state.phrases.map((x) => x.id)) + 1;
+  $("modes").hidden = !pkt.lang;
+  lastSig = sig();
+  baseFor[pkt.key] = remoteAt || 0; clearTimeout(timer); timer = null;
+  claimAt = Date.now(); claimLocked = state.locked; // claim() or the open packet's claim is fresh
+  $("p0").hidden = true; $("pdone").hidden = true; $("pq").hidden = true; $("p1").hidden = state.locked; $("p2").hidden = !state.locked;
+  $("scanned").checked = state.locked; $("g1").textContent = "";
+  $("scantext").textContent = pkt.lang ? "Transkripti baştan sona taradım; kaçırdığım İngilizce kelime ya da birim yok."
+    : "Transkripti baştan sona taradım; kaçırdığım birim yok. (Bu pakette dil işaretlemesi yok.)";
+  renderLegend();
+  $("recmeta").textContent = `${state.who} · ${pkt.practice ? "alıştırma" : pkt.lang_only ? "dil" : MODE === "pilot" ? "pilot" : "kuyruk"} · kayıt ${pkt.key} · ${pkt.turns.length} sıra · ${WORDS.length} kelime · ${pkt.items.length} madde`;
+  refresh();
+}
+async function loadJson(path) { const r = await fetch(path); if (!r.ok) throw new Error(path); return r.json(); }
+async function nextPacket(auto) {
+  // the language set marks words only: no practice needed. #dil: reader 1, every packet;
+  // #dil2 (protocol v4): reader 2, the first DIL2 packets under their own keys (d<pos>r2)
+  const dilMode = MODE === "dil" || MODE === "dil2";
+  if (!dilMode && !practiced()) return openPractice();
+  if (MODE === "pilot" || dilMode) {
+    let list = await loadJson(dilMode ? "dil.json" : "pilot.json");
+    if (MODE === "dil2") list = list.slice(0, DIL2).map((p) => ({ ...p, key: p.key + "r2" }));
+    for (const p of list) {
+      const m = await savedFor(p.key);
+      if (!m.body || m.body.status !== "done") { openPacket(p, m.body, m.remoteAt); if (m.push) { persist(true); flush(); } return; }
+    }
+    return showDone();
+  }
+  if (auto) return openFromQueue();
+  REC = null; PKT = null;
+  for (const id of ["p0", "p1", "p2", "pdone"]) $(id).hidden = true;
+  $("pq").hidden = false;
+}
+$("nextpkt").onclick = () => openFromQueue();
+const ready = (async () => {
+  const use = window.claude && window.claude.use ? (n) => window.claude.use(n) : async () => null;
+  try {
+    const [d, u] = await Promise.all([use("db"), use("user")]);
+    const id = u ? await u.id() : null;
+    if (d && id) {
+      db = d; uid = id;
+      const me = await db.doc(`ann/${uid}`).get();
+      if (me.exists) { practicedAt = me.data().practiced_at || null; consentedAt = me.data().consented_at || null; }
+      if (consentedAt) $("consent").checked = true;
+      if (me.exists && !$("who").value) { $("who").value = me.data().name || ""; }
+      $("start").disabled = !canStart();
+    }
+  } catch (e) { db = null; }
+  if (!db) setSave("Giriş yok: kayıt yalnız bu tarayıcıda; bitince “Etiketlerimi indir”", true);
+})();
+</script>

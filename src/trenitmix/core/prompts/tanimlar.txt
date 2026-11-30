@@ -1,0 +1,22 @@
+Taahhüt türleri:
+- assignment (atama): Bir konuşmacı belirli bir kişiye somut bir iş veriyor ve o kişi kabul ediyor ya da itiraz etmiyor. Örnek: "Mert, sen config'e bakar mısın?" — "Tamam, bakarım."
+- self_commitment (kesin üstlenme): Konuşmacı somut bir işi kaçamaksız kendisi üstleniyor. Örnek: "Yarın log'ları ben toplarım."
+- hedged (kaçamaklı söz): Niyet bildiren ama bağlamayan ya da koşullu söz. Tek bir kaçamak sözcüğü ("belki", "galiba", "bir bakarım", "fırsat bulursam", "vakit olursa") sözü hedged yapar. Örnek: "Ben de biraz bakınırım belki metrics tarafına."
+- unowned (sahipsiz çağrı): Herkese ya da belirsiz birine yöneltilmiş çağrı; işi tek bir kişi üstlenmiyor. Örnek: "Herkes kendi tarafında bir kez daha gözden geçirsin."
+- meeting_chore (toplantı işi): Toplantının kendisiyle ilgili iş: not tutmak ya da paylaşmak, davet atmak, toplantıyı yeniden planlamak. Kesin üstlenilse bile bu türdür. Örnek: "Notlarımı ekipte paylaşırım."
+- deferral (erteleme): Bir konu sonraya ya da başka bir toplantıya bırakılıyor; ortada birinin yapacağı somut bir iş yok. Örnek: "Bunu bir sonraki toplantıya taşıyalım."
+- scheduling (planlama): İleride bir toplantının ya da etkinliğin zamanı belirleniyor; kimse somut bir iş üstlenmiyor. Örnek: "Perşembe tekrar bir araya gelelim."
+
+Taahhüt kuralları:
+1. İşi başkası verdiyse assignment, kişi kendisi üstlendiyse self_commitment.
+2. Kaçamak yoksa ve iş somutsa self_commitment; tek bir kaçamak sözcüğü varsa hedged.
+3. Toplantı işi kesin üstlenilse bile meeting_chore'dur.
+4. Soru yetmez: soru biçimindeki bir istek ("bakar mısın?") cevapsız kalır ya da reddedilirse assignment değildir. Buyruk biçimindeki bir atamaya ("Ece, approval gate'i sen ekle") itiraz edilmezse atama kabul edilmiş sayılır.
+5. Toplantı sırasında yapılıp bitirilen iş ("şimdi ekrana açıyorum") taahhüt değildir.
+6. Teşhis testi: "Bu iş o kişinin yapılacaklar listesinde çıkar mı?" Çıkmıyorsa assignment ya da self_commitment değildir.
+Görev yalnız assignment ve self_commitment'tır.
+
+Karar türleri:
+- substantive (esas karar): Toplantıda bir seçenek seçildi. Örnek: "Tamam, Redis ile gidiyoruz."
+- procedural (usul kararı): Kararın nasıl ya da kim tarafından verileceği belirlendi. Örnek: "Son kararı mimari kurul versin."
+Erteleme, planlama, kararsızlık beyanı ve öneri karar değildir.

@@ -1,0 +1,103 @@
+# Every LLM call of the pipeline is set here and nowhere else: the model and every request
+# value, all pinned. trenitmix.core.llm_config refuses a call whose parameters do not account
+# for every parameter the model's catalog entry supports: each one is either pinned under
+# [calls.*] or listed in [not_sent] with the reason. OpenRouter drops an unknown parameter
+# silently, so a pinned key the model does not support is an error too.
+
+# The endpoint URL and the key are read from these variables (environment, else the repo's
+# .env, which git ignores); the URL used is written to every run's run.json.
+base_url_env = "TEACHER_BASE_URL"
+api_key_env = "TEACHER_API_KEY"
+endpoint = "/v1/chat/completions"
+# Teacher: DeepSeek V4.1 Flash, MIT (Hugging Face card deepseek-ai/DeepSeek-V4.1-Flash, checked
+# 2026-10-15). Pinned to the dated version: the catalog entry deepseek/deepseek-v4.1-flash has
+# canonical_slug deepseek/deepseek-v4.1-flash-20260910, the chat completions endpoint accepts
+# the dated id, and an alias could move to a newer version. Answers still name the alias in
+# their `model` field; the requested id is in every record (model_requested). The Batch API
+# was not tried with the dated id.
+model = "deepseek/deepseek-v4.1-flash-20260910"
+# The batch catalog entry whose supported_parameters the calls are checked against.
+catalog_id = "deepseek/deepseek-v4.1-flash:batch"
+# Only DeepInfra (fp8) serves the batch variant (catalog, 2026-10-15). No fallback: a request
+# that cannot run there fails instead of moving to another provider. Every routing field is
+# written out, none is left to a platform default:
+#   require_parameters  a provider that does not support every sent parameter is not used;
+#                       otherwise it may drop one (reasoning, say) without an error
+#   quantizations       the precision the catalog lists for DeepInfra's endpoint
+#   data_collection     the prompts carry synthetic data only; "allow" is written, not assumed
+# The Batch API accepts only `only` and `allow_fallbacks`; the batch payload carries those two.
+[provider]
+only = ["deepinfra"]
+allow_fallbacks = false
+require_parameters = true
+quantizations = ["fp8"]
+data_collection = "allow"
+
+# How requests are sent in direct mode: as parallel as the provider allows. The throughput
+# reached is written to each run's summary.json. Retries on 429, 408, 5xx and transport
+# errors, up to max_retries more attempts, exponential wait with jitter; every attempt is
+# logged.
+[run]
+concurrency = 128
+max_retries = 4
+retry_initial_s = 1.0
+retry_max_s = 30.0
+timeout_s = 600
+
+# Sent in no call, with the reason. Every catalog parameter not pinned below must be here.
+[not_sent]
+include_reasoning = "reasoning is disabled in every call (reasoning.enabled = false)"
+reasoning_effort = "reasoning is disabled in every call (reasoning.enabled = false)"
+logit_bias = "no token is favoured or banned"
+logprobs = "no token probabilities are requested"
+top_logprobs = "no token probabilities are requested"
+response_format = "free text: transcripts and one word; the minutes JSON is parsed, not forced"
+structured_outputs = "free text: transcripts and one word; the minutes JSON is parsed, not forced"
+stop = "the model stops by itself; a cut is detected from usage, not from a stop string"
+tools = "no tool use"
+tool_choice = "no tool use"
+
+# Transcripts at temperature 0.7, minutes at 0.3, top_p 1.0; the label at 0. Temperature 0
+# does not make a hosted call repeat; the pinned values and the stored raw responses make a
+# run checkable. The seed is pinned in every call and recorded. The other sampling values are
+# the API's neutral settings, written out so that no provider default decides them. Reasoning
+# off.
+[calls.transcript]
+temperature = 0.7
+top_p = 1.0
+top_k = 0
+min_p = 0.0
+frequency_penalty = 0.0
+presence_penalty = 0.0
+repetition_penalty = 1.0
+max_tokens = 4096
+seed = 42
+reasoning = { enabled = false }
+
+# Minutes: JSON with evidence from the numbered transcript (trenitmix.core.minutes_v2).
+# max_tokens is large, since every item carries 1-3 quotes. JSON mode is not used:
+# response_format stays in [not_sent] and the answer is parsed (minutes_v2.parse_json).
+[calls.minutes_v2]
+temperature = 0.3
+top_p = 1.0
+top_k = 0
+min_p = 0.0
+frequency_penalty = 0.0
+presence_penalty = 0.0
+repetition_penalty = 1.0
+max_tokens = 8192
+seed = 42
+reasoning = { enabled = false }
+
+# The ground-truth label of a designed negative: one word, EVET or HAYIR.
+[calls.has_task]
+temperature = 0.0
+top_p = 1.0
+top_k = 0
+min_p = 0.0
+frequency_penalty = 0.0
+presence_penalty = 0.0
+repetition_penalty = 1.0
+max_tokens = 16
+seed = 42
+reasoning = { enabled = false }

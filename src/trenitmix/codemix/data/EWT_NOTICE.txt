@@ -1,0 +1,42 @@
+en_function_words_ewt.txt and en_fillers_ewt.txt are derived from:
+
+  UD English-EWT, release r2.14 (Universal Dependencies)
+  https://github.com/UniversalDependencies/UD_English-EWT/tree/r2.14
+  Silveira, N., Dozat, T., de Marneffe, M.-C., Bowman, S., Connor, M., Bauer, J. and
+  Manning, C. D. (2014). A Gold Standard Dependency Corpus for English. LREC 2014.
+
+  Tag r2.14 = commit b70ecaec872a5807646e889334f9e224ec07c3b1
+
+Copyright and licence, verbatim from README.md ("License/Copyright") at that tag:
+
+  Universal Dependencies English Web Treebank annotations © 2013-2021
+  by The Board of Trustees of The Leland Stanford Junior University.
+  All Rights Reserved.
+
+  The annotations and database rights of the Universal Dependencies
+  English Web Treebank are licensed under a
+  Creative Commons Attribution-ShareAlike 4.0 International License.
+
+  You should have received a copy of the license along with this
+  work. If not, see <http://creativecommons.org/licenses/by-sa/4.0/>.
+
+  The underlying texts come from various sources collected for the
+  LDC English Web Treebank. Some parts are in the public domain.
+  Portions may be © 2012 Google Inc., © 2011 Yahoo! Inc.,
+  © 2012 Trustees of the University of Pennsylvania and/or
+  © other original authors.
+
+The treebank is built over the source material of the English Web Treebank, LDC2012T13
+(https://catalog.ldc.upenn.edu/LDC2012T13). The two lists keep single word forms only, no
+sentences or other text.
+
+Licence: Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)
+  https://creativecommons.org/licenses/by-sa/4.0/
+  (full text: LICENSE.txt in the repository above at tag r2.14)
+
+Changes: only word forms are kept, lowercased, and only forms of ASCII letters; a form is
+listed by its most frequent UPOS over train, dev and test. en_function_words_ewt.txt keeps
+the forms whose UPOS is closed-class (ADP, AUX, CCONJ, DET, NUM, PART, PRON, SCONJ);
+en_fillers_ewt.txt keeps the INTJ forms. Two words were added by hand to en_fillers_ewt.txt
+(ok, okay); see src/trenitmix/codemix/wordlists.py. Both lists are licensed CC BY-SA 4.0.
+The rest of this repository is not derived from EWT.

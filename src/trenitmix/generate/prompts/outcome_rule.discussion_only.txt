@@ -1,0 +1,6 @@
+10. ÇIKTI KISITI: Bu toplantıda karar alınmaz ve görev dağıtılmaz.
+    Bilgi paylaşılır, durum aktarılır, sorular sorulur — ama hiçbir konu karara
+    bağlanmaz ve kimse kimseye isim vererek iş vermez. "Şunu sen yap", "ben
+    bakarım", "cumaya kadar hallederim" gibi cümleler BULUNMASIN. Bu bir
+    eksiklik değil, senaryonun kendisi: gerçek toplantıların bir kısmı böyle
+    biter.

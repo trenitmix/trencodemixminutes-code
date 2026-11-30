@@ -1,0 +1,40 @@
+{
+ "config": "configs/seeds.toml",
+ "cards": 3500,
+ "axes": {
+  "meeting_type": 11,
+  "company": 7,
+  "participant_count": 5,
+  "roles": 12,
+  "tone": 5,
+  "component": 40,
+  "work_type": 30
+ },
+ "participant_counts": [
+  2,
+  3,
+  4,
+  6,
+  8
+ ],
+ "one_on_one_gt2": {
+  "cards": 314,
+  "hits": 260,
+  "share": 0.8280254777070064
+ },
+ "vendor_call_no_vendor": {
+  "cards": 332,
+  "hits": 230,
+  "share": 0.6927710843373494
+ },
+ "security_review_no_sec": {
+  "cards": 314,
+  "hits": 202,
+  "share": 0.643312101910828
+ },
+ "any_check": {
+  "cards": 3500,
+  "hits": 692,
+  "share": 0.1977142857142857
+ }
+}

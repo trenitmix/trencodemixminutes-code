@@ -1,0 +1,33 @@
+tr_roots_zemberek.txt is derived from:
+
+  zemberek-nlp, morphology/src/main/resources/tr/master-dictionary.dict
+  https://github.com/ahmetaa/zemberek-nlp, commit 6b90eac24bfbb9eaefc1ca625c403a0fc8bbc1e5
+  (2019-04-04; file sha256 c539e12904d1ccac4792073f05deeae2babe692249dc4a359da254f1bd338f6f)
+  Main developers: Ahmet Afşın Akın, Mehmet Dündar Akın; other contributors are listed in
+  contributors.txt of that repository.
+
+Copyright and licence, verbatim from LICENSE at that commit:
+
+  Copyright 2018 Ahmet A. Akın, Mehmet D. Akın
+
+  Licensed under the Apache License, Version 2.0 (the "License");
+  you may not use this file except in compliance with the License.
+  You may obtain a copy of the License at
+
+      http://www.apache.org/licenses/LICENSE-2.0
+
+  Unless required by applicable law or agreed to in writing, software
+  distributed under the License is distributed on an "AS IS" BASIS,
+  WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+  See the License for the specific language governing permissions and
+  limitations under the License.
+
+Full text of the Apache License 2.0: LICENSE-Apache-2.0.txt. The repository has no NOTICE
+file at that commit, so there is no NOTICE text to carry over (Apache-2.0 section 4(d)). The
+dictionary file has no header or licence statement of its own; the LICENSE above is the only
+licence statement in the repository, and it covers the whole repository.
+
+Changes (Apache-2.0 section 4(b)): this file is modified. Only the root of each entry is kept
+(the part before "["), lowercased; comment lines, multi-word roots and roots that are not one
+word are dropped; the result is sorted and deduplicated. Part-of-speech and other attributes
+are not kept. See src/trenitmix/codemix/wordlists.py.

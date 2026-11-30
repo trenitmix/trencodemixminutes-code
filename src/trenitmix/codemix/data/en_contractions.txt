@@ -1,0 +1,11 @@
+# English contraction endings after an apostrophe -> en (rule 3a): the clitics the Penn Treebank
+# tokenisation splits off ('s 'm 'd 'll 're 've n't; Marcus et al. 1993). The splitter cuts at the
+# apostrophe, so n't appears here as t.
+# One entry per line. Lines starting with # are comments.
+d
+ll
+m
+re
+s
+t
+ve

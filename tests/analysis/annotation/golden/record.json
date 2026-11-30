@@ -1,0 +1,275 @@
+{
+ "seed_id": "24c838263bb4c410e9d7ba50add66c99b20500df",
+ "turns": [
+  {
+   "turn": 1,
+   "name": "Deniz",
+   "role": "PM",
+   "text": "Arkadaşlar, sprint planning'e başlıyoruz. Bugünün en kritik konusu search service'teki data quality issue. Dün gece production'da ciddi bir incident yaşadık, önce onu konuşalım."
+  },
+  {
+   "turn": 2,
+   "name": "Kerem",
+   "role": "DevOps",
+   "text": "Evet, saat 02:15 civarı alert geldi. Search API'nin response time'ı 200 ms'den 4 saniyeye çıkmıştı. İlk baktığımda pod'ların CPU'su normaldi, ama indexer job'ları sürekli restart oluyordu."
+  },
+  {
+   "turn": 3,
+   "name": "Deniz",
+   "role": "PM",
+   "text": "Peki root cause neydi? Müşteri tarafında ne kadar etki oldu?"
+  },
+  {
+   "turn": 4,
+   "name": "Kerem",
+   "role": "DevOps",
+   "text": "Root cause, upstream'den gelen product feed'inde duplicate ve malformed kayıtların artması. Elasticsearch'e yazılan doküman sayısı bir gecede neredeyse üç katına çıkmış. Indexer bunları işlerken mapping conflict'e düşüp crash loop'a girmiş. Yaklaşık 40 dakika boyunca search kısmen bozuk sonuç döndürdü. Call center'a 60'a yakın ticket düşmüş."
+  },
+  {
+   "turn": 5,
+   "name": "Deniz",
+   "role": "PM",
+   "text": "Bu ciddi. Peki rollback yaptınız mı?"
+  },
+  {
+   "turn": 6,
+   "name": "Kerem",
+   "role": "DevOps",
+   "text": "Yaptık ama hemen olmadı. Önce indexer deployment'ını önceki sürüme rollback ettim, ama asıl sorun data'daydı. Sonra hatalı batch'i quarantine index'ine çekip reindex başlattık. Sabaha karşı 04:30'da stabil hale geldi."
+  },
+  {
+   "turn": 7,
+   "name": "Deniz",
+   "role": "PM",
+   "text": "Tamam. Yani iki ayrı problem var: biri verinin kendisi, biri de bizim bu veriyi yakalayamıyor olmamız. Bu sprint'te data quality validation katmanı kurmamız lazım. Kerem, sen validation pipeline için ne düşünüyorsun?"
+  },
+  {
+   "turn": 8,
+   "name": "Kerem",
+   "role": "DevOps",
+   "text": "Kesinlikle katılıyorum ama tek başına bana yüklemeyin, çünkü bu hem data engineering hem platform tarafını ilgilendiriyor. Benim önerim, ingest aşamasına bir schema validation adımı koymak. Malformed kayıtlar Elasticsearch'e hiç ulaşmadan dead-letter queue'ya düşsün. Ama bunun için upstream ekibiyle kontratı netleştirmemiz gerekiyor."
+  },
+  {
+   "turn": 9,
+   "name": "Deniz",
+   "role": "PM",
+   "text": "Upstream ekibi derken, product catalog ekibi mi?"
+  },
+  {
+   "turn": 10,
+   "name": "Kerem",
+   "role": "DevOps",
+   "text": "Evet, onlar. Şu an feed'in şeması sözlü olarak \"böyle gelir\" deniyor ama yazılı bir contract yok. Bu yüzden breaking change geldiğinde biz en son öğreniyoruz."
+  },
+  {
+   "turn": 11,
+   "name": "Deniz",
+   "role": "PM",
+   "text": "Peki bu sprint'e sığar mı? Sprint zaten yüklü, iki hafta var ve mobile release de var."
+  },
+  {
+   "turn": 12,
+   "name": "Kerem",
+   "role": "DevOps",
+   "text": "Açık konuşayım, validation pipeline'ı bu sprint'te bitiremeyiz. Ama en azından monitoring ve alerting kısmını koyabiliriz. Duplicate oranı ve malformed kayıt sayısı için metrik çıkaralım, eşik aşılınca alert gitsin. Asıl validation kodunu bir sonraki sprint'e taşıyalım."
+  },
+  {
+   "turn": 13,
+   "name": "Deniz",
+   "role": "PM",
+   "text": "Mantıklı. Ama şunu söylemem lazım: bu ikinci incident bu çeyrekte. Yönetim tarafında sabrımız kalmadı. Sadece alert koyup geçmek riskli görünebilir."
+  },
+  {
+   "turn": 14,
+   "name": "Kerem",
+   "role": "DevOps",
+   "text": "Farkındayım. O yüzden alert'i \"nice to have\" değil, \"must\" olarak koyalım. Ayrıca runbook'u güncelleyelim ki bir sonraki incident'ta 40 dakika değil, 10 dakikada müdahale edelim. Dün gece en çok zaman kaybettiğimiz şey, hangi index'in bozuk olduğunu anlamaktı."
+  },
+  {
+   "turn": 15,
+   "name": "Deniz",
+   "role": "PM",
+   "text": "Tamam. O zaman şöyle yapalım: bu sprint'te üç iş çıkarıyorum. Bir, duplicate ve malformed kayıtlar için metrik ve alert. İki, incident runbook güncellemesi. Üç, upstream ekibiyle schema contract toplantısı. Validation pipeline'ı backlog'a alıyoruz, öncelik sıralamasında en üste koyuyorum."
+  },
+  {
+   "turn": 16,
+   "name": "Kerem",
+   "role": "DevOps",
+   "text": "Kabul. Ama contract toplantısı için bir uyarı: product catalog ekibinin PM'i bu hafta izinde, haftaya ancak yapabiliriz. Onu sprint ortasına koyalım."
+  },
+  {
+   "turn": 17,
+   "name": "Deniz",
+   "role": "PM",
+   "text": "Peki, takvime ben ayarlarım. Bir de şunu sorayım: reindex sırasında müşteri tarafında tutarsız sonuç dönmesi tekrar olabilir mi?"
+  },
+  {
+   "turn": 18,
+   "name": "Kerem",
+   "role": "DevOps",
+   "text": "Olabilir, çünkü reindex sırasında iki farklı index versiyonu aynı anda sorgulanıyor. Alias stratejimiz yok, bu da ayrı bir teknik borç. Ama bunu şu an buraya sıkıştırmayalım, ayrı bir başlık açalım."
+  },
+  {
+   "turn": 19,
+   "name": "Deniz",
+   "role": "PM",
+   "text": "Doğru, onu not aldım, ayrı bir teknik borç maddesi olarak backlog'a giriyorum. Şimdilik sprint kapsamı netleşti mi?"
+  },
+  {
+   "turn": 20,
+   "name": "Kerem",
+   "role": "DevOps",
+   "text": "Netleşti. Ben bugün metrik tanımlarını çıkarıp yarın PR açarım. Alert eşiği için senden onay isteyeceğim, çünkü yanlış eşik gece yine bizi uyandırır."
+  },
+  {
+   "turn": 21,
+   "name": "Deniz",
+   "role": "PM",
+   "text": "Tamam, eşiği birlikte gözden geçiririz. Toplantıyı kapatıyorum, herkesin eline sağlık."
+  }
+ ],
+ "items": [
+  {
+   "id": "summary/0",
+   "section": "summary",
+   "type": null,
+   "text": "Toplantı, search service'te dün gece yaşanan ve yaklaşık 40 dakika boyunca kısmen bozuk sonuç dönen production incident'ının ele alınmasıyla başladı.",
+   "evidence": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "summary/1",
+   "section": "summary",
+   "type": null,
+   "text": "Incident'ın kök nedeni upstream product feed'indeki duplicate ve malformed kayıtların artması ve indexer'ın mapping conflict'e düşüp crash loop'a girmesi olarak tespit edildi.",
+   "evidence": [
+    4
+   ]
+  },
+  {
+   "id": "summary/2",
+   "section": "summary",
+   "type": null,
+   "text": "Sprint kapsamına metrik ve alert, runbook güncellemesi ve upstream schema contract toplantısı alınırken validation pipeline'ı backlog'a taşındı.",
+   "evidence": [
+    15
+   ]
+  },
+  {
+   "id": "summary/3",
+   "section": "summary",
+   "type": null,
+   "text": "Alias stratejisi eksikliği ayrı bir teknik borç maddesi olarak backlog'a alındı.",
+   "evidence": [
+    18,
+    19
+   ]
+  },
+  {
+   "id": "decisions/0",
+   "section": "decisions",
+   "type": "substantive",
+   "text": "Bu sprint'te duplicate ve malformed kayıtlar için metrik ve alert, incident runbook güncellemesi ve upstream schema contract toplantısı yapılmasına karar verildi.",
+   "evidence": [
+    15
+   ]
+  },
+  {
+   "id": "decisions/1",
+   "section": "decisions",
+   "type": "substantive",
+   "text": "Validation pipeline'ının bir sonraki sprint'e taşınmasına karar verildi.",
+   "evidence": [
+    12,
+    15
+   ]
+  },
+  {
+   "id": "decisions/2",
+   "section": "decisions",
+   "type": "substantive",
+   "text": "Alert'in \"nice to have\" değil \"must\" olarak konulmasına karar verildi.",
+   "evidence": [
+    14
+   ]
+  },
+  {
+   "id": "actions/0",
+   "section": "actions",
+   "type": "self_commitment",
+   "text": "Kerem — Metrik tanımlarını çıkarıp yarın PR açmak — yarın",
+   "evidence": [
+    20
+   ],
+   "has_time": true,
+   "has_owner": true
+  },
+  {
+   "id": "actions/1",
+   "section": "actions",
+   "type": "self_commitment",
+   "text": "Deniz — Upstream ekibiyle schema contract toplantısını takvime ayarlamak",
+   "evidence": [
+    17
+   ],
+   "has_time": false,
+   "has_owner": true
+  },
+  {
+   "id": "follow_ups/0",
+   "section": "follow_ups",
+   "type": "deferral",
+   "text": "Deniz: Upstream ekibiyle schema contract toplantısı, product catalog ekibinin PM'i izinde olduğu için sprint ortasına bırakıldı.",
+   "evidence": [
+    16
+   ]
+  },
+  {
+   "id": "follow_ups/1",
+   "section": "follow_ups",
+   "type": "hedged",
+   "text": "Deniz: Alert eşiğinin birlikte gözden geçirilmesi kararlaştırıldı.",
+   "evidence": [
+    21
+   ]
+  },
+  {
+   "id": "open_questions/0",
+   "section": "open_questions",
+   "type": null,
+   "text": "Reindex sırasında müşteri tarafında tutarsız sonuç dönmesi tekrar olabilir mi?",
+   "evidence": [
+    17
+   ]
+  },
+  {
+   "id": "risks/0",
+   "section": "risks",
+   "type": null,
+   "text": "Sadece alert koyup geçmenin yönetim nezdinde riskli görünebileceği dile getirildi.",
+   "evidence": [
+    13
+   ]
+  },
+  {
+   "id": "risks/1",
+   "section": "risks",
+   "type": null,
+   "text": "Yanlış alert eşiğinin gece yine uyandırabileceği endişesi dile getirildi.",
+   "evidence": [
+    20
+   ]
+  },
+  {
+   "id": "risks/2",
+   "section": "risks",
+   "type": null,
+   "text": "Alias stratejisi olmadığı için reindex sırasında iki farklı index versiyonunun aynı anda sorgulanması riski dile getirildi.",
+   "evidence": [
+    18
+   ]
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+# Baseline: zero-shot minutes v2 by a model outside the teacher's family (DeepSeek), the
+# panel's families (NVIDIA, Xiaomi, Z.ai) and those of the two candidate judges left out of the
+# panel (Qwen, Tencent). Google gemma-4-31B-it, licence apache-2.0 (Hugging Face card, checked
+# 2026-10-18). Same prompt and same request values as the teacher's minutes_v2 call
+# (configs/llm.toml), so the table shows how another model does the same task.
+# Endpoint: Crusoe bf16, the full-precision endpoint with seed support (catalog 2026-10-18).
+base_url_env = "TEACHER_BASE_URL"
+api_key_env = "TEACHER_API_KEY"
+endpoint = "/v1/chat/completions"
+model = "google/gemma-4-31b-it-20260402"
+
+[provider]
+only = ["crusoe"]
+allow_fallbacks = false
+require_parameters = true
+quantizations = ["bf16"]
+data_collection = "allow"  # only synthetic data is sent
+
+# Fewer parallel requests and longer retries: Crusoe answered 429 ("temporarily rate-limited
+# upstream", shared pool) to 1 of 3 requests in the probe of 2026-10-18 after 4 retries.
+[run]
+concurrency = 4
+max_retries = 8
+retry_initial_s = 2.0
+retry_max_s = 60.0
+timeout_s = 600
+
+[not_sent]
+include_reasoning = "reasoning is disabled (reasoning.enabled = false), as in the teacher's call"
+logit_bias = "no token is favoured or banned"
+logprobs = "token probabilities are not used"
+top_logprobs = "token probabilities are not used"
+response_format = "free text; the answer is parsed (trenitmix.core.minutes_v2.parse_json), as the teacher's"
+structured_outputs = "free text; the answer is parsed, as the teacher's"
+stop = "the model stops by itself; a cut is detected from usage, not from a stop string"
+tools = "no tool use"
+tool_choice = "no tool use"
+
+[calls.minutes_v2]
+temperature = 0.3
+top_p = 1.0
+top_k = 0
+min_p = 0.0
+frequency_penalty = 0.0
+presence_penalty = 0.0
+repetition_penalty = 1.0
+max_tokens = 8192
+seed = 42
+reasoning = { enabled = false }

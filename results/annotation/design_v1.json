@@ -1,0 +1,47 @@
+{
+ "inputs": [
+  "results/annotation/packets_v1.json",
+  "results/annotation/planted_v2.json",
+  "data/annotation/packets_v1/page"
+ ],
+ "frame": {
+  "strata": {
+   "neg/decisions_and_actions": 167,
+   "neg/decisions_only": 194,
+   "neg/discussion_only": 198,
+   "panel/d1pass/pm0": 147,
+   "panel/d1pass/pm1": 33
+  },
+  "main": 180,
+  "negatives": 559
+ },
+ "limit": 120,
+ "sample": {
+  "strata": {
+   "neg/decisions_and_actions": 14,
+   "neg/decisions_only": 14,
+   "neg/discussion_only": 14,
+   "panel/d1pass/pm0": 64,
+   "panel/d1pass/pm1": 14
+  },
+  "main": 78,
+  "negatives": 42
+ },
+ "overlap": {
+  "all": 21,
+  "main": 11,
+  "negatives": 10
+ },
+ "annotators": 4,
+ "pair_min": 3,
+ "pair_max": 4,
+ "pilot": 5,
+ "lang": 10,
+ "lang_second": 5,
+ "plants": {
+  "all": 19,
+  "actions": 6,
+  "follow_ups": 13,
+  "overlap": 3
+ }
+}

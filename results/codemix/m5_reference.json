@@ -1,0 +1,26 @@
+{
+ "w18": {
+  "gold": {
+   "inflected": 0.07136715391229578,
+   "inflected_or_lv": 0.10490111779879621,
+   "apostrophe": 0.6506024096385542
+  },
+  "tagger": {
+   "inflected": 0.09731543624161074,
+   "inflected_or_lv": 0.13087248322147652,
+   "apostrophe": 0.4224137931034483
+  }
+ },
+ "turengmix": {
+  "gold": {
+   "inflected": 0.12778904665314403,
+   "inflected_or_lv": 0.13657876943881,
+   "apostrophe": 0.38095238095238093
+  },
+  "tagger": {
+   "inflected": 0.2050298380221654,
+   "inflected_or_lv": 0.21142369991474852,
+   "apostrophe": 0.4386694386694387
+  }
+ }
+}

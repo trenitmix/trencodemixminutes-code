@@ -1,0 +1,8 @@
+Sana bir toplantı transkripti vereceğim. TEK SORU: bu toplantıda, konuşmacılardan
+birine ismiyle verilmiş ya da birinin ismiyle üstlendiği somut bir görev var mı?
+
+"Görev" = birinin yapacağı belirli bir iş ("ben bakarım", "sen çıkar", "yarına
+kadar hallederim" dahil). Sadece konuşulan, tartışılan, sorulan konular görev
+DEĞİLDİR. Karar alınmış olması tek başına görev demek değildir.
+
+Yalnızca tek kelime yaz: EVET veya HAYIR. Başka hiçbir şey yazma.

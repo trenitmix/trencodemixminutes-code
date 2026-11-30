@@ -1,0 +1,20 @@
+{
+ "turengmix": {
+  "counts": {
+   "gold_en": 29,
+   "gold_mixed": 113,
+   "gold_tr": 11126,
+   "gold_univ": 188,
+   "hit_gold_en": 1,
+   "hit_gold_en_loanstem": 1,
+   "hit_gold_mixed": 93,
+   "hit_gold_tr": 155,
+   "hit_gold_tr_loanstem": 146,
+   "hit_gold_univ": 20,
+   "hit_gold_univ_loanstem": 17
+  },
+  "recall": 0.8230088495575221,
+  "precision": 0.34572490706319703,
+  "precision_without_loan_stems": 0.8857142857142857
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "records": 4100,
+ "fail": 321,
+ "by_reason": {
+  "follow-up type outside the list": 162,
+  "summary evidence not 1-3 items": 67,
+  "empty action owner": 39,
+  "other": 30,
+  "summary not 2-4 sentences": 13,
+  "action type outside the list": 7,
+  "not JSON": 3
+ },
+ "top": [
+  "follow-up type outside the list",
+  162
+ ],
+ "quotes": 84194,
+ "quote_miss": 133
+}

@@ -1,0 +1,4107 @@
+{
+ "routing": "data/raw/panel_full_v1/merge_v2/routing.jsonl",
+ "combination": "glm-5.3+nemotron-3-ultra+mimo-v2.6-pro",
+ "minutes": "data/raw/minutes_v2_full_v1/panel_sample.jsonl",
+ "seed": 20261017,
+ "strata": {
+  "h1_item": {
+   "actions": {
+    "population": 289,
+    "sampled": 35,
+    "inclusion_probability": 0.12110726643598616
+   },
+   "decisions": {
+    "population": 132,
+    "sampled": 21,
+    "inclusion_probability": 0.1590909090909091
+   },
+   "follow_ups": {
+    "population": 476,
+    "sampled": 51,
+    "inclusion_probability": 0.10714285714285714
+   },
+   "open_questions": {
+    "population": 421,
+    "sampled": 46,
+    "inclusion_probability": 0.10926365795724466
+   },
+   "risks": {
+    "population": 44,
+    "sampled": 13,
+    "inclusion_probability": 0.29545454545454547
+   },
+   "summary": {
+    "population": 281,
+    "sampled": 34,
+    "inclusion_probability": 0.12099644128113879
+   }
+  },
+  "h1_absence": {
+   "decisions_and_actions": {
+    "population": 61,
+    "sampled": 16,
+    "inclusion_probability": 0.26229508196721313
+   },
+   "decisions_only": {
+    "population": 64,
+    "sampled": 17,
+    "inclusion_probability": 0.265625
+   },
+   "discussion_only": {
+    "population": 143,
+    "sampled": 27,
+    "inclusion_probability": 0.1888111888111888
+   }
+  },
+  "h1_missed": {
+   "main": {
+    "population": 43,
+    "sampled": 18,
+    "inclusion_probability": 0.4186046511627907
+   },
+   "negatives": {
+    "population": 64,
+    "sampled": 22,
+    "inclusion_probability": 0.34375
+   }
+  },
+  "h2": {
+   "actions": {
+    "population": 980,
+    "sampled": 20,
+    "inclusion_probability": 0.02040816326530612
+   },
+   "decisions": {
+    "population": 964,
+    "sampled": 19,
+    "inclusion_probability": 0.01970954356846473
+   },
+   "follow_ups": {
+    "population": 1215,
+    "sampled": 22,
+    "inclusion_probability": 0.01810699588477366
+   },
+   "open_questions": {
+    "population": 1078,
+    "sampled": 20,
+    "inclusion_probability": 0.01855287569573284
+   },
+   "risks": {
+    "population": 2387,
+    "sampled": 33,
+    "inclusion_probability": 0.013824884792626729
+   },
+   "summary": {
+    "population": 2621,
+    "sampled": 36,
+    "inclusion_probability": 0.013735215566577643
+   }
+  },
+  "h3": {
+   "negatives/decisions_and_actions": {
+    "population": 106,
+    "sampled": 8,
+    "inclusion_probability": 0.07547169811320754
+   },
+   "negatives/decisions_only": {
+    "population": 130,
+    "sampled": 9,
+    "inclusion_probability": 0.06923076923076923
+   },
+   "negatives/discussion_only": {
+    "population": 55,
+    "sampled": 8,
+    "inclusion_probability": 0.14545454545454545
+   },
+   "main": {
+    "population": 148,
+    "sampled": 25,
+    "inclusion_probability": 0.16891891891891891
+   }
+  }
+ },
+ "items": {
+  "P001": {
+   "task": "h1_item",
+   "stratum": "risks",
+   "inclusion_probability": 0.29545454545454547,
+   "overlap": true,
+   "seed_id": "feed20973b6a0f501c3f3e20dc26c671eb69ccb2",
+   "id": "risks/2"
+  },
+  "P002": {
+   "task": "h2",
+   "stratum": "follow_ups",
+   "inclusion_probability": 0.01810699588477366,
+   "overlap": true,
+   "seed_id": "b0538b99e15cf2fde336f8612db99824fed03929",
+   "id": "follow_ups/1"
+  },
+  "P003": {
+   "task": "h2",
+   "stratum": "actions",
+   "inclusion_probability": 0.02040816326530612,
+   "overlap": true,
+   "seed_id": "9bfae99b5e75e5fa116ada99845a0b04e59c6d02",
+   "id": "actions/0"
+  },
+  "P004": {
+   "task": "h2",
+   "stratum": "summary",
+   "inclusion_probability": 0.013735215566577643,
+   "overlap": true,
+   "seed_id": "1f9f63eae4222e988b361785564482fc41eec975",
+   "id": "summary/3"
+  },
+  "P005": {
+   "task": "h2",
+   "stratum": "actions",
+   "inclusion_probability": 0.02040816326530612,
+   "overlap": true,
+   "seed_id": "54a9519ed7e18a7b887676813ced7c6a2ea3d2a0",
+   "id": "actions/0"
+  },
+  "P006": {
+   "task": "h2",
+   "stratum": "summary",
+   "inclusion_probability": 0.013735215566577643,
+   "overlap": true,
+   "seed_id": "954481ecd1292cd5d0f16e088aecbc57eeb7ed46",
+   "id": "summary/1"
+  },
+  "P007": {
+   "task": "h1_item",
+   "stratum": "summary",
+   "inclusion_probability": 0.12099644128113879,
+   "overlap": true,
+   "seed_id": "deb256d3e7d67abb056a4fb455a734b82a5c0fb4",
+   "id": "summary/1"
+  },
+  "P008": {
+   "task": "h1_absence",
+   "stratum": "decisions_and_actions",
+   "inclusion_probability": 0.26229508196721313,
+   "overlap": true,
+   "seed_id": "1f9f63eae4222e988b361785564482fc41eec975"
+  },
+  "P009": {
+   "task": "h3",
+   "stratum": "main",
+   "inclusion_probability": 0.16891891891891891,
+   "overlap": true,
+   "seed_id": "610e2eaf92044c84605f9e26e45d3a97e190dc48"
+  },
+  "P010": {
+   "task": "h1_item",
+   "stratum": "follow_ups",
+   "inclusion_probability": 0.10714285714285714,
+   "overlap": true,
+   "seed_id": "0dae8719f1a11a41d80e8e0db116377bd0cc3fb1",
+   "id": "follow_ups/0"
+  },
+  "P011": {
+   "task": "h1_item",
+   "stratum": "open_questions",
+   "inclusion_probability": 0.10926365795724466,
+   "overlap": true,
+   "seed_id": "79cc1aa373060960697e3551b1827fa427ed0b19",
+   "id": "open_questions/1"
+  },
+  "P012": {
+   "task": "h1_absence",
+   "stratum": "decisions_only",
+   "inclusion_probability": 0.265625,
+   "overlap": true,
+   "seed_id": "deadf72bc1e1a1faaa50166ce12dfa6b1650988b"
+  },
+  "P013": {
+   "task": "h2",
+   "stratum": "open_questions",
+   "inclusion_probability": 0.01855287569573284,
+   "overlap": true,
+   "seed_id": "2816d2d3d5b233311fce20adccc65271013d06ac",
+   "id": "open_questions/1"
+  },
+  "P014": {
+   "task": "h1_item",
+   "stratum": "actions",
+   "inclusion_probability": 0.12110726643598616,
+   "overlap": true,
+   "seed_id": "1f9f63eae4222e988b361785564482fc41eec975",
+   "id": "actions/1"
+  },
+  "P015": {
+   "task": "h1_item",
+   "stratum": "open_questions",
+   "inclusion_probability": 0.10926365795724466,
+   "overlap": true,
+   "seed_id": "6e00644a3f8948181cd2a18c9b920bf32e9fa933",
+   "id": "open_questions/0"
+  },
+  "P016": {
+   "task": "h2",
+   "stratum": "open_questions",
+   "inclusion_probability": 0.01855287569573284,
+   "overlap": true,
+   "seed_id": "b7fbe40c8d7dfae36d8a853efd8b45b193bac56d",
+   "id": "open_questions/0"
+  },
+  "P017": {
+   "task": "h1_item",
+   "stratum": "open_questions",
+   "inclusion_probability": 0.10926365795724466,
+   "overlap": true,
+   "seed_id": "8e96fedfdd186d906e15c89d058f2bbb8381c169",
+   "id": "open_questions/0"
+  },
+  "P018": {
+   "task": "h1_item",
+   "stratum": "decisions",
+   "inclusion_probability": 0.1590909090909091,
+   "overlap": true,
+   "seed_id": "9b54a10cb843538f3b750e41b61561f24d965ac9",
+   "id": "decisions/1"
+  },
+  "P019": {
+   "task": "h3",
+   "stratum": "negatives/decisions_and_actions",
+   "inclusion_probability": 0.07547169811320754,
+   "overlap": true,
+   "seed_id": "ce8718fa1c1ad2367ccc2e2597c5d46a1c099fc5"
+  },
+  "P020": {
+   "task": "h1_absence",
+   "stratum": "discussion_only",
+   "inclusion_probability": 0.1888111888111888,
+   "overlap": true,
+   "seed_id": "c9bb9c17d9410c4c4f58e44a2fd97167184e2220"
+  },
+  "P021": {
+   "task": "h1_absence",
+   "stratum": "decisions_only",
+   "inclusion_probability": 0.265625,
+   "overlap": true,
+   "seed_id": "bbe5451575af893a2f24bee89a92d2edff218687"
+  },
+  "P022": {
+   "task": "h1_item",
+   "stratum": "risks",
+   "inclusion_probability": 0.29545454545454547,
+   "overlap": true,
+   "seed_id": "8552d0b9b37a394bb12c7d963bdd8003d3475464",
+   "id": "risks/0"
+  },
+  "P023": {
+   "task": "h2",
+   "stratum": "risks",
+   "inclusion_probability": 0.013824884792626729,
+   "overlap": true,
+   "seed_id": "df477976df361ff536fa38b957030bfb04b53a63",
+   "id": "risks/1"
+  },
+  "P024": {
+   "task": "h3",
+   "stratum": "negatives/decisions_only",
+   "inclusion_probability": 0.06923076923076923,
+   "overlap": true,
+   "seed_id": "684d7b05e184cd154a8f01424db4d3310aeff0eb"
+  },
+  "P025": {
+   "task": "h1_absence",
+   "stratum": "discussion_only",
+   "inclusion_probability": 0.1888111888111888,
+   "overlap": true,
+   "seed_id": "730642e57abbad81717fc2ed3b9ccfa8981b47f1"
+  },
+  "P026": {
+   "task": "h2",
+   "stratum": "summary",
+   "inclusion_probability": 0.013735215566577643,
+   "overlap": true,
+   "seed_id": "082edbcf126cba6697e2ad81909898bb47854afb",
+   "id": "summary/2"
+  },
+  "P027": {
+   "task": "h1_item",
+   "stratum": "open_questions",
+   "inclusion_probability": 0.10926365795724466,
+   "overlap": true,
+   "seed_id": "b2423e64362c4cda2102dc7566371c25e122111e",
+   "id": "open_questions/1"
+  },
+  "P028": {
+   "task": "h2",
+   "stratum": "follow_ups",
+   "inclusion_probability": 0.01810699588477366,
+   "overlap": true,
+   "seed_id": "2bfdb5d6457413094823b33e485e3612f7560469",
+   "id": "follow_ups/2"
+  },
+  "P029": {
+   "task": "h1_item",
+   "stratum": "open_questions",
+   "inclusion_probability": 0.10926365795724466,
+   "overlap": true,
+   "seed_id": "d0ce7eb6d1612846bd768f0dbc80f6018ac84401",
+   "id": "open_questions/0"
+  },
+  "P030": {
+   "task": "h1_item",
+   "stratum": "summary",
+   "inclusion_probability": 0.12099644128113879,
+   "overlap": true,
+   "seed_id": "2dd7e7ea06049ae93bfe68602cdf8513d96634be",
+   "id": "summary/1"
+  },
+  "P031": {
+   "task": "h2",
+   "stratum": "follow_ups",
+   "inclusion_probability": 0.01810699588477366,
+   "overlap": true,
+   "seed_id": "2bfdb5d6457413094823b33e485e3612f7560469",
+   "id": "follow_ups/0"
+  },
+  "P032": {
+   "task": "h3",
+   "stratum": "negatives/decisions_only",
+   "inclusion_probability": 0.06923076923076923,
+   "overlap": true,
+   "seed_id": "8d2a3682d9d86b79d31e6abac3c9838f31612ee6"
+  },
+  "P033": {
+   "task": "h1_item",
+   "stratum": "follow_ups",
+   "inclusion_probability": 0.10714285714285714,
+   "overlap": true,
+   "seed_id": "32073b2bd80919ccdf5ba21cbe4064a0957792a0",
+   "id": "follow_ups/0"
+  },
+  "P034": {
+   "task": "h1_item",
+   "stratum": "actions",
+   "inclusion_probability": 0.12110726643598616,
+   "overlap": true,
+   "seed_id": "400569d29ac55b4909ceae3b23bd75f29bd71659",
+   "id": "actions/2"
+  },
+  "P035": {
+   "task": "h1_absence",
+   "stratum": "discussion_only",
+   "inclusion_probability": 0.1888111888111888,
+   "overlap": true,
+   "seed_id": "79cc1aa373060960697e3551b1827fa427ed0b19"
+  },
+  "P036": {
+   "task": "h1_item",
+   "stratum": "open_questions",
+   "inclusion_probability": 0.10926365795724466,
+   "overlap": true,
+   "seed_id": "07562438afdc4bd82ec1c33fa5f3dc2e4568e1b6",
+   "id": "open_questions/0"
+  },
+  "P037": {
+   "task": "h3",
+   "stratum": "main",
+   "inclusion_probability": 0.16891891891891891,
+   "overlap": true,
+   "seed_id": "bcd5f7912c2abf3f9b426ef0c4af28d97f945af1"
+  },
+  "P038": {
+   "task": "h1_item",
+   "stratum": "follow_ups",
+   "inclusion_probability": 0.10714285714285714,
+   "overlap": true,
+   "seed_id": "9162a07f81bd4720354f0866e1b5ae252115aa1d",
+   "id": "follow_ups/3"
+  },
+  "P039": {
+   "task": "h1_item",
+   "stratum": "open_questions",
+   "inclusion_probability": 0.10926365795724466,
+   "overlap": true,
+   "seed_id": "3f2bfb4f985e678f14a10e2cd0979cfb6d7f0a5e",
+   "id": "open_questions/1"
+  },
+  "P040": {
+   "task": "h1_item",
+   "stratum": "risks",
+   "inclusion_probability": 0.29545454545454547,
+   "overlap": true,
+   "seed_id": "244681d8e5c2009f7f5e2cc0e384f086ef5eddb0",
+   "id": "risks/1"
+  },
+  "P041": {
+   "task": "h1_absence",
+   "stratum": "discussion_only",
+   "inclusion_probability": 0.1888111888111888,
+   "overlap": true,
+   "seed_id": "70a3a2fbd6cb8d29f3c281b7a31bb1264457c58f"
+  },
+  "P042": {
+   "task": "h1_item",
+   "stratum": "open_questions",
+   "inclusion_probability": 0.10926365795724466,
+   "overlap": true,
+   "seed_id": "5c629e09e9597af450e0f0085162c0e02b40d87d",
+   "id": "open_questions/2"
+  },
+  "P043": {
+   "task": "h3",
+   "stratum": "main",
+   "inclusion_probability": 0.16891891891891891,
+   "overlap": true,
+   "seed_id": "f8270f1caec4fe27090022582e50c9c9d14c7c3b"
+  },
+  "P044": {
+   "task": "h1_absence",
+   "stratum": "discussion_only",
+   "inclusion_probability": 0.1888111888111888,
+   "overlap": true,
+   "seed_id": "a521637737f0f7d15097ae696fa63ea93f0f955c"
+  },
+  "P045": {
+   "task": "h2",
+   "stratum": "summary",
+   "inclusion_probability": 0.013735215566577643,
+   "overlap": true,
+   "seed_id": "1ee9b05bc3aaaa40566ec6a80034c243df6fbd69",
+   "id": "summary/2"
+  },
+  "P046": {
+   "task": "h2",
+   "stratum": "summary",
+   "inclusion_probability": 0.013735215566577643,
+   "overlap": true,
+   "seed_id": "2b5e201e28dbb086a8b7663059e261b1301e6122",
+   "id": "summary/3"
+  },
+  "P047": {
+   "task": "h1_item",
+   "stratum": "actions",
+   "inclusion_probability": 0.12110726643598616,
+   "overlap": true,
+   "seed_id": "b8e4a3590b9fd121f87781f0191ec6015449c25a",
+   "id": "actions/2"
+  },
+  "P048": {
+   "task": "h3",
+   "stratum": "negatives/decisions_only",
+   "inclusion_probability": 0.06923076923076923,
+   "overlap": true,
+   "seed_id": "b23bc3dfed214a9b901f5d8d1fe74c22d662e480"
+  },
+  "P049": {
+   "task": "h1_item",
+   "stratum": "follow_ups",
+   "inclusion_probability": 0.10714285714285714,
+   "overlap": true,
+   "seed_id": "2b37fcf65f1465ee7a02fa810b0dedf1567038c9",
+   "id": "follow_ups/2"
+  },
+  "P050": {
+   "task": "h1_item",
+   "stratum": "follow_ups",
+   "inclusion_probability": 0.10714285714285714,
+   "overlap": true,
+   "seed_id": "16cf70a59e13ebfd266aba26ea729b09dc61ccc9",
+   "id": "follow_ups/1"
+  },
+  "P051": {
+   "task": "h1_item",
+   "stratum": "follow_ups",
+   "inclusion_probability": 0.10714285714285714,
+   "overlap": true,
+   "seed_id": "ee0e2b680c0b94095d1f8a02c3a7d21c2402fb2a",
+   "id": "follow_ups/2"
+  },
+  "P052": {
+   "task": "h2",
+   "stratum": "decisions",
+   "inclusion_probability": 0.01970954356846473,
+   "overlap": true,
+   "seed_id": "814bcf551e64a9c613daf2c958029ec4c8146da9",
+   "id": "decisions/0"
+  },
+  "P053": {
+   "task": "h2",
+   "stratum": "summary",
+   "inclusion_probability": 0.013735215566577643,
+   "overlap": true,
+   "seed_id": "759b5702632e3a0bc7a6b08e634e4adff4dc5aaf",
+   "id": "summary/0"
+  },
+  "P054": {
+   "task": "h1_item",
+   "stratum": "risks",
+   "inclusion_probability": 0.29545454545454547,
+   "overlap": true,
+   "seed_id": "d262b6bbcfc33ef9f1f2ac544fb88386096cef00",
+   "id": "risks/4"
+  },
+  "P055": {
+   "task": "h1_item",
+   "stratum": "open_questions",
+   "inclusion_probability": 0.10926365795724466,
+   "overlap": true,
+   "seed_id": "3d4acd2e2621e94c296b72b7041aea9e264fa62a",
+   "id": "open_questions/1"
+  },
+  "P056": {
+   "task": "h1_item",
+   "stratum": "follow_ups",
+   "inclusion_probability": 0.10714285714285714,
+   "overlap": true,
+   "seed_id": "f33ad006f031248cc7f1843d42ce82eac19c8efa",
+   "id": "follow_ups/1"
+  },
+  "P057": {
+   "task": "h3",
+   "stratum": "negatives/decisions_and_actions",
+   "inclusion_probability": 0.07547169811320754,
+   "overlap": true,
+   "seed_id": "38be00c22243ebd8390adfb42ca457dac5ebad5c"
+  },
+  "P058": {
+   "task": "h2",
+   "stratum": "risks",
+   "inclusion_probability": 0.013824884792626729,
+   "overlap": true,
+   "seed_id": "36f8d445501b7e0277d2f5d6d5d616b169f0f4af",
+   "id": "risks/1"
+  },
+  "P059": {
+   "task": "h1_absence",
+   "stratum": "discussion_only",
+   "inclusion_probability": 0.1888111888111888,
+   "overlap": true,
+   "seed_id": "d9f713b86acf92037041906e1179bca3fb846cac"
+  },
+  "P060": {
+   "task": "h2",
+   "stratum": "follow_ups",
+   "inclusion_probability": 0.01810699588477366,
+   "overlap": true,
+   "seed_id": "5f8b5fa4979e63366331d0915919f546dc7b5024",
+   "id": "follow_ups/0"
+  },
+  "P061": {
+   "task": "h2",
+   "stratum": "decisions",
+   "inclusion_probability": 0.01970954356846473,
+   "overlap": true,
+   "seed_id": "6d552b0a4570542d6ff83cb4dd1cfd14282d7c3b",
+   "id": "decisions/1"
+  },
+  "P062": {
+   "task": "h1_item",
+   "stratum": "open_questions",
+   "inclusion_probability": 0.10926365795724466,
+   "overlap": true,
+   "seed_id": "5b9e9f4921f81db88aa34f5057c448083e89bbb9",
+   "id": "open_questions/0"
+  },
+  "P063": {
+   "task": "h2",
+   "stratum": "decisions",
+   "inclusion_probability": 0.01970954356846473,
+   "overlap": true,
+   "seed_id": "8c2e7f19679310031805fbbcf9fbd738096461c1",
+   "id": "decisions/0"
+  },
+  "P064": {
+   "task": "h1_item",
+   "stratum": "open_questions",
+   "inclusion_probability": 0.10926365795724466,
+   "overlap": true,
+   "seed_id": "bb18dbfbbb93c45808a7e853feb55f44dede8e6f",
+   "id": "open_questions/0"
+  },
+  "P065": {
+   "task": "h2",
+   "stratum": "risks",
+   "inclusion_probability": 0.013824884792626729,
+   "overlap": true,
+   "seed_id": "f239bfc6109d1f2b04f3a7c7b6ba5af8b61ad50e",
+   "id": "risks/1"
+  },
+  "P066": {
+   "task": "h1_item",
+   "stratum": "actions",
+   "inclusion_probability": 0.12110726643598616,
+   "overlap": true,
+   "seed_id": "7f7cfb34f00904d1d5e2cf096c34cdb04371390e",
+   "id": "actions/0"
+  },
+  "P067": {
+   "task": "h1_item",
+   "stratum": "open_questions",
+   "inclusion_probability": 0.10926365795724466,
+   "overlap": true,
+   "seed_id": "1d99086d58bacb8e92c52349a8a6e476c074d78d",
+   "id": "open_questions/1"
+  },
+  "P068": {
+   "task": "h2",
+   "stratum": "risks",
+   "inclusion_probability": 0.013824884792626729,
+   "overlap": true,
+   "seed_id": "2b116b48a32f584957faa4313091feb767007ec5",
+   "id": "risks/1"
+  },
+  "P069": {
+   "task": "h2",
+   "stratum": "summary",
+   "inclusion_probability": 0.013735215566577643,
+   "overlap": true,
+   "seed_id": "b8e4a3590b9fd121f87781f0191ec6015449c25a",
+   "id": "summary/2"
+  },
+  "P070": {
+   "task": "h2",
+   "stratum": "actions",
+   "inclusion_probability": 0.02040816326530612,
+   "overlap": true,
+   "seed_id": "7618130aa2cd56bfabe86d3f4c164e5efa802047",
+   "id": "actions/1"
+  },
+  "P071": {
+   "task": "h1_item",
+   "stratum": "open_questions",
+   "inclusion_probability": 0.10926365795724466,
+   "overlap": true,
+   "seed_id": "222b644054e77a08b06ef32c620c57b382bec361",
+   "id": "open_questions/0"
+  },
+  "P072": {
+   "task": "h1_item",
+   "stratum": "open_questions",
+   "inclusion_probability": 0.10926365795724466,
+   "overlap": true,
+   "seed_id": "71730e1aecac2984701a80adcdd41ce578547917",
+   "id": "open_questions/0"
+  },
+  "P073": {
+   "task": "h3",
+   "stratum": "main",
+   "inclusion_probability": 0.16891891891891891,
+   "overlap": true,
+   "seed_id": "af217f5d76702cbe5e86d898a1907142fccdb546"
+  },
+  "P074": {
+   "task": "h1_absence",
+   "stratum": "discussion_only",
+   "inclusion_probability": 0.1888111888111888,
+   "overlap": true,
+   "seed_id": "63b8738ee23c56534ea25ffc9d64b0b46ce4acc3"
+  },
+  "P075": {
+   "task": "h2",
+   "stratum": "risks",
+   "inclusion_probability": 0.013824884792626729,
+   "overlap": true,
+   "seed_id": "d9ebb1b6a7648bb399807cf18d43e39c11f12828",
+   "id": "risks/0"
+  },
+  "P076": {
+   "task": "h1_item",
+   "stratum": "decisions",
+   "inclusion_probability": 0.1590909090909091,
+   "overlap": true,
+   "seed_id": "6f9f7181504a6b61cce065e2ff433c1059f68b34",
+   "id": "decisions/1"
+  },
+  "P077": {
+   "task": "h1_item",
+   "stratum": "actions",
+   "inclusion_probability": 0.12110726643598616,
+   "overlap": true,
+   "seed_id": "e35a1b83af4225262f22ce1f47a517d1e76be710",
+   "id": "actions/0"
+  },
+  "P078": {
+   "task": "h2",
+   "stratum": "summary",
+   "inclusion_probability": 0.013735215566577643,
+   "overlap": true,
+   "seed_id": "ed59dcf9b664350d4c2e90fe865c5fab9102f46e",
+   "id": "summary/1"
+  },
+  "P079": {
+   "task": "h2",
+   "stratum": "summary",
+   "inclusion_probability": 0.013735215566577643,
+   "overlap": true,
+   "seed_id": "0f879b666f4ae263596841289af172468d3b2c4f",
+   "id": "summary/1"
+  },
+  "P080": {
+   "task": "h1_absence",
+   "stratum": "decisions_only",
+   "inclusion_probability": 0.265625,
+   "overlap": true,
+   "seed_id": "7e99d724a206c041d799bc5bbedc9775fc481fd9"
+  },
+  "P081": {
+   "task": "h3",
+   "stratum": "negatives/decisions_and_actions",
+   "inclusion_probability": 0.07547169811320754,
+   "overlap": false,
+   "seed_id": "2519092777817081284fb7ebf4d80b6b2ad8b957"
+  },
+  "P082": {
+   "task": "h1_missed",
+   "stratum": "negatives",
+   "inclusion_probability": 0.34375,
+   "overlap": false,
+   "seed_id": "082edbcf126cba6697e2ad81909898bb47854afb",
+   "turns": [
+    20
+   ]
+  },
+  "P083": {
+   "task": "h1_item",
+   "stratum": "actions",
+   "inclusion_probability": 0.12110726643598616,
+   "overlap": false,
+   "seed_id": "7e83a099fd305103c592047b899e83ede763fe11",
+   "id": "actions/0"
+  },
+  "P084": {
+   "task": "h2",
+   "stratum": "actions",
+   "inclusion_probability": 0.02040816326530612,
+   "overlap": false,
+   "seed_id": "88f2fbac0f991c96729497062d757bc89706c803",
+   "id": "actions/0"
+  },
+  "P085": {
+   "task": "h1_item",
+   "stratum": "open_questions",
+   "inclusion_probability": 0.10926365795724466,
+   "overlap": false,
+   "seed_id": "2605680590af630238862cffc1d4a02e3654600d",
+   "id": "open_questions/2"
+  },
+  "P086": {
+   "task": "h2",
+   "stratum": "summary",
+   "inclusion_probability": 0.013735215566577643,
+   "overlap": false,
+   "seed_id": "8d4909b21a15a694c39bf6cf09d53754bfdc4895",
+   "id": "summary/1"
+  },
+  "P087": {
+   "task": "h1_absence",
+   "stratum": "decisions_and_actions",
+   "inclusion_probability": 0.26229508196721313,
+   "overlap": false,
+   "seed_id": "8e96fedfdd186d906e15c89d058f2bbb8381c169"
+  },
+  "P088": {
+   "task": "h2",
+   "stratum": "risks",
+   "inclusion_probability": 0.013824884792626729,
+   "overlap": false,
+   "seed_id": "f03b6ad01f27174411ab4b937a1c1772fcb9f7b4",
+   "id": "risks/3"
+  },
+  "P089": {
+   "task": "h1_absence",
+   "stratum": "discussion_only",
+   "inclusion_probability": 0.1888111888111888,
+   "overlap": false,
+   "seed_id": "6d53e40c82050e69767194cb901cf9d000b5f452"
+  },
+  "P090": {
+   "task": "h2",
+   "stratum": "decisions",
+   "inclusion_probability": 0.01970954356846473,
+   "overlap": false,
+   "seed_id": "f7569cb4b565886ea98de077d7e0dc32dea2be00",
+   "id": "decisions/3"
+  },
+  "P091": {
+   "task": "h1_missed",
+   "stratum": "main",
+   "inclusion_probability": 0.4186046511627907,
+   "overlap": false,
+   "seed_id": "7c0a302f0f076a0848170af64ecf11724013c069",
+   "turns": [
+    20
+   ]
+  },
+  "P092": {
+   "task": "h1_absence",
+   "stratum": "discussion_only",
+   "inclusion_probability": 0.1888111888111888,
+   "overlap": false,
+   "seed_id": "f34cfae775e6bece77494d4388eb53b8044c2b4b"
+  },
+  "P093": {
+   "task": "h3",
+   "stratum": "negatives/discussion_only",
+   "inclusion_probability": 0.14545454545454545,
+   "overlap": false,
+   "seed_id": "65cba346423ab2c1b96921cb346e6b0cd27a7da2"
+  },
+  "P094": {
+   "task": "h1_missed",
+   "stratum": "main",
+   "inclusion_probability": 0.4186046511627907,
+   "overlap": false,
+   "seed_id": "673e2d51915b793e52b3e1040d9f840c9115998f",
+   "turns": [
+    33
+   ]
+  },
+  "P095": {
+   "task": "h1_item",
+   "stratum": "follow_ups",
+   "inclusion_probability": 0.10714285714285714,
+   "overlap": false,
+   "seed_id": "3d2680e093e6527b8b9a53f342cde4ee857a63b2",
+   "id": "follow_ups/1"
+  },
+  "P096": {
+   "task": "h2",
+   "stratum": "summary",
+   "inclusion_probability": 0.013735215566577643,
+   "overlap": false,
+   "seed_id": "df78f402ab66ba33c0a3a38fc340ba2f5305430f",
+   "id": "summary/3"
+  },
+  "P097": {
+   "task": "h1_item",
+   "stratum": "actions",
+   "inclusion_probability": 0.12110726643598616,
+   "overlap": false,
+   "seed_id": "466629d585b0cc83c06e31b0169e41523d5708ab",
+   "id": "actions/0"
+  },
+  "P098": {
+   "task": "h2",
+   "stratum": "open_questions",
+   "inclusion_probability": 0.01855287569573284,
+   "overlap": false,
+   "seed_id": "cc69f5b739ac8f0303980e04b7199e9961b9b889",
+   "id": "open_questions/2"
+  },
+  "P099": {
+   "task": "h1_item",
+   "stratum": "follow_ups",
+   "inclusion_probability": 0.10714285714285714,
+   "overlap": false,
+   "seed_id": "6c1ecfd17fb7530aa46fd29541780dfe8e3affce",
+   "id": "follow_ups/2"
+  },
+  "P100": {
+   "task": "h1_missed",
+   "stratum": "negatives",
+   "inclusion_probability": 0.34375,
+   "overlap": false,
+   "seed_id": "9931d894f7dcd09009efc7b31f28da8e258d6a4e",
+   "turns": [
+    24
+   ]
+  },
+  "P101": {
+   "task": "h1_missed",
+   "stratum": "negatives",
+   "inclusion_probability": 0.34375,
+   "overlap": false,
+   "seed_id": "f7569cb4b565886ea98de077d7e0dc32dea2be00",
+   "turns": [
+    12
+   ]
+  },
+  "P102": {
+   "task": "h2",
+   "stratum": "summary",
+   "inclusion_probability": 0.013735215566577643,
+   "overlap": false,
+   "seed_id": "d2ee8631c5c5764136086b80cfdede2e732ffb8c",
+   "id": "summary/0"
+  },
+  "P103": {
+   "task": "h1_absence",
+   "stratum": "decisions_and_actions",
+   "inclusion_probability": 0.26229508196721313,
+   "overlap": false,
+   "seed_id": "eb2cb49f36fa3bb3003301575d262f1b36c94cc2"
+  },
+  "P104": {
+   "task": "h2",
+   "stratum": "decisions",
+   "inclusion_probability": 0.01970954356846473,
+   "overlap": false,
+   "seed_id": "0a69052a2025b6d829dbd424bf9572e648b95e2e",
+   "id": "decisions/1"
+  },
+  "P105": {
+   "task": "h2",
+   "stratum": "summary",
+   "inclusion_probability": 0.013735215566577643,
+   "overlap": false,
+   "seed_id": "f0f146ce986318865b9f62fc6c1184ebc742576b",
+   "id": "summary/2"
+  },
+  "P106": {
+   "task": "h1_item",
+   "stratum": "summary",
+   "inclusion_probability": 0.12099644128113879,
+   "overlap": false,
+   "seed_id": "ea275297b1331b01607392d8cf4e28a0b62a3cbd",
+   "id": "summary/3"
+  },
+  "P107": {
+   "task": "h3",
+   "stratum": "negatives/decisions_only",
+   "inclusion_probability": 0.06923076923076923,
+   "overlap": false,
+   "seed_id": "5f286e15f7db1fe8e5990a8de940a4c1a15e09f9"
+  },
+  "P108": {
+   "task": "h1_item",
+   "stratum": "summary",
+   "inclusion_probability": 0.12099644128113879,
+   "overlap": false,
+   "seed_id": "d3e1ef0be2020542ad2b98042732de4de6979ec7",
+   "id": "summary/1"
+  },
+  "P109": {
+   "task": "h3",
+   "stratum": "main",
+   "inclusion_probability": 0.16891891891891891,
+   "overlap": false,
+   "seed_id": "502dc68022a77b5b77483f90d8d3f3173bdd1968"
+  },
+  "P110": {
+   "task": "h2",
+   "stratum": "open_questions",
+   "inclusion_probability": 0.01855287569573284,
+   "overlap": false,
+   "seed_id": "66e2b8b766e8d3666241778abd14a805492d19a8",
+   "id": "open_questions/3"
+  },
+  "P111": {
+   "task": "h1_absence",
+   "stratum": "decisions_only",
+   "inclusion_probability": 0.265625,
+   "overlap": false,
+   "seed_id": "c0f3a29e642b179121bb7413d18044f7e7b8bb3b"
+  },
+  "P112": {
+   "task": "h2",
+   "stratum": "summary",
+   "inclusion_probability": 0.013735215566577643,
+   "overlap": false,
+   "seed_id": "2ece77ae5b859891f9ae7b1e82acc48d188b693c",
+   "id": "summary/1"
+  },
+  "P113": {
+   "task": "h1_absence",
+   "stratum": "discussion_only",
+   "inclusion_probability": 0.1888111888111888,
+   "overlap": false,
+   "seed_id": "a6ce9129ece9d2a28bcf34b7d8d8811ca9cfd645"
+  },
+  "P114": {
+   "task": "h1_item",
+   "stratum": "follow_ups",
+   "inclusion_probability": 0.10714285714285714,
+   "overlap": false,
+   "seed_id": "f249b37866a14ec66f8b52b7193c335d78e44a8d",
+   "id": "follow_ups/0"
+  },
+  "P115": {
+   "task": "h2",
+   "stratum": "summary",
+   "inclusion_probability": 0.013735215566577643,
+   "overlap": false,
+   "seed_id": "0573c696f5909139ee7f8a25c3a1f0a347bce45e",
+   "id": "summary/0"
+  },
+  "P116": {
+   "task": "h2",
+   "stratum": "risks",
+   "inclusion_probability": 0.013824884792626729,
+   "overlap": false,
+   "seed_id": "730642e57abbad81717fc2ed3b9ccfa8981b47f1",
+   "id": "risks/0"
+  },
+  "P117": {
+   "task": "h1_item",
+   "stratum": "summary",
+   "inclusion_probability": 0.12099644128113879,
+   "overlap": false,
+   "seed_id": "b25318429f1578e09661a1e6eb204cd34c0fa9ce",
+   "id": "summary/0"
+  },
+  "P118": {
+   "task": "h3",
+   "stratum": "negatives/discussion_only",
+   "inclusion_probability": 0.14545454545454545,
+   "overlap": false,
+   "seed_id": "d5e2ae6c6f10eed1d0c832903c2d7f56c094f135"
+  },
+  "P119": {
+   "task": "h2",
+   "stratum": "risks",
+   "inclusion_probability": 0.013824884792626729,
+   "overlap": false,
+   "seed_id": "65cba346423ab2c1b96921cb346e6b0cd27a7da2",
+   "id": "risks/1"
+  },
+  "P120": {
+   "task": "h1_item",
+   "stratum": "open_questions",
+   "inclusion_probability": 0.10926365795724466,
+   "overlap": false,
+   "seed_id": "dd1aee457064d9a8807238f78208b55a50fb12a7",
+   "id": "open_questions/2"
+  },
+  "P121": {
+   "task": "h2",
+   "stratum": "risks",
+   "inclusion_probability": 0.013824884792626729,
+   "overlap": false,
+   "seed_id": "7eb05b81daa0900c8cf3cb713e26b4b665f5b5b6",
+   "id": "risks/1"
+  },
+  "P122": {
+   "task": "h3",
+   "stratum": "main",
+   "inclusion_probability": 0.16891891891891891,
+   "overlap": false,
+   "seed_id": "84af24e17889affead3ca4cd3b1112811c703621"
+  },
+  "P123": {
+   "task": "h1_item",
+   "stratum": "summary",
+   "inclusion_probability": 0.12099644128113879,
+   "overlap": false,
+   "seed_id": "f10b8a7b6c85a9f780c58027e00b5f3e53611de0",
+   "id": "summary/2"
+  },
+  "P124": {
+   "task": "h2",
+   "stratum": "follow_ups",
+   "inclusion_probability": 0.01810699588477366,
+   "overlap": false,
+   "seed_id": "4a0418e978492cb4dbcd118da2a2111b9569c2be",
+   "id": "follow_ups/1"
+  },
+  "P125": {
+   "task": "h1_item",
+   "stratum": "follow_ups",
+   "inclusion_probability": 0.10714285714285714,
+   "overlap": false,
+   "seed_id": "9fac154f2a843b1ab514612294f18715d110bce3",
+   "id": "follow_ups/0"
+  },
+  "P126": {
+   "task": "h1_item",
+   "stratum": "open_questions",
+   "inclusion_probability": 0.10926365795724466,
+   "overlap": false,
+   "seed_id": "f278b3270ffbc9db693ba042ce1347f08874cbbc",
+   "id": "open_questions/3"
+  },
+  "P127": {
+   "task": "h1_absence",
+   "stratum": "decisions_and_actions",
+   "inclusion_probability": 0.26229508196721313,
+   "overlap": false,
+   "seed_id": "1efd7e22eae689024cc42517a4ea07f460595604"
+  },
+  "P128": {
+   "task": "h1_item",
+   "stratum": "follow_ups",
+   "inclusion_probability": 0.10714285714285714,
+   "overlap": false,
+   "seed_id": "df78f402ab66ba33c0a3a38fc340ba2f5305430f",
+   "id": "follow_ups/0"
+  },
+  "P129": {
+   "task": "h1_item",
+   "stratum": "follow_ups",
+   "inclusion_probability": 0.10714285714285714,
+   "overlap": false,
+   "seed_id": "6355058f4f01eb92aee89bfabe17b0acd9419acc",
+   "id": "follow_ups/1"
+  },
+  "P130": {
+   "task": "h3",
+   "stratum": "main",
+   "inclusion_probability": 0.16891891891891891,
+   "overlap": false,
+   "seed_id": "c57e138578f6e66c04012a12287376a3d673b745"
+  },
+  "P131": {
+   "task": "h3",
+   "stratum": "negatives/decisions_and_actions",
+   "inclusion_probability": 0.07547169811320754,
+   "overlap": false,
+   "seed_id": "048e6a1cd162902acf126f35fad6c452d522a111"
+  },
+  "P132": {
+   "task": "h2",
+   "stratum": "decisions",
+   "inclusion_probability": 0.01970954356846473,
+   "overlap": false,
+   "seed_id": "d262b6bbcfc33ef9f1f2ac544fb88386096cef00",
+   "id": "decisions/1"
+  },
+  "P133": {
+   "task": "h1_item",
+   "stratum": "open_questions",
+   "inclusion_probability": 0.10926365795724466,
+   "overlap": false,
+   "seed_id": "a368931fa58379e73ca0397ce2d326a8eae21bf6",
+   "id": "open_questions/3"
+  },
+  "P134": {
+   "task": "h1_item",
+   "stratum": "actions",
+   "inclusion_probability": 0.12110726643598616,
+   "overlap": false,
+   "seed_id": "fa5adaddabaeca7ac6735d5ed32a95808113302d",
+   "id": "actions/2"
+  },
+  "P135": {
+   "task": "h1_absence",
+   "stratum": "decisions_and_actions",
+   "inclusion_probability": 0.26229508196721313,
+   "overlap": false,
+   "seed_id": "54fa33bb0f2b04adf98f79681da080dbad1ffaf8"
+  },
+  "P136": {
+   "task": "h3",
+   "stratum": "negatives/discussion_only",
+   "inclusion_probability": 0.14545454545454545,
+   "overlap": false,
+   "seed_id": "912df2f9b00ee3f6c3c81a991919df386c20caec"
+  },
+  "P137": {
+   "task": "h2",
+   "stratum": "summary",
+   "inclusion_probability": 0.013735215566577643,
+   "overlap": false,
+   "seed_id": "ce8718fa1c1ad2367ccc2e2597c5d46a1c099fc5",
+   "id": "summary/2"
+  },
+  "P138": {
+   "task": "h2",
+   "stratum": "risks",
+   "inclusion_probability": 0.013824884792626729,
+   "overlap": false,
+   "seed_id": "06a08f4dbe218f2ac5b4a77ccd84c3f6dee992ac",
+   "id": "risks/0"
+  },
+  "P139": {
+   "task": "h1_item",
+   "stratum": "actions",
+   "inclusion_probability": 0.12110726643598616,
+   "overlap": false,
+   "seed_id": "79c06e25737e8f4bc280e9bafab5efc681b99abb",
+   "id": "actions/2"
+  },
+  "P140": {
+   "task": "h1_absence",
+   "stratum": "decisions_only",
+   "inclusion_probability": 0.265625,
+   "overlap": false,
+   "seed_id": "e4847fbdceeda4a7abf9f6910b38da519ffc9b67"
+  },
+  "P141": {
+   "task": "h1_item",
+   "stratum": "follow_ups",
+   "inclusion_probability": 0.10714285714285714,
+   "overlap": false,
+   "seed_id": "e84991c896697b87115a3c268c4fb2e3cfa1d166",
+   "id": "follow_ups/1"
+  },
+  "P142": {
+   "task": "h1_absence",
+   "stratum": "discussion_only",
+   "inclusion_probability": 0.1888111888111888,
+   "overlap": false,
+   "seed_id": "8552d0b9b37a394bb12c7d963bdd8003d3475464"
+  },
+  "P143": {
+   "task": "h1_item",
+   "stratum": "actions",
+   "inclusion_probability": 0.12110726643598616,
+   "overlap": false,
+   "seed_id": "45643fd6ffc27588aee167e33b5cc2b838e7ea06",
+   "id": "actions/3"
+  },
+  "P144": {
+   "task": "h3",
+   "stratum": "negatives/discussion_only",
+   "inclusion_probability": 0.14545454545454545,
+   "overlap": false,
+   "seed_id": "8147c89c58ddf39a8493fcad4088f39c41f46fed"
+  },
+  "P145": {
+   "task": "h1_item",
+   "stratum": "summary",
+   "inclusion_probability": 0.12099644128113879,
+   "overlap": false,
+   "seed_id": "b215a928c32f718be79aa9bb2ef9e3148e922865",
+   "id": "summary/3"
+  },
+  "P146": {
+   "task": "h1_missed",
+   "stratum": "main",
+   "inclusion_probability": 0.4186046511627907,
+   "overlap": false,
+   "seed_id": "cd5b8db71b802f92506d69a5f038f48e92a7ae52",
+   "turns": [
+    10
+   ]
+  },
+  "P147": {
+   "task": "h2",
+   "stratum": "decisions",
+   "inclusion_probability": 0.01970954356846473,
+   "overlap": false,
+   "seed_id": "e464a235d6dc1e5fb399d6fb516f318bbfbee4b2",
+   "id": "decisions/1"
+  },
+  "P148": {
+   "task": "h1_missed",
+   "stratum": "main",
+   "inclusion_probability": 0.4186046511627907,
+   "overlap": false,
+   "seed_id": "bd7c1ace682522f0c61d29b8b0b98e16735ac5be",
+   "turns": [
+    12,
+    14,
+    16
+   ]
+  },
+  "P149": {
+   "task": "h1_item",
+   "stratum": "open_questions",
+   "inclusion_probability": 0.10926365795724466,
+   "overlap": false,
+   "seed_id": "af73ead5787c2eafbdb02027a5306e7b579435ec",
+   "id": "open_questions/0"
+  },
+  "P150": {
+   "task": "h2",
+   "stratum": "summary",
+   "inclusion_probability": 0.013735215566577643,
+   "overlap": false,
+   "seed_id": "163eb4d6a11553a689ba267907f378cc92c670a5",
+   "id": "summary/1"
+  },
+  "P151": {
+   "task": "h1_missed",
+   "stratum": "negatives",
+   "inclusion_probability": 0.34375,
+   "overlap": false,
+   "seed_id": "c0f3a29e642b179121bb7413d18044f7e7b8bb3b",
+   "turns": [
+    26
+   ]
+  },
+  "P152": {
+   "task": "h1_item",
+   "stratum": "follow_ups",
+   "inclusion_probability": 0.10714285714285714,
+   "overlap": false,
+   "seed_id": "138838b53ff39660bd9948cf8a9ca3b484af1936",
+   "id": "follow_ups/0"
+  },
+  "P153": {
+   "task": "h1_item",
+   "stratum": "summary",
+   "inclusion_probability": 0.12099644128113879,
+   "overlap": false,
+   "seed_id": "d9d46c0db16f20c1170dea37313e60b508d2e299",
+   "id": "summary/2"
+  },
+  "P154": {
+   "task": "h1_missed",
+   "stratum": "negatives",
+   "inclusion_probability": 0.34375,
+   "overlap": false,
+   "seed_id": "ce8718fa1c1ad2367ccc2e2597c5d46a1c099fc5",
+   "turns": [
+    30
+   ]
+  },
+  "P155": {
+   "task": "h1_absence",
+   "stratum": "discussion_only",
+   "inclusion_probability": 0.1888111888111888,
+   "overlap": false,
+   "seed_id": "c072f6227a3f131942b6616c600558034eca78d4"
+  },
+  "P156": {
+   "task": "h1_item",
+   "stratum": "actions",
+   "inclusion_probability": 0.12110726643598616,
+   "overlap": false,
+   "seed_id": "0b231dbf3e321e9bd9b07607185dbf5b529f4434",
+   "id": "actions/1"
+  },
+  "P157": {
+   "task": "h2",
+   "stratum": "risks",
+   "inclusion_probability": 0.013824884792626729,
+   "overlap": false,
+   "seed_id": "427100b03ea20737340cef9c3a5ed784a753024f",
+   "id": "risks/0"
+  },
+  "P158": {
+   "task": "h1_item",
+   "stratum": "follow_ups",
+   "inclusion_probability": 0.10714285714285714,
+   "overlap": false,
+   "seed_id": "13a562069787920fc01c03eb7633d40293510b48",
+   "id": "follow_ups/1"
+  },
+  "P159": {
+   "task": "h1_absence",
+   "stratum": "decisions_only",
+   "inclusion_probability": 0.265625,
+   "overlap": false,
+   "seed_id": "18ca5d12d71752e8be710fe4bc2f2a5bb8a767cd"
+  },
+  "P160": {
+   "task": "h1_item",
+   "stratum": "follow_ups",
+   "inclusion_probability": 0.10714285714285714,
+   "overlap": false,
+   "seed_id": "82ae8fa6f5bde3380d0fe8072990e016f7dc3230",
+   "id": "follow_ups/1"
+  },
+  "P161": {
+   "task": "h2",
+   "stratum": "summary",
+   "inclusion_probability": 0.013735215566577643,
+   "overlap": false,
+   "seed_id": "c5014a42ee1f29ac4f09f65109a249ffd62b8cb4",
+   "id": "summary/2"
+  },
+  "P162": {
+   "task": "h2",
+   "stratum": "summary",
+   "inclusion_probability": 0.013735215566577643,
+   "overlap": false,
+   "seed_id": "344149e513e9bf0b15737264a471f0f1ed335fa6",
+   "id": "summary/1"
+  },
+  "P163": {
+   "task": "h1_item",
+   "stratum": "summary",
+   "inclusion_probability": 0.12099644128113879,
+   "overlap": false,
+   "seed_id": "4ace4911833dc98cae2ed11937499129ce795f8b",
+   "id": "summary/3"
+  },
+  "P164": {
+   "task": "h2",
+   "stratum": "summary",
+   "inclusion_probability": 0.013735215566577643,
+   "overlap": false,
+   "seed_id": "6d92bc5c85ae325a7f03eae2cb1fe449d35f92e5",
+   "id": "summary/3"
+  },
+  "P165": {
+   "task": "h3",
+   "stratum": "negatives/decisions_only",
+   "inclusion_probability": 0.06923076923076923,
+   "overlap": false,
+   "seed_id": "f89aee01e8888100f41f218d9268090a70f888df"
+  },
+  "P166": {
+   "task": "h1_missed",
+   "stratum": "main",
+   "inclusion_probability": 0.4186046511627907,
+   "overlap": false,
+   "seed_id": "e5c0051b3a17f9a7b36e35b4b3f2d7464d6186e0",
+   "turns": [
+    17
+   ]
+  },
+  "P167": {
+   "task": "h1_absence",
+   "stratum": "discussion_only",
+   "inclusion_probability": 0.1888111888111888,
+   "overlap": false,
+   "seed_id": "ad9e1fa7ca049aa750dca21a8af7384439623890"
+  },
+  "P168": {
+   "task": "h1_missed",
+   "stratum": "negatives",
+   "inclusion_probability": 0.34375,
+   "overlap": false,
+   "seed_id": "5c2a0fe839ed3ae18b2d67577ada1cc1d2696736",
+   "turns": [
+    12
+   ]
+  },
+  "P169": {
+   "task": "h1_missed",
+   "stratum": "main",
+   "inclusion_probability": 0.4186046511627907,
+   "overlap": false,
+   "seed_id": "785e2fc3e341692ade7673169fb5fc3b1b51a8ef",
+   "turns": [
+    25
+   ]
+  },
+  "P170": {
+   "task": "h3",
+   "stratum": "negatives/decisions_only",
+   "inclusion_probability": 0.06923076923076923,
+   "overlap": false,
+   "seed_id": "e5619dbab2cba3183da5df8312387fb4a9330866"
+  },
+  "P171": {
+   "task": "h1_item",
+   "stratum": "actions",
+   "inclusion_probability": 0.12110726643598616,
+   "overlap": false,
+   "seed_id": "6d92bc5c85ae325a7f03eae2cb1fe449d35f92e5",
+   "id": "actions/0"
+  },
+  "P172": {
+   "task": "h2",
+   "stratum": "open_questions",
+   "inclusion_probability": 0.01855287569573284,
+   "overlap": false,
+   "seed_id": "657b5481b659b8ae807e635cf28ebbbc4b9ecb47",
+   "id": "open_questions/1"
+  },
+  "P173": {
+   "task": "h1_item",
+   "stratum": "open_questions",
+   "inclusion_probability": 0.10926365795724466,
+   "overlap": false,
+   "seed_id": "05056348e0b2f40956244c6c58382727a6183b2a",
+   "id": "open_questions/0"
+  },
+  "P174": {
+   "task": "h1_missed",
+   "stratum": "negatives",
+   "inclusion_probability": 0.34375,
+   "overlap": false,
+   "seed_id": "eb273a0166f56d828409d9149cfb947d5b8850f8",
+   "turns": [
+    22
+   ]
+  },
+  "P175": {
+   "task": "h1_missed",
+   "stratum": "main",
+   "inclusion_probability": 0.4186046511627907,
+   "overlap": false,
+   "seed_id": "7936622efa35f5b5cc687ffd1f1fb7762a8d0fb0",
+   "turns": [
+    24,
+    25
+   ]
+  },
+  "P176": {
+   "task": "h1_absence",
+   "stratum": "decisions_only",
+   "inclusion_probability": 0.265625,
+   "overlap": false,
+   "seed_id": "674fc9835b118aa8fdb996503a729aefc23d1961"
+  },
+  "P177": {
+   "task": "h1_item",
+   "stratum": "follow_ups",
+   "inclusion_probability": 0.10714285714285714,
+   "overlap": false,
+   "seed_id": "13a562069787920fc01c03eb7633d40293510b48",
+   "id": "follow_ups/0"
+  },
+  "P178": {
+   "task": "h1_item",
+   "stratum": "summary",
+   "inclusion_probability": 0.12099644128113879,
+   "overlap": false,
+   "seed_id": "bdf0af5946d6c60e9c77faf71366839e4c9d90bf",
+   "id": "summary/3"
+  },
+  "P179": {
+   "task": "h1_item",
+   "stratum": "open_questions",
+   "inclusion_probability": 0.10926365795724466,
+   "overlap": false,
+   "seed_id": "c57e138578f6e66c04012a12287376a3d673b745",
+   "id": "open_questions/0"
+  },
+  "P180": {
+   "task": "h2",
+   "stratum": "decisions",
+   "inclusion_probability": 0.01970954356846473,
+   "overlap": false,
+   "seed_id": "a980ebd8ba63a5eaaade3957899a95451171f750",
+   "id": "decisions/0"
+  },
+  "P181": {
+   "task": "h1_item",
+   "stratum": "summary",
+   "inclusion_probability": 0.12099644128113879,
+   "overlap": false,
+   "seed_id": "e02b4b3915eb1f3a2185dbe0c9778b9ca2b1b24b",
+   "id": "summary/1"
+  },
+  "P182": {
+   "task": "h1_absence",
+   "stratum": "discussion_only",
+   "inclusion_probability": 0.1888111888111888,
+   "overlap": false,
+   "seed_id": "71730e1aecac2984701a80adcdd41ce578547917"
+  },
+  "P183": {
+   "task": "h1_item",
+   "stratum": "follow_ups",
+   "inclusion_probability": 0.10714285714285714,
+   "overlap": false,
+   "seed_id": "370b19ca45f9a045682de7626b67761b27bc58ba",
+   "id": "follow_ups/0"
+  },
+  "P184": {
+   "task": "h2",
+   "stratum": "open_questions",
+   "inclusion_probability": 0.01855287569573284,
+   "overlap": false,
+   "seed_id": "00dc23d0389c2464524215318086b9370e3b5c14",
+   "id": "open_questions/0"
+  },
+  "P185": {
+   "task": "h2",
+   "stratum": "risks",
+   "inclusion_probability": 0.013824884792626729,
+   "overlap": false,
+   "seed_id": "d2ee8631c5c5764136086b80cfdede2e732ffb8c",
+   "id": "risks/4"
+  },
+  "P186": {
+   "task": "h1_item",
+   "stratum": "open_questions",
+   "inclusion_probability": 0.10926365795724466,
+   "overlap": false,
+   "seed_id": "3b434373ac69dc4c0c1d9b89751041163b451476",
+   "id": "open_questions/2"
+  },
+  "P187": {
+   "task": "h2",
+   "stratum": "open_questions",
+   "inclusion_probability": 0.01855287569573284,
+   "overlap": false,
+   "seed_id": "2bace9509975f1e0c54544f5de65c55b38bb610a",
+   "id": "open_questions/0"
+  },
+  "P188": {
+   "task": "h1_item",
+   "stratum": "follow_ups",
+   "inclusion_probability": 0.10714285714285714,
+   "overlap": false,
+   "seed_id": "5f286e15f7db1fe8e5990a8de940a4c1a15e09f9",
+   "id": "follow_ups/1"
+  },
+  "P189": {
+   "task": "h1_missed",
+   "stratum": "main",
+   "inclusion_probability": 0.4186046511627907,
+   "overlap": false,
+   "seed_id": "57a4d45326edcd3745ff596ee048556446f7550f",
+   "turns": [
+    18
+   ]
+  },
+  "P190": {
+   "task": "h1_item",
+   "stratum": "summary",
+   "inclusion_probability": 0.12099644128113879,
+   "overlap": false,
+   "seed_id": "b2f89027d067c6296839a6f089981e0982572106",
+   "id": "summary/2"
+  },
+  "P191": {
+   "task": "h1_item",
+   "stratum": "follow_ups",
+   "inclusion_probability": 0.10714285714285714,
+   "overlap": false,
+   "seed_id": "baab9340188eed3ce524b8370937f975fefce47f",
+   "id": "follow_ups/3"
+  },
+  "P192": {
+   "task": "h1_item",
+   "stratum": "risks",
+   "inclusion_probability": 0.29545454545454547,
+   "overlap": false,
+   "seed_id": "6d92bc5c85ae325a7f03eae2cb1fe449d35f92e5",
+   "id": "risks/2"
+  },
+  "P193": {
+   "task": "h1_missed",
+   "stratum": "negatives",
+   "inclusion_probability": 0.34375,
+   "overlap": false,
+   "seed_id": "e8312f6d709d666d9dca97ce5e7d3b4cc2ab0c2a",
+   "turns": [
+    32
+   ]
+  },
+  "P194": {
+   "task": "h1_missed",
+   "stratum": "negatives",
+   "inclusion_probability": 0.34375,
+   "overlap": false,
+   "seed_id": "5875a70353d148601484e9021c073bf403e9944d",
+   "turns": [
+    20,
+    21
+   ]
+  },
+  "P195": {
+   "task": "h1_item",
+   "stratum": "actions",
+   "inclusion_probability": 0.12110726643598616,
+   "overlap": false,
+   "seed_id": "30565abe43e9404dccb8db75bdcc1307aa0561e3",
+   "id": "actions/1"
+  },
+  "P196": {
+   "task": "h2",
+   "stratum": "open_questions",
+   "inclusion_probability": 0.01855287569573284,
+   "overlap": false,
+   "seed_id": "4f128964c5f12dae728e8fade477c9e013a8bea9",
+   "id": "open_questions/4"
+  },
+  "P197": {
+   "task": "h1_item",
+   "stratum": "open_questions",
+   "inclusion_probability": 0.10926365795724466,
+   "overlap": false,
+   "seed_id": "b97f78745cce0409edf0518ed33f39389231d754",
+   "id": "open_questions/1"
+  },
+  "P198": {
+   "task": "h1_item",
+   "stratum": "summary",
+   "inclusion_probability": 0.12099644128113879,
+   "overlap": false,
+   "seed_id": "cd1d34910772fb1c84fe08d844d9d85546ba6b0e",
+   "id": "summary/1"
+  },
+  "P199": {
+   "task": "h1_item",
+   "stratum": "follow_ups",
+   "inclusion_probability": 0.10714285714285714,
+   "overlap": false,
+   "seed_id": "e85a67ab86e86b600017f109fa0d4ae411d8ddf5",
+   "id": "follow_ups/2"
+  },
+  "P200": {
+   "task": "h1_item",
+   "stratum": "decisions",
+   "inclusion_probability": 0.1590909090909091,
+   "overlap": false,
+   "seed_id": "48fa67dafbfc7899d43a4320efa6e9e3aa65ece7",
+   "id": "decisions/3"
+  },
+  "P201": {
+   "task": "h1_item",
+   "stratum": "summary",
+   "inclusion_probability": 0.12099644128113879,
+   "overlap": false,
+   "seed_id": "c642e93b3dc3f0f3c5b3c95163ddc084e27f612a",
+   "id": "summary/1"
+  },
+  "P202": {
+   "task": "h2",
+   "stratum": "open_questions",
+   "inclusion_probability": 0.01855287569573284,
+   "overlap": false,
+   "seed_id": "cc048508c96b29539800b95e98ed556765de786c",
+   "id": "open_questions/0"
+  },
+  "P203": {
+   "task": "h1_item",
+   "stratum": "follow_ups",
+   "inclusion_probability": 0.10714285714285714,
+   "overlap": false,
+   "seed_id": "b2f89027d067c6296839a6f089981e0982572106",
+   "id": "follow_ups/0"
+  },
+  "P204": {
+   "task": "h2",
+   "stratum": "follow_ups",
+   "inclusion_probability": 0.01810699588477366,
+   "overlap": false,
+   "seed_id": "e75980376257b7ac26a9eb418e03609f05fb34e6",
+   "id": "follow_ups/2"
+  },
+  "P205": {
+   "task": "h2",
+   "stratum": "summary",
+   "inclusion_probability": 0.013735215566577643,
+   "overlap": false,
+   "seed_id": "f2a545f2eb3eda71d64f9accbb08d7f795cf3eb4",
+   "id": "summary/0"
+  },
+  "P206": {
+   "task": "h2",
+   "stratum": "open_questions",
+   "inclusion_probability": 0.01855287569573284,
+   "overlap": false,
+   "seed_id": "2cd02bb7d240619cf1959e1d99f368020427cb33",
+   "id": "open_questions/4"
+  },
+  "P207": {
+   "task": "h3",
+   "stratum": "main",
+   "inclusion_probability": 0.16891891891891891,
+   "overlap": false,
+   "seed_id": "d181bf8defbc39c572abf6f217f6340e855fa81b"
+  },
+  "P208": {
+   "task": "h1_item",
+   "stratum": "follow_ups",
+   "inclusion_probability": 0.10714285714285714,
+   "overlap": false,
+   "seed_id": "f650b6fb9b09fb897cbaf25714b183199b711adc",
+   "id": "follow_ups/0"
+  },
+  "P209": {
+   "task": "h2",
+   "stratum": "decisions",
+   "inclusion_probability": 0.01970954356846473,
+   "overlap": false,
+   "seed_id": "922dd8ecc14237248759687b48ab3b2fe9a3a848",
+   "id": "decisions/2"
+  },
+  "P210": {
+   "task": "h1_item",
+   "stratum": "follow_ups",
+   "inclusion_probability": 0.10714285714285714,
+   "overlap": false,
+   "seed_id": "22375d45af0c74d664d00ef4dcd554daa722255b",
+   "id": "follow_ups/0"
+  },
+  "P211": {
+   "task": "h1_absence",
+   "stratum": "decisions_and_actions",
+   "inclusion_probability": 0.26229508196721313,
+   "overlap": false,
+   "seed_id": "4fc933f4b5b428ad26050e3a36936abf2e8d22c9"
+  },
+  "P212": {
+   "task": "h3",
+   "stratum": "main",
+   "inclusion_probability": 0.16891891891891891,
+   "overlap": false,
+   "seed_id": "05056348e0b2f40956244c6c58382727a6183b2a"
+  },
+  "P213": {
+   "task": "h1_item",
+   "stratum": "follow_ups",
+   "inclusion_probability": 0.10714285714285714,
+   "overlap": false,
+   "seed_id": "970e740ca9942174d35323786cf0d3f9ec7c2f99",
+   "id": "follow_ups/0"
+  },
+  "P214": {
+   "task": "h1_item",
+   "stratum": "follow_ups",
+   "inclusion_probability": 0.10714285714285714,
+   "overlap": false,
+   "seed_id": "3164366ce52af07f8c5b6d6a01e85b6b3aa15773",
+   "id": "follow_ups/0"
+  },
+  "P215": {
+   "task": "h1_item",
+   "stratum": "decisions",
+   "inclusion_probability": 0.1590909090909091,
+   "overlap": false,
+   "seed_id": "27d7567d96455f99acec001c00b93ab2834d7903",
+   "id": "decisions/2"
+  },
+  "P216": {
+   "task": "h1_absence",
+   "stratum": "discussion_only",
+   "inclusion_probability": 0.1888111888111888,
+   "overlap": false,
+   "seed_id": "727f48f7788dcfdc51ef91e11b1b695d6a368e1f"
+  },
+  "P217": {
+   "task": "h2",
+   "stratum": "summary",
+   "inclusion_probability": 0.013735215566577643,
+   "overlap": false,
+   "seed_id": "aafada7b773d3c6b40bcc008278f9b66f8352707",
+   "id": "summary/1"
+  },
+  "P218": {
+   "task": "h1_item",
+   "stratum": "actions",
+   "inclusion_probability": 0.12110726643598616,
+   "overlap": false,
+   "seed_id": "cb000649fe08d1ee95dc4e8d14faa7c9cbd2f188",
+   "id": "actions/3"
+  },
+  "P219": {
+   "task": "h3",
+   "stratum": "main",
+   "inclusion_probability": 0.16891891891891891,
+   "overlap": false,
+   "seed_id": "ee8fcf1821cc91be292c9eac46e6c891f57d576c"
+  },
+  "P220": {
+   "task": "h2",
+   "stratum": "risks",
+   "inclusion_probability": 0.013824884792626729,
+   "overlap": false,
+   "seed_id": "aa9f9218224148c8408fb1c6b714c285557c24d9",
+   "id": "risks/2"
+  },
+  "P221": {
+   "task": "h1_item",
+   "stratum": "actions",
+   "inclusion_probability": 0.12110726643598616,
+   "overlap": false,
+   "seed_id": "45643fd6ffc27588aee167e33b5cc2b838e7ea06",
+   "id": "actions/1"
+  },
+  "P222": {
+   "task": "h3",
+   "stratum": "main",
+   "inclusion_probability": 0.16891891891891891,
+   "overlap": false,
+   "seed_id": "f5e86b77417ff4bd3b0c3ebc3ead234b7184d272"
+  },
+  "P223": {
+   "task": "h1_item",
+   "stratum": "risks",
+   "inclusion_probability": 0.29545454545454547,
+   "overlap": false,
+   "seed_id": "e84991c896697b87115a3c268c4fb2e3cfa1d166",
+   "id": "risks/2"
+  },
+  "P224": {
+   "task": "h1_item",
+   "stratum": "risks",
+   "inclusion_probability": 0.29545454545454547,
+   "overlap": false,
+   "seed_id": "917bd8e24e805c91c07041d7501c0f22828b9e9f",
+   "id": "risks/1"
+  },
+  "P225": {
+   "task": "h3",
+   "stratum": "negatives/decisions_and_actions",
+   "inclusion_probability": 0.07547169811320754,
+   "overlap": false,
+   "seed_id": "f0f146ce986318865b9f62fc6c1184ebc742576b"
+  },
+  "P226": {
+   "task": "h1_item",
+   "stratum": "open_questions",
+   "inclusion_probability": 0.10926365795724466,
+   "overlap": false,
+   "seed_id": "2c69b847eb44e9d8cf82d332f6666808b4afa686",
+   "id": "open_questions/0"
+  },
+  "P227": {
+   "task": "h1_item",
+   "stratum": "open_questions",
+   "inclusion_probability": 0.10926365795724466,
+   "overlap": false,
+   "seed_id": "2dd7e7ea06049ae93bfe68602cdf8513d96634be",
+   "id": "open_questions/2"
+  },
+  "P228": {
+   "task": "h1_item",
+   "stratum": "open_questions",
+   "inclusion_probability": 0.10926365795724466,
+   "overlap": false,
+   "seed_id": "8dd78c8855cc33ec7e3ff09c97f9559841e72311",
+   "id": "open_questions/0"
+  },
+  "P229": {
+   "task": "h1_item",
+   "stratum": "risks",
+   "inclusion_probability": 0.29545454545454547,
+   "overlap": false,
+   "seed_id": "c9bb9c17d9410c4c4f58e44a2fd97167184e2220",
+   "id": "risks/0"
+  },
+  "P230": {
+   "task": "h3",
+   "stratum": "main",
+   "inclusion_probability": 0.16891891891891891,
+   "overlap": false,
+   "seed_id": "da1356e522333dc16813114bb4a58e7bd54a59e0"
+  },
+  "P231": {
+   "task": "h2",
+   "stratum": "follow_ups",
+   "inclusion_probability": 0.01810699588477366,
+   "overlap": false,
+   "seed_id": "831e3fb9c49b734e20e85b766489a4e9030b4699",
+   "id": "follow_ups/1"
+  },
+  "P232": {
+   "task": "h1_missed",
+   "stratum": "negatives",
+   "inclusion_probability": 0.34375,
+   "overlap": false,
+   "seed_id": "f85347f9b73300c06f2b9c917cad213bee15b81a",
+   "turns": [
+    24
+   ]
+  },
+  "P233": {
+   "task": "h2",
+   "stratum": "follow_ups",
+   "inclusion_probability": 0.01810699588477366,
+   "overlap": false,
+   "seed_id": "8d668187c8c48c89536a9b9b3f36d94ae7cb74ef",
+   "id": "follow_ups/1"
+  },
+  "P234": {
+   "task": "h1_item",
+   "stratum": "actions",
+   "inclusion_probability": 0.12110726643598616,
+   "overlap": false,
+   "seed_id": "84af24e17889affead3ca4cd3b1112811c703621",
+   "id": "actions/1"
+  },
+  "P235": {
+   "task": "h1_item",
+   "stratum": "open_questions",
+   "inclusion_probability": 0.10926365795724466,
+   "overlap": false,
+   "seed_id": "8ef73d4771069886ad3c233df0214372ed6647ee",
+   "id": "open_questions/3"
+  },
+  "P236": {
+   "task": "h1_item",
+   "stratum": "risks",
+   "inclusion_probability": 0.29545454545454547,
+   "overlap": false,
+   "seed_id": "d262b6bbcfc33ef9f1f2ac544fb88386096cef00",
+   "id": "risks/1"
+  },
+  "P237": {
+   "task": "h3",
+   "stratum": "negatives/discussion_only",
+   "inclusion_probability": 0.14545454545454545,
+   "overlap": false,
+   "seed_id": "c38038952d269fdbbaf17bd3c469906da9b63140"
+  },
+  "P238": {
+   "task": "h2",
+   "stratum": "risks",
+   "inclusion_probability": 0.013824884792626729,
+   "overlap": false,
+   "seed_id": "2d7d80087602d8e0f35dc18e747f4f453b43e9f2",
+   "id": "risks/0"
+  },
+  "P239": {
+   "task": "h1_missed",
+   "stratum": "negatives",
+   "inclusion_probability": 0.34375,
+   "overlap": false,
+   "seed_id": "bb317b3141086374e8e5265c2478a8b7a7e25bad",
+   "turns": [
+    11
+   ]
+  },
+  "P240": {
+   "task": "h1_item",
+   "stratum": "actions",
+   "inclusion_probability": 0.12110726643598616,
+   "overlap": false,
+   "seed_id": "f4981116dd1893346cd973b430c365d8d7c43092",
+   "id": "actions/1"
+  },
+  "P241": {
+   "task": "h2",
+   "stratum": "risks",
+   "inclusion_probability": 0.013824884792626729,
+   "overlap": false,
+   "seed_id": "2b2ec0538455f3ca5e2632237d32ad3b24783f23",
+   "id": "risks/1"
+  },
+  "P242": {
+   "task": "h2",
+   "stratum": "summary",
+   "inclusion_probability": 0.013735215566577643,
+   "overlap": false,
+   "seed_id": "88f2fbac0f991c96729497062d757bc89706c803",
+   "id": "summary/3"
+  },
+  "P243": {
+   "task": "h1_item",
+   "stratum": "decisions",
+   "inclusion_probability": 0.1590909090909091,
+   "overlap": false,
+   "seed_id": "4029721d0f0ee2a75b5b695725246087ff244029",
+   "id": "decisions/1"
+  },
+  "P244": {
+   "task": "h1_absence",
+   "stratum": "discussion_only",
+   "inclusion_probability": 0.1888111888111888,
+   "overlap": false,
+   "seed_id": "5a7a44997a06676099894e0baf66d5eb99329f66"
+  },
+  "P245": {
+   "task": "h2",
+   "stratum": "follow_ups",
+   "inclusion_probability": 0.01810699588477366,
+   "overlap": false,
+   "seed_id": "1d99086d58bacb8e92c52349a8a6e476c074d78d",
+   "id": "follow_ups/3"
+  },
+  "P246": {
+   "task": "h1_item",
+   "stratum": "follow_ups",
+   "inclusion_probability": 0.10714285714285714,
+   "overlap": false,
+   "seed_id": "2b2ec0538455f3ca5e2632237d32ad3b24783f23",
+   "id": "follow_ups/2"
+  },
+  "P247": {
+   "task": "h1_missed",
+   "stratum": "main",
+   "inclusion_probability": 0.4186046511627907,
+   "overlap": false,
+   "seed_id": "ce1addb2506ffa3875eb07ae5491e9d280a26c81",
+   "turns": [
+    17
+   ]
+  },
+  "P248": {
+   "task": "h1_item",
+   "stratum": "follow_ups",
+   "inclusion_probability": 0.10714285714285714,
+   "overlap": false,
+   "seed_id": "1dfbbeb9969d78bb724e3edaf438d8b97a43f29e",
+   "id": "follow_ups/1"
+  },
+  "P249": {
+   "task": "h1_missed",
+   "stratum": "negatives",
+   "inclusion_probability": 0.34375,
+   "overlap": false,
+   "seed_id": "3259e4be882e48aa06f0606846b3a20645de2304",
+   "turns": [
+    14
+   ]
+  },
+  "P250": {
+   "task": "h1_absence",
+   "stratum": "discussion_only",
+   "inclusion_probability": 0.1888111888111888,
+   "overlap": false,
+   "seed_id": "ba7968ff1af87843dbc1058eff37e83af2e5d866"
+  },
+  "P251": {
+   "task": "h1_item",
+   "stratum": "risks",
+   "inclusion_probability": 0.29545454545454547,
+   "overlap": false,
+   "seed_id": "8b07abe7d68569cd0aa43d65cc10d80c73796e89",
+   "id": "risks/2"
+  },
+  "P252": {
+   "task": "h1_item",
+   "stratum": "open_questions",
+   "inclusion_probability": 0.10926365795724466,
+   "overlap": false,
+   "seed_id": "9560fad1d8d0f788e3ceecbe6e0f76f9d35d1081",
+   "id": "open_questions/3"
+  },
+  "P253": {
+   "task": "h1_item",
+   "stratum": "follow_ups",
+   "inclusion_probability": 0.10714285714285714,
+   "overlap": false,
+   "seed_id": "903ad5949921c30481dfe8dc79d20901f5f35500",
+   "id": "follow_ups/0"
+  },
+  "P254": {
+   "task": "h3",
+   "stratum": "main",
+   "inclusion_probability": 0.16891891891891891,
+   "overlap": false,
+   "seed_id": "b7934cdf440eb9109588995b13c3167c77029bdd"
+  },
+  "P255": {
+   "task": "h1_item",
+   "stratum": "follow_ups",
+   "inclusion_probability": 0.10714285714285714,
+   "overlap": false,
+   "seed_id": "13ac97ee4cae628fd244ceb9ca566f82cfd22c6e",
+   "id": "follow_ups/1"
+  },
+  "P256": {
+   "task": "h3",
+   "stratum": "main",
+   "inclusion_probability": 0.16891891891891891,
+   "overlap": false,
+   "seed_id": "3e2ad0ee62e2fc60cb890c14680b31648305772b"
+  },
+  "P257": {
+   "task": "h3",
+   "stratum": "negatives/decisions_only",
+   "inclusion_probability": 0.06923076923076923,
+   "overlap": false,
+   "seed_id": "f33ad006f031248cc7f1843d42ce82eac19c8efa"
+  },
+  "P258": {
+   "task": "h3",
+   "stratum": "negatives/decisions_and_actions",
+   "inclusion_probability": 0.07547169811320754,
+   "overlap": false,
+   "seed_id": "0b231dbf3e321e9bd9b07607185dbf5b529f4434"
+  },
+  "P259": {
+   "task": "h2",
+   "stratum": "actions",
+   "inclusion_probability": 0.02040816326530612,
+   "overlap": false,
+   "seed_id": "8abe97b7892561aff57213418f3bf53ce1a82d47",
+   "id": "actions/0"
+  },
+  "P260": {
+   "task": "h1_item",
+   "stratum": "follow_ups",
+   "inclusion_probability": 0.10714285714285714,
+   "overlap": false,
+   "seed_id": "2217d4fa98b142eee2c8c44b4bdced2fb91ef1a4",
+   "id": "follow_ups/0"
+  },
+  "P261": {
+   "task": "h1_item",
+   "stratum": "decisions",
+   "inclusion_probability": 0.1590909090909091,
+   "overlap": false,
+   "seed_id": "9b54a10cb843538f3b750e41b61561f24d965ac9",
+   "id": "decisions/0"
+  },
+  "P262": {
+   "task": "h2",
+   "stratum": "follow_ups",
+   "inclusion_probability": 0.01810699588477366,
+   "overlap": false,
+   "seed_id": "84c1a0588375bb47c9882dbc7ec8b436d8f25751",
+   "id": "follow_ups/0"
+  },
+  "P263": {
+   "task": "h3",
+   "stratum": "negatives/decisions_only",
+   "inclusion_probability": 0.06923076923076923,
+   "overlap": false,
+   "seed_id": "156411965bc3f652aa7a696645222829ffa529f4"
+  },
+  "P264": {
+   "task": "h2",
+   "stratum": "decisions",
+   "inclusion_probability": 0.01970954356846473,
+   "overlap": false,
+   "seed_id": "06b95e93e25c19d58669d15c23634173c0eb141b",
+   "id": "decisions/0"
+  },
+  "P265": {
+   "task": "h1_item",
+   "stratum": "follow_ups",
+   "inclusion_probability": 0.10714285714285714,
+   "overlap": false,
+   "seed_id": "dda61e5fe712318c3263115473579e016a469e45",
+   "id": "follow_ups/2"
+  },
+  "P266": {
+   "task": "h2",
+   "stratum": "follow_ups",
+   "inclusion_probability": 0.01810699588477366,
+   "overlap": false,
+   "seed_id": "a217627691be4dcd7bb038b60768417f30dae1fa",
+   "id": "follow_ups/1"
+  },
+  "P267": {
+   "task": "h1_item",
+   "stratum": "actions",
+   "inclusion_probability": 0.12110726643598616,
+   "overlap": false,
+   "seed_id": "0201d9bda32339483e0e23d880b178c36fc10c7f",
+   "id": "actions/3"
+  },
+  "P268": {
+   "task": "h2",
+   "stratum": "risks",
+   "inclusion_probability": 0.013824884792626729,
+   "overlap": false,
+   "seed_id": "2b5e201e28dbb086a8b7663059e261b1301e6122",
+   "id": "risks/3"
+  },
+  "P269": {
+   "task": "h2",
+   "stratum": "summary",
+   "inclusion_probability": 0.013735215566577643,
+   "overlap": false,
+   "seed_id": "88c705256b7551993e843cf5d779747e27c0bdaa",
+   "id": "summary/0"
+  },
+  "P270": {
+   "task": "h1_item",
+   "stratum": "open_questions",
+   "inclusion_probability": 0.10926365795724466,
+   "overlap": false,
+   "seed_id": "032f1c033261fc14a54d11c00ca9b167d1bb7cca",
+   "id": "open_questions/2"
+  },
+  "P271": {
+   "task": "h1_item",
+   "stratum": "follow_ups",
+   "inclusion_probability": 0.10714285714285714,
+   "overlap": false,
+   "seed_id": "f98aab931f2e88448b5f31471205997e18cf49d6",
+   "id": "follow_ups/0"
+  },
+  "P272": {
+   "task": "h1_item",
+   "stratum": "actions",
+   "inclusion_probability": 0.12110726643598616,
+   "overlap": false,
+   "seed_id": "7e83a099fd305103c592047b899e83ede763fe11",
+   "id": "actions/4"
+  },
+  "P273": {
+   "task": "h2",
+   "stratum": "risks",
+   "inclusion_probability": 0.013824884792626729,
+   "overlap": false,
+   "seed_id": "4883d4d6ba6ccc262084653b538905138312e11f",
+   "id": "risks/2"
+  },
+  "P274": {
+   "task": "h2",
+   "stratum": "risks",
+   "inclusion_probability": 0.013824884792626729,
+   "overlap": false,
+   "seed_id": "a30c793c9df2ec3b69fa35564f49861490c363bc",
+   "id": "risks/2"
+  },
+  "P275": {
+   "task": "h1_missed",
+   "stratum": "main",
+   "inclusion_probability": 0.4186046511627907,
+   "overlap": false,
+   "seed_id": "c2266387e1f7054d38a4c4799c3d5218eaa786ae",
+   "turns": [
+    18,
+    20,
+    22
+   ]
+  },
+  "P276": {
+   "task": "h2",
+   "stratum": "risks",
+   "inclusion_probability": 0.013824884792626729,
+   "overlap": false,
+   "seed_id": "f6020450b993c1bde28254611c7307179e968322",
+   "id": "risks/2"
+  },
+  "P277": {
+   "task": "h1_absence",
+   "stratum": "decisions_only",
+   "inclusion_probability": 0.265625,
+   "overlap": false,
+   "seed_id": "5240533312660d2c82b8d7eb26761de65e8ce735"
+  },
+  "P278": {
+   "task": "h3",
+   "stratum": "main",
+   "inclusion_probability": 0.16891891891891891,
+   "overlap": false,
+   "seed_id": "d539d4e2354758819945e0451bbd964b8b55a2c4"
+  },
+  "P279": {
+   "task": "h2",
+   "stratum": "open_questions",
+   "inclusion_probability": 0.01855287569573284,
+   "overlap": false,
+   "seed_id": "c9bb9c17d9410c4c4f58e44a2fd97167184e2220",
+   "id": "open_questions/0"
+  },
+  "P280": {
+   "task": "h1_item",
+   "stratum": "summary",
+   "inclusion_probability": 0.12099644128113879,
+   "overlap": false,
+   "seed_id": "de1f0f153ca93e278253fd505e9a08553b18e90b",
+   "id": "summary/0"
+  },
+  "P281": {
+   "task": "h1_absence",
+   "stratum": "discussion_only",
+   "inclusion_probability": 0.1888111888111888,
+   "overlap": false,
+   "seed_id": "3c68d73e2b558a08360bc24c8ca3c66cb9c7cbb5"
+  },
+  "P282": {
+   "task": "h2",
+   "stratum": "risks",
+   "inclusion_probability": 0.013824884792626729,
+   "overlap": false,
+   "seed_id": "50259e6b817b0772362888980959ec0f9c0b5083",
+   "id": "risks/0"
+  },
+  "P283": {
+   "task": "h2",
+   "stratum": "follow_ups",
+   "inclusion_probability": 0.01810699588477366,
+   "overlap": false,
+   "seed_id": "33732c043202f5f89ada560d10b1d6055bceaae8",
+   "id": "follow_ups/1"
+  },
+  "P284": {
+   "task": "h1_item",
+   "stratum": "decisions",
+   "inclusion_probability": 0.1590909090909091,
+   "overlap": false,
+   "seed_id": "5dcc8df65873176fdfac3efe230bccc33d8616ab",
+   "id": "decisions/2"
+  },
+  "P285": {
+   "task": "h1_item",
+   "stratum": "follow_ups",
+   "inclusion_probability": 0.10714285714285714,
+   "overlap": false,
+   "seed_id": "5350581b3b27feebdd28d39c5ca639d37bd18ded",
+   "id": "follow_ups/1"
+  },
+  "P286": {
+   "task": "h3",
+   "stratum": "negatives/discussion_only",
+   "inclusion_probability": 0.14545454545454545,
+   "overlap": false,
+   "seed_id": "2bfdb5d6457413094823b33e485e3612f7560469"
+  },
+  "P287": {
+   "task": "h1_item",
+   "stratum": "open_questions",
+   "inclusion_probability": 0.10926365795724466,
+   "overlap": false,
+   "seed_id": "023d727ece45b9ff27ab1000ae98cc38d2ef5191",
+   "id": "open_questions/3"
+  },
+  "P288": {
+   "task": "h2",
+   "stratum": "risks",
+   "inclusion_probability": 0.013824884792626729,
+   "overlap": false,
+   "seed_id": "922dd8ecc14237248759687b48ab3b2fe9a3a848",
+   "id": "risks/2"
+  },
+  "P289": {
+   "task": "h1_missed",
+   "stratum": "negatives",
+   "inclusion_probability": 0.34375,
+   "overlap": false,
+   "seed_id": "1da8d73dd04606c2c626998a3e53f400384d1e6c",
+   "turns": [
+    22
+   ]
+  },
+  "P290": {
+   "task": "h2",
+   "stratum": "follow_ups",
+   "inclusion_probability": 0.01810699588477366,
+   "overlap": false,
+   "seed_id": "5820d7380dba0856de696def92929e596a4d0e7f",
+   "id": "follow_ups/0"
+  },
+  "P291": {
+   "task": "h2",
+   "stratum": "risks",
+   "inclusion_probability": 0.013824884792626729,
+   "overlap": false,
+   "seed_id": "a8536addbf1837e0fd5b956672914aa3899a109f",
+   "id": "risks/0"
+  },
+  "P292": {
+   "task": "h1_absence",
+   "stratum": "decisions_only",
+   "inclusion_probability": 0.265625,
+   "overlap": false,
+   "seed_id": "df21fe8f18b064409b008fcd0956c756974e21a8"
+  },
+  "P293": {
+   "task": "h1_item",
+   "stratum": "open_questions",
+   "inclusion_probability": 0.10926365795724466,
+   "overlap": false,
+   "seed_id": "edf60a214755f88576ff27b268ed59b2e40fad6a",
+   "id": "open_questions/0"
+  },
+  "P294": {
+   "task": "h2",
+   "stratum": "open_questions",
+   "inclusion_probability": 0.01855287569573284,
+   "overlap": false,
+   "seed_id": "7e99d724a206c041d799bc5bbedc9775fc481fd9",
+   "id": "open_questions/0"
+  },
+  "P295": {
+   "task": "h3",
+   "stratum": "main",
+   "inclusion_probability": 0.16891891891891891,
+   "overlap": false,
+   "seed_id": "831e3fb9c49b734e20e85b766489a4e9030b4699"
+  },
+  "P296": {
+   "task": "h1_item",
+   "stratum": "risks",
+   "inclusion_probability": 0.29545454545454547,
+   "overlap": false,
+   "seed_id": "3b24c27f0efac9feee140927ff3887e4e32a478b",
+   "id": "risks/0"
+  },
+  "P297": {
+   "task": "h1_absence",
+   "stratum": "decisions_and_actions",
+   "inclusion_probability": 0.26229508196721313,
+   "overlap": false,
+   "seed_id": "3304646dd63f80017584dd8d64b22a6cb8df602d"
+  },
+  "P298": {
+   "task": "h1_item",
+   "stratum": "decisions",
+   "inclusion_probability": 0.1590909090909091,
+   "overlap": false,
+   "seed_id": "4529e6d10afcf06a919770306cade59c315a5510",
+   "id": "decisions/1"
+  },
+  "P299": {
+   "task": "h2",
+   "stratum": "actions",
+   "inclusion_probability": 0.02040816326530612,
+   "overlap": false,
+   "seed_id": "da1356e522333dc16813114bb4a58e7bd54a59e0",
+   "id": "actions/1"
+  },
+  "P300": {
+   "task": "h1_item",
+   "stratum": "follow_ups",
+   "inclusion_probability": 0.10714285714285714,
+   "overlap": false,
+   "seed_id": "d56f51790c4eea0ee79ea91a8fc7ef900121a56f",
+   "id": "follow_ups/2"
+  },
+  "P301": {
+   "task": "h1_absence",
+   "stratum": "decisions_only",
+   "inclusion_probability": 0.265625,
+   "overlap": false,
+   "seed_id": "a2e2178b11537f451fb3d2dd3062792012bb99b9"
+  },
+  "P302": {
+   "task": "h3",
+   "stratum": "negatives/decisions_and_actions",
+   "inclusion_probability": 0.07547169811320754,
+   "overlap": false,
+   "seed_id": "3259e4be882e48aa06f0606846b3a20645de2304"
+  },
+  "P303": {
+   "task": "h3",
+   "stratum": "main",
+   "inclusion_probability": 0.16891891891891891,
+   "overlap": false,
+   "seed_id": "b9c492f981b290539df89cd8609924199ec49ec5"
+  },
+  "P304": {
+   "task": "h1_item",
+   "stratum": "decisions",
+   "inclusion_probability": 0.1590909090909091,
+   "overlap": false,
+   "seed_id": "d500ef919e2cc1e66fe48193e5eccd8e38fb20e4",
+   "id": "decisions/0"
+  },
+  "P305": {
+   "task": "h1_item",
+   "stratum": "summary",
+   "inclusion_probability": 0.12099644128113879,
+   "overlap": false,
+   "seed_id": "b518ad14e3b367cc283414ce7e601b980196950b",
+   "id": "summary/1"
+  },
+  "P306": {
+   "task": "h1_item",
+   "stratum": "open_questions",
+   "inclusion_probability": 0.10926365795724466,
+   "overlap": false,
+   "seed_id": "dd9504995245191775cfea139341e4d0f64875a0",
+   "id": "open_questions/1"
+  },
+  "P307": {
+   "task": "h1_absence",
+   "stratum": "decisions_only",
+   "inclusion_probability": 0.265625,
+   "overlap": false,
+   "seed_id": "c35293cf51a3bcd6931d46c538fc0f5d66c39706"
+  },
+  "P308": {
+   "task": "h1_item",
+   "stratum": "risks",
+   "inclusion_probability": 0.29545454545454547,
+   "overlap": false,
+   "seed_id": "08bc50a27d11f0f801c2a97d0322f05dbf9bee35",
+   "id": "risks/0"
+  },
+  "P309": {
+   "task": "h2",
+   "stratum": "risks",
+   "inclusion_probability": 0.013824884792626729,
+   "overlap": false,
+   "seed_id": "84be395010b5d799e3c4789cc38307590ef84d41",
+   "id": "risks/2"
+  },
+  "P310": {
+   "task": "h2",
+   "stratum": "decisions",
+   "inclusion_probability": 0.01970954356846473,
+   "overlap": false,
+   "seed_id": "ad2e89d657b67e412136448e30306d9209d74150",
+   "id": "decisions/4"
+  },
+  "P311": {
+   "task": "h1_item",
+   "stratum": "decisions",
+   "inclusion_probability": 0.1590909090909091,
+   "overlap": false,
+   "seed_id": "ab10a0c964da5c895149363756419037b9387d92",
+   "id": "decisions/1"
+  },
+  "P312": {
+   "task": "h1_item",
+   "stratum": "summary",
+   "inclusion_probability": 0.12099644128113879,
+   "overlap": false,
+   "seed_id": "970e740ca9942174d35323786cf0d3f9ec7c2f99",
+   "id": "summary/1"
+  },
+  "P313": {
+   "task": "h1_absence",
+   "stratum": "decisions_and_actions",
+   "inclusion_probability": 0.26229508196721313,
+   "overlap": false,
+   "seed_id": "e35a1b83af4225262f22ce1f47a517d1e76be710"
+  },
+  "P314": {
+   "task": "h1_item",
+   "stratum": "decisions",
+   "inclusion_probability": 0.1590909090909091,
+   "overlap": false,
+   "seed_id": "6b30eac3d56d7636d370c018b84d553f7b1c8d88",
+   "id": "decisions/3"
+  },
+  "P315": {
+   "task": "h2",
+   "stratum": "risks",
+   "inclusion_probability": 0.013824884792626729,
+   "overlap": false,
+   "seed_id": "59787d916a7f2dd2b219318d7357a4a729cf58e8",
+   "id": "risks/0"
+  },
+  "P316": {
+   "task": "h1_item",
+   "stratum": "summary",
+   "inclusion_probability": 0.12099644128113879,
+   "overlap": false,
+   "seed_id": "b32109ec561df11e1525c524944032a61e30fddc",
+   "id": "summary/1"
+  },
+  "P317": {
+   "task": "h1_missed",
+   "stratum": "negatives",
+   "inclusion_probability": 0.34375,
+   "overlap": false,
+   "seed_id": "4f46ab2e99f34ca2f33ce5e51dc9564ce5e41d04",
+   "turns": [
+    16
+   ]
+  },
+  "P318": {
+   "task": "h2",
+   "stratum": "actions",
+   "inclusion_probability": 0.02040816326530612,
+   "overlap": false,
+   "seed_id": "ad2e89d657b67e412136448e30306d9209d74150",
+   "id": "actions/0"
+  },
+  "P319": {
+   "task": "h1_item",
+   "stratum": "follow_ups",
+   "inclusion_probability": 0.10714285714285714,
+   "overlap": false,
+   "seed_id": "6d92bc5c85ae325a7f03eae2cb1fe449d35f92e5",
+   "id": "follow_ups/1"
+  },
+  "P320": {
+   "task": "h1_item",
+   "stratum": "decisions",
+   "inclusion_probability": 0.1590909090909091,
+   "overlap": false,
+   "seed_id": "185b87a3bc0d1405baa50436e31b87997fd8340d",
+   "id": "decisions/3"
+  },
+  "P321": {
+   "task": "h2",
+   "stratum": "follow_ups",
+   "inclusion_probability": 0.01810699588477366,
+   "overlap": false,
+   "seed_id": "b1ef2bebdf00186e68cada02aa40f40ca01102f2",
+   "id": "follow_ups/0"
+  },
+  "P322": {
+   "task": "h1_item",
+   "stratum": "open_questions",
+   "inclusion_probability": 0.10926365795724466,
+   "overlap": false,
+   "seed_id": "a521637737f0f7d15097ae696fa63ea93f0f955c",
+   "id": "open_questions/0"
+  },
+  "P323": {
+   "task": "h1_absence",
+   "stratum": "discussion_only",
+   "inclusion_probability": 0.1888111888111888,
+   "overlap": false,
+   "seed_id": "bd7d77e3c4cf1322e138ae83bbb161fa8946eabe"
+  },
+  "P324": {
+   "task": "h1_item",
+   "stratum": "decisions",
+   "inclusion_probability": 0.1590909090909091,
+   "overlap": false,
+   "seed_id": "b9c492f981b290539df89cd8609924199ec49ec5",
+   "id": "decisions/1"
+  },
+  "P325": {
+   "task": "h1_item",
+   "stratum": "actions",
+   "inclusion_probability": 0.12110726643598616,
+   "overlap": false,
+   "seed_id": "df78f402ab66ba33c0a3a38fc340ba2f5305430f",
+   "id": "actions/0"
+  },
+  "P326": {
+   "task": "h1_missed",
+   "stratum": "main",
+   "inclusion_probability": 0.4186046511627907,
+   "overlap": false,
+   "seed_id": "da00752500404bae509ea7a6ec67472faca9e6fc",
+   "turns": [
+    26,
+    27
+   ]
+  },
+  "P327": {
+   "task": "h1_absence",
+   "stratum": "discussion_only",
+   "inclusion_probability": 0.1888111888111888,
+   "overlap": false,
+   "seed_id": "d2ee8631c5c5764136086b80cfdede2e732ffb8c"
+  },
+  "P328": {
+   "task": "h2",
+   "stratum": "follow_ups",
+   "inclusion_probability": 0.01810699588477366,
+   "overlap": false,
+   "seed_id": "edf60a214755f88576ff27b268ed59b2e40fad6a",
+   "id": "follow_ups/1"
+  },
+  "P329": {
+   "task": "h1_absence",
+   "stratum": "discussion_only",
+   "inclusion_probability": 0.1888111888111888,
+   "overlap": false,
+   "seed_id": "d1f8c0b8b6c68974aa294f38719302b4481e2cc9"
+  },
+  "P330": {
+   "task": "h3",
+   "stratum": "negatives/discussion_only",
+   "inclusion_probability": 0.14545454545454545,
+   "overlap": false,
+   "seed_id": "834d9258ef122d8049663d7a8513b2ce8474d96a"
+  },
+  "P331": {
+   "task": "h1_missed",
+   "stratum": "main",
+   "inclusion_probability": 0.4186046511627907,
+   "overlap": false,
+   "seed_id": "6b30eac3d56d7636d370c018b84d553f7b1c8d88",
+   "turns": [
+    26
+   ]
+  },
+  "P332": {
+   "task": "h2",
+   "stratum": "open_questions",
+   "inclusion_probability": 0.01855287569573284,
+   "overlap": false,
+   "seed_id": "2cd02bb7d240619cf1959e1d99f368020427cb33",
+   "id": "open_questions/0"
+  },
+  "P333": {
+   "task": "h2",
+   "stratum": "follow_ups",
+   "inclusion_probability": 0.01810699588477366,
+   "overlap": false,
+   "seed_id": "a6ce9129ece9d2a28bcf34b7d8d8811ca9cfd645",
+   "id": "follow_ups/0"
+  },
+  "P334": {
+   "task": "h2",
+   "stratum": "summary",
+   "inclusion_probability": 0.013735215566577643,
+   "overlap": false,
+   "seed_id": "600dcb5d7f65d9cea927643e0b924cb9d05af2a2",
+   "id": "summary/1"
+  },
+  "P335": {
+   "task": "h2",
+   "stratum": "open_questions",
+   "inclusion_probability": 0.01855287569573284,
+   "overlap": false,
+   "seed_id": "1f63628359d3ecb413911ae27b407d7b79d05ea1",
+   "id": "open_questions/2"
+  },
+  "P336": {
+   "task": "h1_item",
+   "stratum": "actions",
+   "inclusion_probability": 0.12110726643598616,
+   "overlap": false,
+   "seed_id": "36f8d445501b7e0277d2f5d6d5d616b169f0f4af",
+   "id": "actions/1"
+  },
+  "P337": {
+   "task": "h2",
+   "stratum": "summary",
+   "inclusion_probability": 0.013735215566577643,
+   "overlap": false,
+   "seed_id": "5884c5525d6114d563a494289542d6b7ddc9fc9b",
+   "id": "summary/0"
+  },
+  "P338": {
+   "task": "h3",
+   "stratum": "negatives/decisions_only",
+   "inclusion_probability": 0.06923076923076923,
+   "overlap": false,
+   "seed_id": "28b8ea0e9247bfa602f7f637cc1166820df0c12e"
+  },
+  "P339": {
+   "task": "h1_item",
+   "stratum": "actions",
+   "inclusion_probability": 0.12110726643598616,
+   "overlap": false,
+   "seed_id": "da1356e522333dc16813114bb4a58e7bd54a59e0",
+   "id": "actions/2"
+  },
+  "P340": {
+   "task": "h1_item",
+   "stratum": "follow_ups",
+   "inclusion_probability": 0.10714285714285714,
+   "overlap": false,
+   "seed_id": "71e9b3d5c40e03b62014bb87c4b6e366ebaba433",
+   "id": "follow_ups/0"
+  },
+  "P341": {
+   "task": "h1_item",
+   "stratum": "actions",
+   "inclusion_probability": 0.12110726643598616,
+   "overlap": false,
+   "seed_id": "da00752500404bae509ea7a6ec67472faca9e6fc",
+   "id": "actions/0"
+  },
+  "P342": {
+   "task": "h1_item",
+   "stratum": "actions",
+   "inclusion_probability": 0.12110726643598616,
+   "overlap": false,
+   "seed_id": "1ee9b05bc3aaaa40566ec6a80034c243df6fbd69",
+   "id": "actions/4"
+  },
+  "P343": {
+   "task": "h1_absence",
+   "stratum": "decisions_and_actions",
+   "inclusion_probability": 0.26229508196721313,
+   "overlap": false,
+   "seed_id": "ee0e2b680c0b94095d1f8a02c3a7d21c2402fb2a"
+  },
+  "P344": {
+   "task": "h2",
+   "stratum": "actions",
+   "inclusion_probability": 0.02040816326530612,
+   "overlap": false,
+   "seed_id": "7e83a099fd305103c592047b899e83ede763fe11",
+   "id": "actions/2"
+  },
+  "P345": {
+   "task": "h2",
+   "stratum": "actions",
+   "inclusion_probability": 0.02040816326530612,
+   "overlap": false,
+   "seed_id": "b77c49cc4628d801ddcd73e5240411733ec629fb",
+   "id": "actions/5"
+  },
+  "P346": {
+   "task": "h1_item",
+   "stratum": "decisions",
+   "inclusion_probability": 0.1590909090909091,
+   "overlap": false,
+   "seed_id": "7618130aa2cd56bfabe86d3f4c164e5efa802047",
+   "id": "decisions/1"
+  },
+  "P347": {
+   "task": "h1_item",
+   "stratum": "summary",
+   "inclusion_probability": 0.12099644128113879,
+   "overlap": false,
+   "seed_id": "07562438afdc4bd82ec1c33fa5f3dc2e4568e1b6",
+   "id": "summary/3"
+  },
+  "P348": {
+   "task": "h3",
+   "stratum": "main",
+   "inclusion_probability": 0.16891891891891891,
+   "overlap": false,
+   "seed_id": "ada33a0c17cbae6c84abdd391d03ee33ff49292f"
+  },
+  "P349": {
+   "task": "h1_item",
+   "stratum": "decisions",
+   "inclusion_probability": 0.1590909090909091,
+   "overlap": false,
+   "seed_id": "b797483db67123606079627f2a5219763397809c",
+   "id": "decisions/1"
+  },
+  "P350": {
+   "task": "h2",
+   "stratum": "summary",
+   "inclusion_probability": 0.013735215566577643,
+   "overlap": false,
+   "seed_id": "903ad5949921c30481dfe8dc79d20901f5f35500",
+   "id": "summary/2"
+  },
+  "P351": {
+   "task": "h2",
+   "stratum": "summary",
+   "inclusion_probability": 0.013735215566577643,
+   "overlap": false,
+   "seed_id": "33732c043202f5f89ada560d10b1d6055bceaae8",
+   "id": "summary/2"
+  },
+  "P352": {
+   "task": "h1_missed",
+   "stratum": "negatives",
+   "inclusion_probability": 0.34375,
+   "overlap": false,
+   "seed_id": "3e98ecc2e6b023dc8b94b1fbc2a87e7ee9a96346",
+   "turns": [
+    15,
+    20
+   ]
+  },
+  "P353": {
+   "task": "h1_absence",
+   "stratum": "decisions_only",
+   "inclusion_probability": 0.265625,
+   "overlap": false,
+   "seed_id": "3688ceddc362a78ce5ad77a34f31c66bb6958bac"
+  },
+  "P354": {
+   "task": "h1_item",
+   "stratum": "decisions",
+   "inclusion_probability": 0.1590909090909091,
+   "overlap": false,
+   "seed_id": "9a1125b81eac0ce43df9c57a35173cfa5cbc0d16",
+   "id": "decisions/4"
+  },
+  "P355": {
+   "task": "h1_item",
+   "stratum": "summary",
+   "inclusion_probability": 0.12099644128113879,
+   "overlap": false,
+   "seed_id": "b177b50bccaee9712072d3d0476e06b00ba83f24",
+   "id": "summary/1"
+  },
+  "P356": {
+   "task": "h2",
+   "stratum": "summary",
+   "inclusion_probability": 0.013735215566577643,
+   "overlap": false,
+   "seed_id": "b92fbcbc078e4a4dafc06c63ef8ba02cb01e79f4",
+   "id": "summary/2"
+  },
+  "P357": {
+   "task": "h1_item",
+   "stratum": "open_questions",
+   "inclusion_probability": 0.10926365795724466,
+   "overlap": false,
+   "seed_id": "71302e0d005cb6c523ed4f29e3c62da36d932317",
+   "id": "open_questions/0"
+  },
+  "P358": {
+   "task": "h2",
+   "stratum": "actions",
+   "inclusion_probability": 0.02040816326530612,
+   "overlap": false,
+   "seed_id": "57a4d45326edcd3745ff596ee048556446f7550f",
+   "id": "actions/0"
+  },
+  "P359": {
+   "task": "h1_absence",
+   "stratum": "discussion_only",
+   "inclusion_probability": 0.1888111888111888,
+   "overlap": false,
+   "seed_id": "6e00644a3f8948181cd2a18c9b920bf32e9fa933"
+  },
+  "P360": {
+   "task": "h1_item",
+   "stratum": "summary",
+   "inclusion_probability": 0.12099644128113879,
+   "overlap": false,
+   "seed_id": "3f2bfb4f985e678f14a10e2cd0979cfb6d7f0a5e",
+   "id": "summary/1"
+  },
+  "P361": {
+   "task": "h1_item",
+   "stratum": "follow_ups",
+   "inclusion_probability": 0.10714285714285714,
+   "overlap": false,
+   "seed_id": "c210b7eb7526c8c104e8231909c49d9d577ecc49",
+   "id": "follow_ups/2"
+  },
+  "P362": {
+   "task": "h1_item",
+   "stratum": "risks",
+   "inclusion_probability": 0.29545454545454547,
+   "overlap": false,
+   "seed_id": "22375d45af0c74d664d00ef4dcd554daa722255b",
+   "id": "risks/0"
+  },
+  "P363": {
+   "task": "h1_item",
+   "stratum": "open_questions",
+   "inclusion_probability": 0.10926365795724466,
+   "overlap": false,
+   "seed_id": "834d9258ef122d8049663d7a8513b2ce8474d96a",
+   "id": "open_questions/0"
+  },
+  "P364": {
+   "task": "h3",
+   "stratum": "main",
+   "inclusion_probability": 0.16891891891891891,
+   "overlap": false,
+   "seed_id": "c0808f7a294298073ec9716dc7bf36d5f6592e14"
+  },
+  "P365": {
+   "task": "h2",
+   "stratum": "summary",
+   "inclusion_probability": 0.013735215566577643,
+   "overlap": false,
+   "seed_id": "4b5b3a2e6fc642e17460e5f31d24ea5a4bdf8604",
+   "id": "summary/3"
+  },
+  "P366": {
+   "task": "h1_item",
+   "stratum": "actions",
+   "inclusion_probability": 0.12110726643598616,
+   "overlap": false,
+   "seed_id": "bc89e8003471eaf5a16931b08644f2d5c7879f0d",
+   "id": "actions/2"
+  },
+  "P367": {
+   "task": "h1_absence",
+   "stratum": "decisions_and_actions",
+   "inclusion_probability": 0.26229508196721313,
+   "overlap": false,
+   "seed_id": "5b9ff550513473d025c724e4c64079010d890810"
+  },
+  "P368": {
+   "task": "h2",
+   "stratum": "actions",
+   "inclusion_probability": 0.02040816326530612,
+   "overlap": false,
+   "seed_id": "11c1ef45f6cc284f276e047318b1da46d476f284",
+   "id": "actions/2"
+  },
+  "P369": {
+   "task": "h1_item",
+   "stratum": "actions",
+   "inclusion_probability": 0.12110726643598616,
+   "overlap": false,
+   "seed_id": "62b5178d49aa9787709b252060288900f39f1d0f",
+   "id": "actions/1"
+  },
+  "P370": {
+   "task": "h1_absence",
+   "stratum": "decisions_and_actions",
+   "inclusion_probability": 0.26229508196721313,
+   "overlap": false,
+   "seed_id": "5875a70353d148601484e9021c073bf403e9944d"
+  },
+  "P371": {
+   "task": "h1_item",
+   "stratum": "follow_ups",
+   "inclusion_probability": 0.10714285714285714,
+   "overlap": false,
+   "seed_id": "b32109ec561df11e1525c524944032a61e30fddc",
+   "id": "follow_ups/2"
+  },
+  "P372": {
+   "task": "h1_item",
+   "stratum": "open_questions",
+   "inclusion_probability": 0.10926365795724466,
+   "overlap": false,
+   "seed_id": "54fa33bb0f2b04adf98f79681da080dbad1ffaf8",
+   "id": "open_questions/0"
+  },
+  "P373": {
+   "task": "h1_absence",
+   "stratum": "decisions_only",
+   "inclusion_probability": 0.265625,
+   "overlap": false,
+   "seed_id": "f10b8a7b6c85a9f780c58027e00b5f3e53611de0"
+  },
+  "P374": {
+   "task": "h2",
+   "stratum": "actions",
+   "inclusion_probability": 0.02040816326530612,
+   "overlap": false,
+   "seed_id": "dda61e5fe712318c3263115473579e016a469e45",
+   "id": "actions/0"
+  },
+  "P375": {
+   "task": "h2",
+   "stratum": "actions",
+   "inclusion_probability": 0.02040816326530612,
+   "overlap": false,
+   "seed_id": "de3962794747bf47381478b85268a81afece6fbb",
+   "id": "actions/0"
+  },
+  "P376": {
+   "task": "h1_absence",
+   "stratum": "discussion_only",
+   "inclusion_probability": 0.1888111888111888,
+   "overlap": false,
+   "seed_id": "f85347f9b73300c06f2b9c917cad213bee15b81a"
+  },
+  "P377": {
+   "task": "h1_item",
+   "stratum": "summary",
+   "inclusion_probability": 0.12099644128113879,
+   "overlap": false,
+   "seed_id": "f98aab931f2e88448b5f31471205997e18cf49d6",
+   "id": "summary/1"
+  },
+  "P378": {
+   "task": "h2",
+   "stratum": "risks",
+   "inclusion_probability": 0.013824884792626729,
+   "overlap": false,
+   "seed_id": "a5cf1a6ef36b680944a34c2f310cb098e62b35ca",
+   "id": "risks/0"
+  },
+  "P379": {
+   "task": "h1_item",
+   "stratum": "follow_ups",
+   "inclusion_probability": 0.10714285714285714,
+   "overlap": false,
+   "seed_id": "8e5ec597e01edbf11ac2bdf7b171864a1436b17e",
+   "id": "follow_ups/3"
+  },
+  "P380": {
+   "task": "h1_item",
+   "stratum": "actions",
+   "inclusion_probability": 0.12110726643598616,
+   "overlap": false,
+   "seed_id": "c6669177745c281d0e2033d4438b79eed3a97a23",
+   "id": "actions/3"
+  },
+  "P381": {
+   "task": "h3",
+   "stratum": "negatives/discussion_only",
+   "inclusion_probability": 0.14545454545454545,
+   "overlap": false,
+   "seed_id": "a157c5deef4232f72275a3526cf6aebe3ac51d4f"
+  },
+  "P382": {
+   "task": "h1_item",
+   "stratum": "actions",
+   "inclusion_probability": 0.12110726643598616,
+   "overlap": false,
+   "seed_id": "f650b6fb9b09fb897cbaf25714b183199b711adc",
+   "id": "actions/0"
+  },
+  "P383": {
+   "task": "h1_item",
+   "stratum": "open_questions",
+   "inclusion_probability": 0.10926365795724466,
+   "overlap": false,
+   "seed_id": "bb4ced24aa5b0da77a2bd9931f7935166ce8f482",
+   "id": "open_questions/0"
+  },
+  "P384": {
+   "task": "h1_missed",
+   "stratum": "negatives",
+   "inclusion_probability": 0.34375,
+   "overlap": false,
+   "seed_id": "c642e93b3dc3f0f3c5b3c95163ddc084e27f612a",
+   "turns": [
+    22
+   ]
+  },
+  "P385": {
+   "task": "h1_absence",
+   "stratum": "decisions_and_actions",
+   "inclusion_probability": 0.26229508196721313,
+   "overlap": false,
+   "seed_id": "dd1aee457064d9a8807238f78208b55a50fb12a7"
+  },
+  "P386": {
+   "task": "h1_item",
+   "stratum": "follow_ups",
+   "inclusion_probability": 0.10714285714285714,
+   "overlap": false,
+   "seed_id": "574f231a2293f98ffdc818d1c7cb6bf18bf6b8f4",
+   "id": "follow_ups/1"
+  },
+  "P387": {
+   "task": "h1_item",
+   "stratum": "open_questions",
+   "inclusion_probability": 0.10926365795724466,
+   "overlap": false,
+   "seed_id": "209585840a094a9be0ccee2bc4f6a74f8a560ec8",
+   "id": "open_questions/0"
+  },
+  "P388": {
+   "task": "h2",
+   "stratum": "decisions",
+   "inclusion_probability": 0.01970954356846473,
+   "overlap": false,
+   "seed_id": "de3962794747bf47381478b85268a81afece6fbb",
+   "id": "decisions/1"
+  },
+  "P389": {
+   "task": "h1_absence",
+   "stratum": "decisions_and_actions",
+   "inclusion_probability": 0.26229508196721313,
+   "overlap": false,
+   "seed_id": "de3962794747bf47381478b85268a81afece6fbb"
+  },
+  "P390": {
+   "task": "h1_absence",
+   "stratum": "decisions_only",
+   "inclusion_probability": 0.265625,
+   "overlap": false,
+   "seed_id": "9af0e249867851959afe12e4211b17e93815c658"
+  },
+  "P391": {
+   "task": "h2",
+   "stratum": "risks",
+   "inclusion_probability": 0.013824884792626729,
+   "overlap": false,
+   "seed_id": "b77c49cc4628d801ddcd73e5240411733ec629fb",
+   "id": "risks/3"
+  },
+  "P392": {
+   "task": "h2",
+   "stratum": "risks",
+   "inclusion_probability": 0.013824884792626729,
+   "overlap": false,
+   "seed_id": "f6f9edae0b9e8981de5e27aafa04c9a8e2c699a7",
+   "id": "risks/1"
+  },
+  "P393": {
+   "task": "h1_missed",
+   "stratum": "main",
+   "inclusion_probability": 0.4186046511627907,
+   "overlap": false,
+   "seed_id": "2217d4fa98b142eee2c8c44b4bdced2fb91ef1a4",
+   "turns": [
+    25,
+    26
+   ]
+  },
+  "P394": {
+   "task": "h3",
+   "stratum": "main",
+   "inclusion_probability": 0.16891891891891891,
+   "overlap": false,
+   "seed_id": "bee9723b0f9261b9c816470b50c1df452c763297"
+  },
+  "P395": {
+   "task": "h1_absence",
+   "stratum": "discussion_only",
+   "inclusion_probability": 0.1888111888111888,
+   "overlap": false,
+   "seed_id": "f650b6fb9b09fb897cbaf25714b183199b711adc"
+  },
+  "P396": {
+   "task": "h1_missed",
+   "stratum": "main",
+   "inclusion_probability": 0.4186046511627907,
+   "overlap": false,
+   "seed_id": "11c1ef45f6cc284f276e047318b1da46d476f284",
+   "turns": [
+    16
+   ]
+  },
+  "P397": {
+   "task": "h2",
+   "stratum": "summary",
+   "inclusion_probability": 0.013735215566577643,
+   "overlap": false,
+   "seed_id": "128159ecaa6894c38327d8d8817590d9f92d19d7",
+   "id": "summary/3"
+  },
+  "P398": {
+   "task": "h2",
+   "stratum": "open_questions",
+   "inclusion_probability": 0.01855287569573284,
+   "overlap": false,
+   "seed_id": "c53fa8ff322ae9ec723bb834c2652f750ebf2e32",
+   "id": "open_questions/1"
+  },
+  "P399": {
+   "task": "h1_missed",
+   "stratum": "negatives",
+   "inclusion_probability": 0.34375,
+   "overlap": false,
+   "seed_id": "6f83e8d8930330ba8aa611cf3a4a3c424dc5a3c0",
+   "turns": [
+    16
+   ]
+  },
+  "P400": {
+   "task": "h1_item",
+   "stratum": "open_questions",
+   "inclusion_probability": 0.10926365795724466,
+   "overlap": false,
+   "seed_id": "ba7968ff1af87843dbc1058eff37e83af2e5d866",
+   "id": "open_questions/1"
+  },
+  "P401": {
+   "task": "h2",
+   "stratum": "actions",
+   "inclusion_probability": 0.02040816326530612,
+   "overlap": false,
+   "seed_id": "824005d38fe0233c7e1c263d8b379462816a01b8",
+   "id": "actions/1"
+  },
+  "P402": {
+   "task": "h2",
+   "stratum": "follow_ups",
+   "inclusion_probability": 0.01810699588477366,
+   "overlap": false,
+   "seed_id": "378a7c39d85600b5a4e6e093cb5d17ef18704bf6",
+   "id": "follow_ups/0"
+  },
+  "P403": {
+   "task": "h2",
+   "stratum": "summary",
+   "inclusion_probability": 0.013735215566577643,
+   "overlap": false,
+   "seed_id": "ca158aeeff9dd6d73b99df1d2bd47e218ed6c5b0",
+   "id": "summary/1"
+  },
+  "P404": {
+   "task": "h1_item",
+   "stratum": "open_questions",
+   "inclusion_probability": 0.10926365795724466,
+   "overlap": false,
+   "seed_id": "d5ddb4d1b2341bfd5a58f7c4be43a1e13c8171be",
+   "id": "open_questions/1"
+  },
+  "P405": {
+   "task": "h1_item",
+   "stratum": "summary",
+   "inclusion_probability": 0.12099644128113879,
+   "overlap": false,
+   "seed_id": "f03b6ad01f27174411ab4b937a1c1772fcb9f7b4",
+   "id": "summary/3"
+  },
+  "P406": {
+   "task": "h1_item",
+   "stratum": "follow_ups",
+   "inclusion_probability": 0.10714285714285714,
+   "overlap": false,
+   "seed_id": "eeaff7a352435051aa54d11743a949536d80dd10",
+   "id": "follow_ups/0"
+  },
+  "P407": {
+   "task": "h1_item",
+   "stratum": "actions",
+   "inclusion_probability": 0.12110726643598616,
+   "overlap": false,
+   "seed_id": "970e740ca9942174d35323786cf0d3f9ec7c2f99",
+   "id": "actions/0"
+  },
+  "P408": {
+   "task": "h1_item",
+   "stratum": "open_questions",
+   "inclusion_probability": 0.10926365795724466,
+   "overlap": false,
+   "seed_id": "9ddbdd2d578d98b54316c8f20bb97df2d2d097dd",
+   "id": "open_questions/4"
+  },
+  "P409": {
+   "task": "h1_item",
+   "stratum": "summary",
+   "inclusion_probability": 0.12099644128113879,
+   "overlap": false,
+   "seed_id": "d500ef919e2cc1e66fe48193e5eccd8e38fb20e4",
+   "id": "summary/1"
+  },
+  "P410": {
+   "task": "h2",
+   "stratum": "follow_ups",
+   "inclusion_probability": 0.01810699588477366,
+   "overlap": false,
+   "seed_id": "8ef73d4771069886ad3c233df0214372ed6647ee",
+   "id": "follow_ups/1"
+  },
+  "P411": {
+   "task": "h2",
+   "stratum": "risks",
+   "inclusion_probability": 0.013824884792626729,
+   "overlap": false,
+   "seed_id": "c6c3da685e9a5096a6e031a1e7ae5381ea3a1707",
+   "id": "risks/1"
+  },
+  "P412": {
+   "task": "h1_item",
+   "stratum": "summary",
+   "inclusion_probability": 0.12099644128113879,
+   "overlap": false,
+   "seed_id": "ece018c159709fffb3e5737de28d9b3cf7b449bd",
+   "id": "summary/2"
+  },
+  "P413": {
+   "task": "h1_item",
+   "stratum": "actions",
+   "inclusion_probability": 0.12110726643598616,
+   "overlap": false,
+   "seed_id": "e5c0051b3a17f9a7b36e35b4b3f2d7464d6186e0",
+   "id": "actions/2"
+  },
+  "P414": {
+   "task": "h2",
+   "stratum": "actions",
+   "inclusion_probability": 0.02040816326530612,
+   "overlap": false,
+   "seed_id": "1d79447076ddde670e7d93a5a56d04d7288f88e4",
+   "id": "actions/1"
+  },
+  "P415": {
+   "task": "h1_item",
+   "stratum": "follow_ups",
+   "inclusion_probability": 0.10714285714285714,
+   "overlap": false,
+   "seed_id": "8f56dbdb10e118de480d2cd44299f5b1e0be8a4e",
+   "id": "follow_ups/0"
+  },
+  "P416": {
+   "task": "h2",
+   "stratum": "risks",
+   "inclusion_probability": 0.013824884792626729,
+   "overlap": false,
+   "seed_id": "3c895c10d2f36a83ade697fede7fcc93cc2c741b",
+   "id": "risks/2"
+  },
+  "P417": {
+   "task": "h1_item",
+   "stratum": "actions",
+   "inclusion_probability": 0.12110726643598616,
+   "overlap": false,
+   "seed_id": "8f56dbdb10e118de480d2cd44299f5b1e0be8a4e",
+   "id": "actions/0"
+  },
+  "P418": {
+   "task": "h1_item",
+   "stratum": "decisions",
+   "inclusion_probability": 0.1590909090909091,
+   "overlap": false,
+   "seed_id": "f4981116dd1893346cd973b430c365d8d7c43092",
+   "id": "decisions/1"
+  },
+  "P419": {
+   "task": "h1_item",
+   "stratum": "actions",
+   "inclusion_probability": 0.12110726643598616,
+   "overlap": false,
+   "seed_id": "f650b6fb9b09fb897cbaf25714b183199b711adc",
+   "id": "actions/1"
+  },
+  "P420": {
+   "task": "h3",
+   "stratum": "main",
+   "inclusion_probability": 0.16891891891891891,
+   "overlap": false,
+   "seed_id": "a30c793c9df2ec3b69fa35564f49861490c363bc"
+  },
+  "P421": {
+   "task": "h2",
+   "stratum": "summary",
+   "inclusion_probability": 0.013735215566577643,
+   "overlap": false,
+   "seed_id": "859a276d25dbb47afc59401a2b720b27623b7365",
+   "id": "summary/2"
+  },
+  "P422": {
+   "task": "h1_missed",
+   "stratum": "negatives",
+   "inclusion_probability": 0.34375,
+   "overlap": false,
+   "seed_id": "b5d0cfcbe222978802d7332a38f9684404438678",
+   "turns": [
+    26
+   ]
+  },
+  "P423": {
+   "task": "h1_missed",
+   "stratum": "negatives",
+   "inclusion_probability": 0.34375,
+   "overlap": false,
+   "seed_id": "ce5febbd1fffff3636e984821dd18a0f5c87e0ae",
+   "turns": [
+    19
+   ]
+  },
+  "P424": {
+   "task": "h1_missed",
+   "stratum": "main",
+   "inclusion_probability": 0.4186046511627907,
+   "overlap": false,
+   "seed_id": "bedc2e719a082524d69af2e71e112545fba302be",
+   "turns": [
+    35
+   ]
+  },
+  "P425": {
+   "task": "h1_missed",
+   "stratum": "main",
+   "inclusion_probability": 0.4186046511627907,
+   "overlap": false,
+   "seed_id": "a5bc5cadca406cf204fcb37cf6178225d21901ea",
+   "turns": [
+    34
+   ]
+  },
+  "P426": {
+   "task": "h1_item",
+   "stratum": "decisions",
+   "inclusion_probability": 0.1590909090909091,
+   "overlap": false,
+   "seed_id": "468b2d66906078d270e641ed63fcb42eafdfe98b",
+   "id": "decisions/1"
+  },
+  "P427": {
+   "task": "h1_absence",
+   "stratum": "decisions_only",
+   "inclusion_probability": 0.265625,
+   "overlap": false,
+   "seed_id": "8e907d3a03c0ca035922fe036622ec91bc3c8b28"
+  },
+  "P428": {
+   "task": "h1_absence",
+   "stratum": "decisions_and_actions",
+   "inclusion_probability": 0.26229508196721313,
+   "overlap": false,
+   "seed_id": "d4b05bd142b9a46615c63d4e36db66b4b35a987a"
+  },
+  "P429": {
+   "task": "h2",
+   "stratum": "summary",
+   "inclusion_probability": 0.013735215566577643,
+   "overlap": false,
+   "seed_id": "dbf96e28b67d247a719f3d41196ee9a3cb0e8b70",
+   "id": "summary/0"
+  },
+  "P430": {
+   "task": "h3",
+   "stratum": "main",
+   "inclusion_probability": 0.16891891891891891,
+   "overlap": false,
+   "seed_id": "32073b2bd80919ccdf5ba21cbe4064a0957792a0"
+  },
+  "P431": {
+   "task": "h1_item",
+   "stratum": "follow_ups",
+   "inclusion_probability": 0.10714285714285714,
+   "overlap": false,
+   "seed_id": "16efebba54b1a249ae3c5ac2021dbb337553f6fb",
+   "id": "follow_ups/1"
+  },
+  "P432": {
+   "task": "h1_item",
+   "stratum": "follow_ups",
+   "inclusion_probability": 0.10714285714285714,
+   "overlap": false,
+   "seed_id": "d9d46c0db16f20c1170dea37313e60b508d2e299",
+   "id": "follow_ups/0"
+  },
+  "P433": {
+   "task": "h2",
+   "stratum": "risks",
+   "inclusion_probability": 0.013824884792626729,
+   "overlap": false,
+   "seed_id": "af73ead5787c2eafbdb02027a5306e7b579435ec",
+   "id": "risks/1"
+  },
+  "P434": {
+   "task": "h1_item",
+   "stratum": "open_questions",
+   "inclusion_probability": 0.10926365795724466,
+   "overlap": false,
+   "seed_id": "9d4711a1b43299b7dd69bb7c6efef4963db5659d",
+   "id": "open_questions/0"
+  },
+  "P435": {
+   "task": "h1_item",
+   "stratum": "open_questions",
+   "inclusion_probability": 0.10926365795724466,
+   "overlap": false,
+   "seed_id": "917bd8e24e805c91c07041d7501c0f22828b9e9f",
+   "id": "open_questions/0"
+  },
+  "P436": {
+   "task": "h1_item",
+   "stratum": "follow_ups",
+   "inclusion_probability": 0.10714285714285714,
+   "overlap": false,
+   "seed_id": "00d871a5fb1adcbbe611a1b76102cf1ad1d00a1c",
+   "id": "follow_ups/0"
+  },
+  "P437": {
+   "task": "h1_item",
+   "stratum": "summary",
+   "inclusion_probability": 0.12099644128113879,
+   "overlap": false,
+   "seed_id": "9931d894f7dcd09009efc7b31f28da8e258d6a4e",
+   "id": "summary/1"
+  },
+  "P438": {
+   "task": "h1_item",
+   "stratum": "follow_ups",
+   "inclusion_probability": 0.10714285714285714,
+   "overlap": false,
+   "seed_id": "10a4484716d2daa989e62c5cbbf3e1c8a9153566",
+   "id": "follow_ups/1"
+  },
+  "P439": {
+   "task": "h1_item",
+   "stratum": "summary",
+   "inclusion_probability": 0.12099644128113879,
+   "overlap": false,
+   "seed_id": "d539d4e2354758819945e0451bbd964b8b55a2c4",
+   "id": "summary/2"
+  },
+  "P440": {
+   "task": "h1_absence",
+   "stratum": "decisions_and_actions",
+   "inclusion_probability": 0.26229508196721313,
+   "overlap": false,
+   "seed_id": "4b11c0d366a1c15defe8e13baaf43a5941ee768b"
+  },
+  "P441": {
+   "task": "h1_absence",
+   "stratum": "decisions_only",
+   "inclusion_probability": 0.265625,
+   "overlap": false,
+   "seed_id": "5c6513d97fef464124e70ed6ffb2bc6fda0d28d8"
+  },
+  "P442": {
+   "task": "h2",
+   "stratum": "decisions",
+   "inclusion_probability": 0.01970954356846473,
+   "overlap": false,
+   "seed_id": "9fbd4e20dfc83d1f25409f07ea97343a8c0d9c74",
+   "id": "decisions/4"
+  },
+  "P443": {
+   "task": "h2",
+   "stratum": "decisions",
+   "inclusion_probability": 0.01970954356846473,
+   "overlap": false,
+   "seed_id": "8c2e05f46b6bb5d808e21810be2c6fa0bf1c4d92",
+   "id": "decisions/0"
+  },
+  "P444": {
+   "task": "h2",
+   "stratum": "actions",
+   "inclusion_probability": 0.02040816326530612,
+   "overlap": false,
+   "seed_id": "5c5a076b67ecfde564192ca5150b058057284ad0",
+   "id": "actions/3"
+  },
+  "P445": {
+   "task": "h1_missed",
+   "stratum": "negatives",
+   "inclusion_probability": 0.34375,
+   "overlap": false,
+   "seed_id": "70d7f28695ae91d3823e7a9b0eba1ac9f75f879b",
+   "turns": [
+    8,
+    9
+   ]
+  },
+  "P446": {
+   "task": "h2",
+   "stratum": "follow_ups",
+   "inclusion_probability": 0.01810699588477366,
+   "overlap": false,
+   "seed_id": "1dfbbeb9969d78bb724e3edaf438d8b97a43f29e",
+   "id": "follow_ups/2"
+  },
+  "P447": {
+   "task": "h2",
+   "stratum": "decisions",
+   "inclusion_probability": 0.01970954356846473,
+   "overlap": false,
+   "seed_id": "affc13c72cb88ea58e0e48f3d8475fb2c9d732ec",
+   "id": "decisions/1"
+  },
+  "P448": {
+   "task": "h2",
+   "stratum": "decisions",
+   "inclusion_probability": 0.01970954356846473,
+   "overlap": false,
+   "seed_id": "df477976df361ff536fa38b957030bfb04b53a63",
+   "id": "decisions/0"
+  },
+  "P449": {
+   "task": "h2",
+   "stratum": "follow_ups",
+   "inclusion_probability": 0.01810699588477366,
+   "overlap": false,
+   "seed_id": "f7569cb4b565886ea98de077d7e0dc32dea2be00",
+   "id": "follow_ups/0"
+  },
+  "P450": {
+   "task": "h3",
+   "stratum": "main",
+   "inclusion_probability": 0.16891891891891891,
+   "overlap": false,
+   "seed_id": "7618130aa2cd56bfabe86d3f4c164e5efa802047"
+  },
+  "P451": {
+   "task": "h1_item",
+   "stratum": "summary",
+   "inclusion_probability": 0.12099644128113879,
+   "overlap": false,
+   "seed_id": "66456874d957733e80d80136f5af1254650e0316",
+   "id": "summary/1"
+  },
+  "P452": {
+   "task": "h2",
+   "stratum": "risks",
+   "inclusion_probability": 0.013824884792626729,
+   "overlap": false,
+   "seed_id": "1743546882c8c770194d2d0eacb7d0ffdfa305a7",
+   "id": "risks/2"
+  },
+  "P453": {
+   "task": "h1_item",
+   "stratum": "summary",
+   "inclusion_probability": 0.12099644128113879,
+   "overlap": false,
+   "seed_id": "e6719275296380707c6adc459e96dcfe0092a39e",
+   "id": "summary/1"
+  },
+  "P454": {
+   "task": "h2",
+   "stratum": "decisions",
+   "inclusion_probability": 0.01970954356846473,
+   "overlap": false,
+   "seed_id": "468b2d66906078d270e641ed63fcb42eafdfe98b",
+   "id": "decisions/0"
+  },
+  "P455": {
+   "task": "h1_item",
+   "stratum": "follow_ups",
+   "inclusion_probability": 0.10714285714285714,
+   "overlap": false,
+   "seed_id": "d9f713b86acf92037041906e1179bca3fb846cac",
+   "id": "follow_ups/0"
+  },
+  "P456": {
+   "task": "h2",
+   "stratum": "open_questions",
+   "inclusion_probability": 0.01855287569573284,
+   "overlap": false,
+   "seed_id": "0588027b80eb6652e09b1c40bbf014cf7a9db4ab",
+   "id": "open_questions/1"
+  },
+  "P457": {
+   "task": "h3",
+   "stratum": "main",
+   "inclusion_probability": 0.16891891891891891,
+   "overlap": false,
+   "seed_id": "0f879b666f4ae263596841289af172468d3b2c4f"
+  },
+  "P458": {
+   "task": "h2",
+   "stratum": "decisions",
+   "inclusion_probability": 0.01970954356846473,
+   "overlap": false,
+   "seed_id": "5dcc8df65873176fdfac3efe230bccc33d8616ab",
+   "id": "decisions/0"
+  },
+  "P459": {
+   "task": "h1_missed",
+   "stratum": "main",
+   "inclusion_probability": 0.4186046511627907,
+   "overlap": false,
+   "seed_id": "79c06e25737e8f4bc280e9bafab5efc681b99abb",
+   "turns": [
+    11
+   ]
+  },
+  "P460": {
+   "task": "h1_item",
+   "stratum": "open_questions",
+   "inclusion_probability": 0.10926365795724466,
+   "overlap": false,
+   "seed_id": "0270bdfa247934dafea99b039f0f99c60334b560",
+   "id": "open_questions/1"
+  },
+  "P461": {
+   "task": "h1_missed",
+   "stratum": "main",
+   "inclusion_probability": 0.4186046511627907,
+   "overlap": false,
+   "seed_id": "2217d4fa98b142eee2c8c44b4bdced2fb91ef1a4",
+   "turns": [
+    22,
+    23
+   ]
+  },
+  "P462": {
+   "task": "h1_item",
+   "stratum": "actions",
+   "inclusion_probability": 0.12110726643598616,
+   "overlap": false,
+   "seed_id": "48e2ece70199890ef31de22e788a3f16956b49a5",
+   "id": "actions/0"
+  },
+  "P463": {
+   "task": "h1_absence",
+   "stratum": "discussion_only",
+   "inclusion_probability": 0.1888111888111888,
+   "overlap": false,
+   "seed_id": "53ae2b63b0117fd8a749dcbb80431a24714270d3"
+  },
+  "P464": {
+   "task": "h1_item",
+   "stratum": "summary",
+   "inclusion_probability": 0.12099644128113879,
+   "overlap": false,
+   "seed_id": "db974136352992a20af74264987e2557b2398a16",
+   "id": "summary/3"
+  },
+  "P465": {
+   "task": "h2",
+   "stratum": "open_questions",
+   "inclusion_probability": 0.01855287569573284,
+   "overlap": false,
+   "seed_id": "600dcb5d7f65d9cea927643e0b924cb9d05af2a2",
+   "id": "open_questions/1"
+  },
+  "P466": {
+   "task": "h2",
+   "stratum": "decisions",
+   "inclusion_probability": 0.01970954356846473,
+   "overlap": false,
+   "seed_id": "824005d38fe0233c7e1c263d8b379462816a01b8",
+   "id": "decisions/0"
+  },
+  "P467": {
+   "task": "h1_item",
+   "stratum": "follow_ups",
+   "inclusion_probability": 0.10714285714285714,
+   "overlap": false,
+   "seed_id": "9bfae99b5e75e5fa116ada99845a0b04e59c6d02",
+   "id": "follow_ups/2"
+  },
+  "P468": {
+   "task": "h2",
+   "stratum": "follow_ups",
+   "inclusion_probability": 0.01810699588477366,
+   "overlap": false,
+   "seed_id": "782c17fc9335a9f8ddbd650e4c22f189cde31362",
+   "id": "follow_ups/1"
+  },
+  "P469": {
+   "task": "h1_item",
+   "stratum": "open_questions",
+   "inclusion_probability": 0.10926365795724466,
+   "overlap": false,
+   "seed_id": "0271e2c1cd13073a0432be95bebfc11927fd3896",
+   "id": "open_questions/1"
+  },
+  "P470": {
+   "task": "h1_absence",
+   "stratum": "discussion_only",
+   "inclusion_probability": 0.1888111888111888,
+   "overlap": false,
+   "seed_id": "8f969dc0e2f58e419ea3009620ed3c6835698964"
+  },
+  "P471": {
+   "task": "h1_item",
+   "stratum": "decisions",
+   "inclusion_probability": 0.1590909090909091,
+   "overlap": false,
+   "seed_id": "7e99d724a206c041d799bc5bbedc9775fc481fd9",
+   "id": "decisions/1"
+  },
+  "P472": {
+   "task": "h2",
+   "stratum": "summary",
+   "inclusion_probability": 0.013735215566577643,
+   "overlap": false,
+   "seed_id": "3e98ecc2e6b023dc8b94b1fbc2a87e7ee9a96346",
+   "id": "summary/2"
+  },
+  "P473": {
+   "task": "h1_missed",
+   "stratum": "negatives",
+   "inclusion_probability": 0.34375,
+   "overlap": false,
+   "seed_id": "50259e6b817b0772362888980959ec0f9c0b5083",
+   "turns": [
+    26,
+    27
+   ]
+  },
+  "P474": {
+   "task": "h2",
+   "stratum": "actions",
+   "inclusion_probability": 0.02040816326530612,
+   "overlap": false,
+   "seed_id": "79c06e25737e8f4bc280e9bafab5efc681b99abb",
+   "id": "actions/1"
+  },
+  "P475": {
+   "task": "h1_item",
+   "stratum": "actions",
+   "inclusion_probability": 0.12110726643598616,
+   "overlap": false,
+   "seed_id": "9a1125b81eac0ce43df9c57a35173cfa5cbc0d16",
+   "id": "actions/0"
+  },
+  "P476": {
+   "task": "h1_item",
+   "stratum": "summary",
+   "inclusion_probability": 0.12099644128113879,
+   "overlap": false,
+   "seed_id": "f03b6ad01f27174411ab4b937a1c1772fcb9f7b4",
+   "id": "summary/2"
+  },
+  "P477": {
+   "task": "h2",
+   "stratum": "actions",
+   "inclusion_probability": 0.02040816326530612,
+   "overlap": false,
+   "seed_id": "3a1c29ffdcaae6ce5c64251508a5553b5f3f3f38",
+   "id": "actions/3"
+  },
+  "P478": {
+   "task": "h2",
+   "stratum": "risks",
+   "inclusion_probability": 0.013824884792626729,
+   "overlap": false,
+   "seed_id": "b2f89027d067c6296839a6f089981e0982572106",
+   "id": "risks/1"
+  },
+  "P479": {
+   "task": "h1_absence",
+   "stratum": "decisions_and_actions",
+   "inclusion_probability": 0.26229508196721313,
+   "overlap": false,
+   "seed_id": "70d7f28695ae91d3823e7a9b0eba1ac9f75f879b"
+  },
+  "P480": {
+   "task": "h1_item",
+   "stratum": "decisions",
+   "inclusion_probability": 0.1590909090909091,
+   "overlap": false,
+   "seed_id": "782c17fc9335a9f8ddbd650e4c22f189cde31362",
+   "id": "decisions/2"
+  },
+  "P481": {
+   "task": "h1_absence",
+   "stratum": "decisions_only",
+   "inclusion_probability": 0.265625,
+   "overlap": false,
+   "seed_id": "72d9f95f9f00d992e73b2a9acdaeafd1292b2043"
+  },
+  "P482": {
+   "task": "h1_item",
+   "stratum": "summary",
+   "inclusion_probability": 0.12099644128113879,
+   "overlap": false,
+   "seed_id": "791f4d39195c7354f5afa9fc6d3cd8c79374fd09",
+   "id": "summary/2"
+  },
+  "P483": {
+   "task": "h2",
+   "stratum": "summary",
+   "inclusion_probability": 0.013735215566577643,
+   "overlap": false,
+   "seed_id": "9560fad1d8d0f788e3ceecbe6e0f76f9d35d1081",
+   "id": "summary/0"
+  },
+  "P484": {
+   "task": "h1_item",
+   "stratum": "summary",
+   "inclusion_probability": 0.12099644128113879,
+   "overlap": false,
+   "seed_id": "ef1f62b295291ad3d8b15f287e4b38ef2884fbbf",
+   "id": "summary/3"
+  },
+  "P485": {
+   "task": "h3",
+   "stratum": "negatives/decisions_and_actions",
+   "inclusion_probability": 0.07547169811320754,
+   "overlap": false,
+   "seed_id": "3164366ce52af07f8c5b6d6a01e85b6b3aa15773"
+  },
+  "P486": {
+   "task": "h2",
+   "stratum": "risks",
+   "inclusion_probability": 0.013824884792626729,
+   "overlap": false,
+   "seed_id": "96faab2463d24f4e82332c05107a2a9ff2632c42",
+   "id": "risks/0"
+  },
+  "P487": {
+   "task": "h1_absence",
+   "stratum": "discussion_only",
+   "inclusion_probability": 0.1888111888111888,
+   "overlap": false,
+   "seed_id": "68f1474bde1ebff48d23128072020164388b1283"
+  },
+  "P488": {
+   "task": "h2",
+   "stratum": "actions",
+   "inclusion_probability": 0.02040816326530612,
+   "overlap": false,
+   "seed_id": "c57e138578f6e66c04012a12287376a3d673b745",
+   "id": "actions/2"
+  },
+  "P489": {
+   "task": "h2",
+   "stratum": "open_questions",
+   "inclusion_probability": 0.01855287569573284,
+   "overlap": false,
+   "seed_id": "e84991c896697b87115a3c268c4fb2e3cfa1d166",
+   "id": "open_questions/0"
+  },
+  "P490": {
+   "task": "h1_item",
+   "stratum": "follow_ups",
+   "inclusion_probability": 0.10714285714285714,
+   "overlap": false,
+   "seed_id": "7879c439f583d4e8edec68c37400670128135c49",
+   "id": "follow_ups/0"
+  },
+  "P491": {
+   "task": "h2",
+   "stratum": "open_questions",
+   "inclusion_probability": 0.01855287569573284,
+   "overlap": false,
+   "seed_id": "4b5b3a2e6fc642e17460e5f31d24ea5a4bdf8604",
+   "id": "open_questions/0"
+  },
+  "P492": {
+   "task": "h1_item",
+   "stratum": "actions",
+   "inclusion_probability": 0.12110726643598616,
+   "overlap": false,
+   "seed_id": "048e6a1cd162902acf126f35fad6c452d522a111",
+   "id": "actions/1"
+  },
+  "P493": {
+   "task": "h2",
+   "stratum": "follow_ups",
+   "inclusion_probability": 0.01810699588477366,
+   "overlap": false,
+   "seed_id": "5d7c36d58b186bff5f24af960a1f029e49177e8b",
+   "id": "follow_ups/1"
+  },
+  "P494": {
+   "task": "h1_item",
+   "stratum": "decisions",
+   "inclusion_probability": 0.1590909090909091,
+   "overlap": false,
+   "seed_id": "899e48c640765aede926d36edb871c0f4ec3da14",
+   "id": "decisions/2"
+  },
+  "P495": {
+   "task": "h1_item",
+   "stratum": "open_questions",
+   "inclusion_probability": 0.10926365795724466,
+   "overlap": false,
+   "seed_id": "3b434373ac69dc4c0c1d9b89751041163b451476",
+   "id": "open_questions/7"
+  },
+  "P496": {
+   "task": "h1_missed",
+   "stratum": "negatives",
+   "inclusion_probability": 0.34375,
+   "overlap": false,
+   "seed_id": "0270bdfa247934dafea99b039f0f99c60334b560",
+   "turns": [
+    16
+   ]
+  },
+  "P497": {
+   "task": "h2",
+   "stratum": "actions",
+   "inclusion_probability": 0.02040816326530612,
+   "overlap": false,
+   "seed_id": "2fd2b57be0dfa65e6ac65609fb24f326fb437f72",
+   "id": "actions/2"
+  },
+  "P498": {
+   "task": "h1_item",
+   "stratum": "summary",
+   "inclusion_probability": 0.12099644128113879,
+   "overlap": false,
+   "seed_id": "05056348e0b2f40956244c6c58382727a6183b2a",
+   "id": "summary/0"
+  },
+  "P499": {
+   "task": "h2",
+   "stratum": "open_questions",
+   "inclusion_probability": 0.01855287569573284,
+   "overlap": false,
+   "seed_id": "b008a6c643a89138b88da76c3cd1b57150d526c9",
+   "id": "open_questions/1"
+  },
+  "P500": {
+   "task": "h3",
+   "stratum": "main",
+   "inclusion_probability": 0.16891891891891891,
+   "overlap": false,
+   "seed_id": "45643fd6ffc27588aee167e33b5cc2b838e7ea06"
+  }
+ }
+}

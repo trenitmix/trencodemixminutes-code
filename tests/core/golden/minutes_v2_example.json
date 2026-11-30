@@ -1,0 +1,29 @@
+{
+ "note": "The transcript has the shape of data/corpus/full_v1.jsonl (seed 903d9a72..., shortened and edited); the minutes are a hand-written valid minutes v2 object.",
+ "roles": ["Backend Dev", "Backend Dev", "Security"],
+ "transcript": "[Deniz-Backend Dev]: Arkadaşlar, toplantıya başlayalım mı? Bugün CI/CD pipeline'ımızın compliance tarafını konuşacağız.\n\n[Ece-Backend Dev]: Denetçi özellikle deploy sürecindeki onay mekanizmasını sordu.\n\n[Mert-Security]: Doğru. Production deploy'u için manuel onay adımı ekleyelim.\n\n[Deniz-Backend Dev]: Tamam, onay adımıyla gidiyoruz. Ece, sen pipeline'a approval gate'i ekler misin?\n\n[Ece-Backend Dev]: Tamam, cuma gününe kadar eklerim.\n\n[Mert-Security]: Ben de belki audit log formatına bakarım.\n",
+ "minutes": {
+  "summary": [
+   {"text": "Ekip CI/CD pipeline'ının compliance eksiklerini konuştu.", "evidence": [{"turn": 1, "quote": "CI/CD pipeline'ımızın compliance tarafını konuşacağız"}]},
+   {"text": "Production deploy'una manuel onay adımı eklenmesine karar verildi.", "evidence": [{"turn": 3, "quote": "manuel onay adımı ekleyelim"}, {"turn": 4, "quote": "onay adımıyla gidiyoruz"}]}
+  ],
+  "participants": [
+   {"name": "Deniz", "role": "Backend Dev"},
+   {"name": "Ece", "role": "Backend Dev"},
+   {"name": "Mert", "role": "Security"}
+  ],
+  "decisions": [
+   {"text": "Production deploy'una manuel onay adımı eklenecek.", "type": "substantive", "evidence": [{"turn": 4, "quote": "onay adımıyla gidiyoruz"}]}
+  ],
+  "actions": [
+   {"owner": "Ece", "task": "Pipeline'a approval gate eklemek", "type": "assignment", "time": "cuma gününe kadar", "evidence": [{"turn": 4, "quote": "Ece, sen pipeline'a approval gate'i ekler misin?"}, {"turn": 5, "quote": "cuma gününe kadar eklerim"}]}
+  ],
+  "follow_ups": [
+   {"person": "Mert", "text": "Audit log formatına bakabilir.", "type": "hedged", "evidence": [{"turn": 6, "quote": "belki audit log formatına bakarım"}]}
+  ],
+  "open_questions": [
+   {"text": "Denetçinin sorduğu onay mekanizması nasıl kayıt altına alınacak?", "evidence": [{"turn": 2, "quote": "onay mekanizmasını sordu"}]}
+  ],
+  "risks": []
+ }
+}

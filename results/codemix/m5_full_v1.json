@@ -1,0 +1,16 @@
+{
+ "source": "data/corpus/full_v1.jsonl",
+ "inflected": 0.3254007799864713,
+ "inflected_or_lv": 0.36149394410932056,
+ "apostrophe": 0.8984396386531618,
+ "inflected_ci95": [
+  0.3232385337542563,
+  0.32765855346122513
+ ],
+ "ci": {
+  "level": 0.95,
+  "resamples": 1000,
+  "seed": 0,
+  "unit": "transcript"
+ }
+}

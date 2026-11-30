@@ -1,0 +1,10 @@
+{
+ "source": "data/corpus/full_v1.jsonl",
+ "transcripts": 4100,
+ "empty_transcripts": 0,
+ "speakers_equal_declared": 0.8536585365853658,
+ "slots_realised_exact": 0.960415348935273,
+ "nameless_transcripts": 117,
+ "all_nameless_transcripts": 43,
+ "swapped_tag_speakers": 55
+}

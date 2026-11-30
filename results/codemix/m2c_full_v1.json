@@ -1,0 +1,8 @@
+{
+ "source": "data/corpus/full_v1.jsonl",
+ "en_share": 0.12433655542100405,
+ "en_span_single": 0.7716789061015248,
+ "i_index": 0.20257050592468548,
+ "function_share": 0.008984319602604839,
+ "en_dominant_utt": 0.0013002312491819015
+}

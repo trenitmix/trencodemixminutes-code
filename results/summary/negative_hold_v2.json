@@ -1,0 +1,20 @@
+{
+ "discussion_only": {
+  "cards": 217,
+  "d1_pass": 198,
+  "held": 165,
+  "share": 0.8333333333333334
+ },
+ "decisions_only": {
+  "cards": 204,
+  "d1_pass": 194,
+  "held": 188,
+  "share": 0.9690721649484536
+ },
+ "decisions_and_actions": {
+  "cards": 179,
+  "d1_pass": 167,
+  "held": 145,
+  "share": 0.8682634730538922
+ }
+}

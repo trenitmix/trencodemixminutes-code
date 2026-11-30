@@ -1,0 +1,446 @@
+{
+ "key": "d1",
+ "pos": 1,
+ "seed_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+ "lang": true,
+ "turns": [
+  {
+   "turn": 1,
+   "name": "Deniz",
+   "role": "PM",
+   "text": "Arkadaşlar, sprint planning'e başlıyoruz. Bugünün en kritik konusu search service'teki data quality issue. Dün gece production'da ciddi bir incident yaşadık, önce onu konuşalım."
+  },
+  {
+   "turn": 2,
+   "name": "Kerem",
+   "role": "DevOps",
+   "text": "Evet, saat 02:15 civarı alert geldi. Search API'nin response time'ı 200 ms'den 4 saniyeye çıkmıştı. İlk baktığımda pod'ların CPU'su normaldi, ama indexer job'ları sürekli restart oluyordu."
+  },
+  {
+   "turn": 3,
+   "name": "Deniz",
+   "role": "PM",
+   "text": "Peki root cause neydi? Müşteri tarafında ne kadar etki oldu?"
+  },
+  {
+   "turn": 4,
+   "name": "Kerem",
+   "role": "DevOps",
+   "text": "Root cause, upstream'den gelen product feed'inde duplicate ve malformed kayıtların artması. Elasticsearch'e yazılan doküman sayısı bir gecede neredeyse üç katına çıkmış. Indexer bunları işlerken mapping conflict'e düşüp crash loop'a girmiş. Yaklaşık 40 dakika boyunca search kısmen bozuk sonuç döndürdü. Call center'a 60'a yakın ticket düşmüş."
+  },
+  {
+   "turn": 5,
+   "name": "Deniz",
+   "role": "PM",
+   "text": "Bu ciddi. Peki rollback yaptınız mı?"
+  },
+  {
+   "turn": 6,
+   "name": "Kerem",
+   "role": "DevOps",
+   "text": "Yaptık ama hemen olmadı. Önce indexer deployment'ını önceki sürüme rollback ettim, ama asıl sorun data'daydı. Sonra hatalı batch'i quarantine index'ine çekip reindex başlattık. Sabaha karşı 04:30'da stabil hale geldi."
+  },
+  {
+   "turn": 7,
+   "name": "Deniz",
+   "role": "PM",
+   "text": "Tamam. Yani iki ayrı problem var: biri verinin kendisi, biri de bizim bu veriyi yakalayamıyor olmamız. Bu sprint'te data quality validation katmanı kurmamız lazım. Kerem, sen validation pipeline için ne düşünüyorsun?"
+  },
+  {
+   "turn": 8,
+   "name": "Kerem",
+   "role": "DevOps",
+   "text": "Kesinlikle katılıyorum ama tek başına bana yüklemeyin, çünkü bu hem data engineering hem platform tarafını ilgilendiriyor. Benim önerim, ingest aşamasına bir schema validation adımı koymak. Malformed kayıtlar Elasticsearch'e hiç ulaşmadan dead-letter queue'ya düşsün. Ama bunun için upstream ekibiyle kontratı netleştirmemiz gerekiyor."
+  },
+  {
+   "turn": 9,
+   "name": "Deniz",
+   "role": "PM",
+   "text": "Upstream ekibi derken, product catalog ekibi mi?"
+  },
+  {
+   "turn": 10,
+   "name": "Kerem",
+   "role": "DevOps",
+   "text": "Evet, onlar. Şu an feed'in şeması sözlü olarak \"böyle gelir\" deniyor ama yazılı bir contract yok. Bu yüzden breaking change geldiğinde biz en son öğreniyoruz."
+  },
+  {
+   "turn": 11,
+   "name": "Deniz",
+   "role": "PM",
+   "text": "Peki bu sprint'e sığar mı? Sprint zaten yüklü, iki hafta var ve mobile release de var."
+  },
+  {
+   "turn": 12,
+   "name": "Kerem",
+   "role": "DevOps",
+   "text": "Açık konuşayım, validation pipeline'ı bu sprint'te bitiremeyiz. Ama en azından monitoring ve alerting kısmını koyabiliriz. Duplicate oranı ve malformed kayıt sayısı için metrik çıkaralım, eşik aşılınca alert gitsin. Asıl validation kodunu bir sonraki sprint'e taşıyalım."
+  },
+  {
+   "turn": 13,
+   "name": "Deniz",
+   "role": "PM",
+   "text": "Mantıklı. Ama şunu söylemem lazım: bu ikinci incident bu çeyrekte. Yönetim tarafında sabrımız kalmadı. Sadece alert koyup geçmek riskli görünebilir."
+  },
+  {
+   "turn": 14,
+   "name": "Kerem",
+   "role": "DevOps",
+   "text": "Farkındayım. O yüzden alert'i \"nice to have\" değil, \"must\" olarak koyalım. Ayrıca runbook'u güncelleyelim ki bir sonraki incident'ta 40 dakika değil, 10 dakikada müdahale edelim. Dün gece en çok zaman kaybettiğimiz şey, hangi index'in bozuk olduğunu anlamaktı."
+  },
+  {
+   "turn": 15,
+   "name": "Deniz",
+   "role": "PM",
+   "text": "Tamam. O zaman şöyle yapalım: bu sprint'te üç iş çıkarıyorum. Bir, duplicate ve malformed kayıtlar için metrik ve alert. İki, incident runbook güncellemesi. Üç, upstream ekibiyle schema contract toplantısı. Validation pipeline'ı backlog'a alıyoruz, öncelik sıralamasında en üste koyuyorum."
+  },
+  {
+   "turn": 16,
+   "name": "Kerem",
+   "role": "DevOps",
+   "text": "Kabul. Ama contract toplantısı için bir uyarı: product catalog ekibinin PM'i bu hafta izinde, haftaya ancak yapabiliriz. Onu sprint ortasına koyalım."
+  },
+  {
+   "turn": 17,
+   "name": "Deniz",
+   "role": "PM",
+   "text": "Peki, takvime ben ayarlarım. Bir de şunu sorayım: reindex sırasında müşteri tarafında tutarsız sonuç dönmesi tekrar olabilir mi?"
+  },
+  {
+   "turn": 18,
+   "name": "Kerem",
+   "role": "DevOps",
+   "text": "Olabilir, çünkü reindex sırasında iki farklı index versiyonu aynı anda sorgulanıyor. Alias stratejimiz yok, bu da ayrı bir teknik borç. Ama bunu şu an buraya sıkıştırmayalım, ayrı bir başlık açalım."
+  },
+  {
+   "turn": 19,
+   "name": "Deniz",
+   "role": "PM",
+   "text": "Doğru, onu not aldım, ayrı bir teknik borç maddesi olarak backlog'a giriyorum. Şimdilik sprint kapsamı netleşti mi?"
+  },
+  {
+   "turn": 20,
+   "name": "Kerem",
+   "role": "DevOps",
+   "text": "Netleşti. Ben bugün metrik tanımlarını çıkarıp yarın PR açarım. Alert eşiği için senden onay isteyeceğim, çünkü yanlış eşik gece yine bizi uyandırır."
+  },
+  {
+   "turn": 21,
+   "name": "Deniz",
+   "role": "PM",
+   "text": "Tamam, eşiği birlikte gözden geçiririz. Toplantıyı kapatıyorum, herkesin eline sağlık."
+  }
+ ],
+ "items": [],
+ "sents": [
+  [
+   [
+    0,
+    41
+   ],
+   [
+    42,
+    106
+   ],
+   [
+    107,
+    177
+   ]
+  ],
+  [
+   [
+    0,
+    36
+   ],
+   [
+    37,
+    99
+   ],
+   [
+    100,
+    188
+   ]
+  ],
+  [
+   [
+    0,
+    22
+   ],
+   [
+    23,
+    60
+   ]
+  ],
+  [
+   [
+    0,
+    91
+   ],
+   [
+    92,
+    169
+   ],
+   [
+    170,
+    240
+   ],
+   [
+    241,
+    303
+   ],
+   [
+    304,
+    343
+   ]
+  ],
+  [
+   [
+    0,
+    9
+   ],
+   [
+    10,
+    36
+   ]
+  ],
+  [
+   [
+    0,
+    24
+   ],
+   [
+    25,
+    109
+   ],
+   [
+    110,
+    176
+   ],
+   [
+    177,
+    217
+   ]
+  ],
+  [
+   [
+    0,
+    6
+   ],
+   [
+    7,
+    102
+   ],
+   [
+    103,
+    163
+   ],
+   [
+    164,
+    216
+   ]
+  ],
+  [
+   [
+    0,
+    122
+   ],
+   [
+    123,
+    189
+   ],
+   [
+    190,
+    267
+   ],
+   [
+    268,
+    335
+   ]
+  ],
+  [
+   [
+    0,
+    48
+   ]
+  ],
+  [
+   [
+    0,
+    12
+   ],
+   [
+    13,
+    97
+   ],
+   [
+    98,
+    158
+   ]
+  ],
+  [
+   [
+    0,
+    26
+   ],
+   [
+    27,
+    86
+   ]
+  ],
+  [
+   [
+    0,
+    63
+   ],
+   [
+    64,
+    122
+   ],
+   [
+    123,
+    215
+   ],
+   [
+    216,
+    270
+   ]
+  ],
+  [
+   [
+    0,
+    9
+   ],
+   [
+    10,
+    66
+   ],
+   [
+    67,
+    102
+   ],
+   [
+    103,
+    148
+   ]
+  ],
+  [
+   [
+    0,
+    12
+   ],
+   [
+    13,
+    74
+   ],
+   [
+    75,
+    178
+   ],
+   [
+    179,
+    260
+   ]
+  ],
+  [
+   [
+    0,
+    6
+   ],
+   [
+    7,
+    61
+   ],
+   [
+    62,
+    120
+   ],
+   [
+    121,
+    156
+   ],
+   [
+    157,
+    206
+   ],
+   [
+    207,
+    289
+   ]
+  ],
+  [
+   [
+    0,
+    6
+   ],
+   [
+    7,
+    120
+   ],
+   [
+    121,
+    149
+   ]
+  ],
+  [
+   [
+    0,
+    28
+   ],
+   [
+    29,
+    128
+   ]
+  ],
+  [
+   [
+    0,
+    84
+   ],
+   [
+    85,
+    135
+   ],
+   [
+    136,
+    198
+   ]
+  ],
+  [
+   [
+    0,
+    78
+   ],
+   [
+    79,
+    115
+   ]
+  ],
+  [
+   [
+    0,
+    9
+   ],
+   [
+    10,
+    63
+   ],
+   [
+    64,
+    149
+   ]
+  ],
+  [
+   [
+    0,
+    39
+   ],
+   [
+    40,
+    86
+   ]
+  ]
+ ],
+ "segmenter": "sent-v1",
+ "transcript_sha256": "cc0ce939a13a116932964d42b8146890de55c1a8cff2516c01e09f5e8271b4fc",
+ "lang_only": true
+}

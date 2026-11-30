@@ -1,0 +1,4 @@
+# Metin dosyalari her platformda LF saklanir ve LF cikarilir (core.autocrlf=true ezilir).
+# Windows'ta CRLF'ye donen sozluk dosyalari sha256 denetimini bozar.
+* text=auto eol=lf
+*.txt text eol=lf

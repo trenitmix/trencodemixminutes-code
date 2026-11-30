@@ -1,0 +1,108 @@
+{
+ "key": "d1",
+ "pos": 1,
+ "seed_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+ "lang_layer": true,
+ "transcript_sha256": "cc0ce939a13a116932964d42b8146890de55c1a8cff2516c01e09f5e8271b4fc",
+ "tokenizer": "tok-v1",
+ "segmenter": "sent-v1",
+ "status": "done",
+ "labels": {
+  "protocol": "v4",
+  "seed_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "annotator": "Ayşe",
+  "read_locked": true,
+  "language": {
+   "23": {
+    "turn": 2,
+    "start": 0,
+    "end": 4,
+    "word": "Evet",
+    "label": "en"
+   },
+   "24": {
+    "turn": 2,
+    "start": 6,
+    "end": 10,
+    "word": "saat",
+    "label": "mix"
+   },
+   "25": {
+    "turn": 2,
+    "start": 11,
+    "end": 13,
+    "word": "02",
+    "label": "ne"
+   },
+   "26": {
+    "turn": 2,
+    "start": 14,
+    "end": 16,
+    "word": "15",
+    "label": "abbr"
+   }
+  },
+  "phrases": [
+   {
+    "turns": [
+     3
+    ],
+    "parts": [
+     {
+      "turn": 3,
+      "start": 5,
+      "end": 15,
+      "text": "root cause"
+     }
+    ]
+   }
+  ],
+  "segmenter": "sent-v1",
+  "blind": {
+   "task": null,
+   "decision": null,
+   "todo_broad": null
+  },
+  "items": {},
+  "missing": null,
+  "naturalness": null
+ },
+ "protocol": "v4",
+ "lang": {
+  "23": "en",
+  "24": "mix",
+  "25": "ne",
+  "26": "abbr"
+ },
+ "phrases": [
+  {
+   "id": 1,
+   "segs": [
+    [
+     51,
+     52
+    ]
+   ]
+  }
+ ],
+ "mode": "lang",
+ "locked": true,
+ "finished": true,
+ "verdict": {},
+ "typeOk": {},
+ "typeFix": {},
+ "secOk": {},
+ "loc": {},
+ "err": {},
+ "owner": {},
+ "time": {},
+ "secAlt": {},
+ "btask": null,
+ "bdec": null,
+ "todo": null,
+ "missing": null,
+ "spots": [],
+ "natural": {},
+ "ratedAtLock": false,
+ "lock_backs": 0
+}

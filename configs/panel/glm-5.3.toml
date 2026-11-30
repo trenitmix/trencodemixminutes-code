@@ -1,0 +1,65 @@
+# Panel model: Zhipu (Z.AI), zai-org/GLM-5.3, licence glm-5.3 (Hugging Face model card). Same rules
+# as configs/llm.toml: every parameter the pinned provider's endpoint supports is pinned below or
+# listed in [not_sent]. Model, provider and supported parameters from the OpenRouter catalog
+# (2026-10-16).
+base_url_env = "TEACHER_BASE_URL"
+api_key_env = "TEACHER_API_KEY"
+endpoint = "/v1/chat/completions"
+model = "z-ai/glm-5.3-20260816"
+
+[provider]
+only = ["akashml"]
+allow_fallbacks = false
+require_parameters = true
+quantizations = ["fp8"]
+data_collection = "allow"  # only synthetic data is sent
+
+# Fewer parallel requests and longer retries than the other judges: the model answered 429
+# ("temporarily rate-limited upstream") on two providers in the panel probe (2026-10-16).
+[run]
+concurrency = 4
+max_retries = 8
+retry_initial_s = 2.0
+retry_max_s = 60.0
+timeout_s = 600
+
+[not_sent]
+include_reasoning = "the default (reasoning returned) is kept; the record stores it"
+logit_bias = "no token is favoured or banned"
+logprobs = "token probabilities are not used"
+top_logprobs = "token probabilities are not used"
+reasoning_effort = "set inside the reasoning object (effort = medium)"
+response_format = "free text; the answer is parsed (trenitmix.eval.panel.parse), as the teacher's; JSON mode is off"
+stop = "the model stops by itself; a cut is detected from usage, not from a stop string"
+structured_outputs = "free text; the answer is parsed, as the teacher's"
+tool_choice = "no tool use"
+tools = "no tool use"
+
+# Judges answer at temperature 0 with a pinned seed. Reasoning cannot be turned off for this
+# model (panel probe 2026-10-16: HTTP 400 "Reasoning is mandatory for this endpoint and cannot be
+# disabled" on deepinfra/fp4 and on akashml/fp8), so it is on with a pinned effort, unlike the
+# other judges. max_tokens is the completion's whole budget and reasoning tokens are spent
+# first, so it is doubled. Provider akashml/fp8: deepinfra/fp4 answered 429 (rate-limited
+# upstream) in two runs of 5 attempts each.
+
+[calls.blind]
+temperature = 0.0
+top_p = 1.0
+top_k = 0
+frequency_penalty = 0.0
+presence_penalty = 0.0
+repetition_penalty = 1.0
+max_tokens = 16384
+seed = 42
+reasoning = { enabled = true, effort = "medium" }
+
+[calls.verify]
+temperature = 0.0
+top_p = 1.0
+top_k = 0
+frequency_penalty = 0.0
+presence_penalty = 0.0
+repetition_penalty = 1.0
+max_tokens = 16384
+seed = 42
+reasoning = { enabled = true, effort = "medium" }

@@ -1,0 +1,104 @@
+{
+ "main": {
+  "records": 3500,
+  "turns": {
+   "mean": 28.006857142857143,
+   "median": 27.0,
+   "min": 7,
+   "max": 61
+  },
+  "speakers": {
+   "mean": 4.557428571428572,
+   "median": 4.0,
+   "min": 1,
+   "max": 12
+  },
+  "words": {
+   "mean": 534.5808571428571,
+   "median": 531.0,
+   "min": 135,
+   "max": 961
+  },
+  "decisions": {
+   "mean": 1.956534172147555,
+   "median": 2,
+   "min": 0,
+   "max": 12
+  },
+  "actions": {
+   "mean": 3.936802973977695,
+   "median": 4,
+   "min": 0,
+   "max": 11
+  },
+  "follow_ups": {
+   "mean": 2.1358307120388904,
+   "median": 2,
+   "min": 0,
+   "max": 10
+  },
+  "open_questions": {
+   "mean": 1.5661995996568487,
+   "median": 1,
+   "min": 0,
+   "max": 7
+  },
+  "risks": {
+   "mean": 3.1927366313983416,
+   "median": 3,
+   "min": 1,
+   "max": 12
+  }
+ },
+ "negatives": {
+  "records": 600,
+  "turns": {
+   "mean": 27.823333333333334,
+   "median": 27.0,
+   "min": 13,
+   "max": 53
+  },
+  "speakers": {
+   "mean": 4.525,
+   "median": 4.0,
+   "min": 2,
+   "max": 9
+  },
+  "words": {
+   "mean": 541.79,
+   "median": 540.0,
+   "min": 304,
+   "max": 859
+  },
+  "decisions": {
+   "mean": 1.3033333333333332,
+   "median": 1.0,
+   "min": 0,
+   "max": 6
+  },
+  "actions": {
+   "mean": 1.0266666666666666,
+   "median": 0.0,
+   "min": 0,
+   "max": 8
+  },
+  "follow_ups": {
+   "mean": 2.4316666666666666,
+   "median": 2.0,
+   "min": 0,
+   "max": 6
+  },
+  "open_questions": {
+   "mean": 2.24,
+   "median": 2.0,
+   "min": 0,
+   "max": 10
+  },
+  "risks": {
+   "mean": 3.4066666666666667,
+   "median": 3.0,
+   "min": 1,
+   "max": 10
+  }
+ }
+}

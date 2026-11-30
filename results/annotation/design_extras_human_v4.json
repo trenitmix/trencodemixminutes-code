@@ -1,0 +1,33 @@
+{
+ "judge_sens": {
+  "ci95": [
+   0.015121456597451836,
+   0.11445429890786483
+  ]
+ },
+ "judge_spec": {
+  "ci95": [
+   0.9593302457424165,
+   0.9843458504260019
+  ]
+ },
+ "bootstrap": {
+  "B": 2000,
+  "method": "percentile bootstrap over main records, not stratified; each record keeps its design weight (not the estimator's two-phase bootstrap)"
+ },
+ "judge_content": {
+  "sensitivity": 0.022632794457274827,
+  "specificity": 0.9662600020240734,
+  "ci95": {
+   "sensitivity": [
+    0.0,
+    0.07129494907503638
+   ],
+   "specificity": [
+    0.9493505541449241,
+    0.981500396082992
+   ]
+  }
+ },
+ "plant_annotators": 4
+}

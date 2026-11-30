@@ -1,0 +1,38 @@
+{
+ "labels": "data/annotation/packets_v1/lang_labels",
+ "split": "dev",
+ "documents": 2,
+ "packets": [
+  "15",
+  "37"
+ ],
+ "measures": {
+  "words": {
+   "n": 1056,
+   "agreement": 0.9337121212121212,
+   "kappa": 0.7938713536394589,
+   "english_precision": 0.748792270531401,
+   "english_recall": 0.9567901234567902,
+   "ci95": {
+    "kappa": [
+     0.7602015113350125,
+     0.8040976960708397
+    ],
+    "english_precision": [
+     0.7142857142857143,
+     0.7664233576642335
+    ],
+    "english_recall": [
+     0.9375,
+     1.0
+    ]
+   },
+   "tr_tagged_en": {
+    "loan_stem": 3,
+    "other": 7,
+    "removed_by_cleaning_filler": 2,
+    "removed_by_cleaning_homograph": 24
+   }
+  }
+ }
+}

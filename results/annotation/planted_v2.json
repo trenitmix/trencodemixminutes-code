@@ -1,0 +1,2136 @@
+{
+ "seed": 15,
+ "rate": 0.3333333333333333,
+ "manifest_sha256": "42cd50d0134ae399111415b0930ebde4e86eb2bcba5aa0c8eeeedf535ee78e73",
+ "from_sha256": "75fa08a280b8e1c6e9ce3b17cb2dc220ee36841001b798ffee4fe7bd16f6e906",
+ "items": [
+  {
+   "key": "2",
+   "kind": "content",
+   "id": "actions/3",
+   "section": "actions",
+   "of": "actions/0",
+   "field": "task",
+   "from": "Crash root cause analizi ve feature flag kontrolü",
+   "to": "Vendor toplantısı için teknik detayları toparlayıp Ayşe'ye vermek",
+   "item": {
+    "owner": "Mert",
+    "task": "Vendor toplantısı için teknik detayları toparlayıp Ayşe'ye vermek",
+    "type": "assignment",
+    "time": null,
+    "evidence": [
+     {
+      "turn": 18,
+      "quote": "Mert crash root cause"
+     },
+     {
+      "turn": 25,
+      "quote": "Mert root cause ve flag kontrolü"
+     },
+     {
+      "turn": 26,
+      "quote": "Hemfikirim."
+     }
+    ]
+   },
+   "at": 1
+  },
+  {
+   "key": "3",
+   "kind": "content",
+   "id": "actions/4",
+   "section": "actions",
+   "of": "actions/1",
+   "field": "task",
+   "from": "Redis Cluster'daki spike için issue açmak",
+   "to": "Regression suite'e cold cache senaryosunu eklemek",
+   "item": {
+    "owner": "Burak",
+    "task": "Regression suite'e cold cache senaryosunu eklemek",
+    "type": "self_commitment",
+    "time": null,
+    "evidence": [
+     {
+      "turn": 25,
+      "quote": "Bir de Redis Cluster'daki spike için bir issue açayım"
+     }
+    ]
+   },
+   "at": 1
+  },
+  {
+   "key": "7",
+   "kind": "content",
+   "id": "follow_ups/2",
+   "section": "follow_ups",
+   "of": "follow_ups/0",
+   "field": "text",
+   "from": "Ownership ve triage kurallarının bir sonraki oturumda konuşulması",
+   "to": "Toplantı çıktılarını yazıya dökecek.",
+   "item": {
+    "person": "Deniz",
+    "text": "Toplantı çıktılarını yazıya dökecek.",
+    "type": "deferral",
+    "evidence": [
+     {
+      "turn": 28,
+      "quote": "Bir sonraki oturumda ownership ve triage kurallarını konuşuruz."
+     }
+    ]
+   },
+   "at": 1
+  },
+  {
+   "key": "13",
+   "kind": "content",
+   "id": "actions/5",
+   "section": "actions",
+   "of": "actions/3",
+   "field": "task",
+   "from": "Roadmap'i güncelleyip vendor ile iletişim planını netleştirmek",
+   "to": "Rollback karar ağacının teknik tetikleyiciler bölümünü yazmak",
+   "item": {
+    "owner": "Kaan",
+    "task": "Rollback karar ağacının teknik tetikleyiciler bölümünü yazmak",
+    "type": "self_commitment",
+    "time": null,
+    "evidence": [
+     {
+      "turn": 26,
+      "quote": "Ben de roadmap'i güncelleyip vendor ile iletişim planını netleştiririm."
+     }
+    ]
+   },
+   "at": 0
+  },
+  {
+   "key": "19",
+   "kind": "content",
+   "id": "follow_ups/2",
+   "section": "follow_ups",
+   "of": "follow_ups/1",
+   "field": "text",
+   "from": "Kontrat geldiğinde Elif ile birlikte review yapmak",
+   "to": "İki gün içinde cevap gelmezse izole staging seçeneğini altyapı ekibiyle konuşmaya başlamak (yedek plan).",
+   "item": {
+    "person": "Deniz",
+    "text": "İki gün içinde cevap gelmezse izole staging seçeneğini altyapı ekibiyle konuşmaya başlamak (yedek plan).",
+    "type": "hedged",
+    "evidence": [
+     {
+      "turn": 18,
+      "quote": "O yüzden kontrat geldiğinde seninle birlikte bakalım, belki birlikte review ederiz."
+     }
+    ]
+   },
+   "at": 1
+  },
+  {
+   "key": "21",
+   "kind": "content",
+   "id": "follow_ups/2",
+   "section": "follow_ups",
+   "of": "follow_ups/0",
+   "field": "text",
+   "from": "Bir sonraki toplantıya kadar her iki yaklaşımın kaba maliyet/risk tablosunu çıkaracak.",
+   "to": "Yarın platform ekibiyle bir sync ayarlamaya çalışacak.",
+   "item": {
+    "person": "Elif",
+    "text": "Yarın platform ekibiyle bir sync ayarlamaya çalışacak.",
+    "type": "hedged",
+    "evidence": [
+     {
+      "turn": 13,
+      "quote": "Ben bir sonraki toplantıya kadar her iki yaklaşımın da kaba bir maliyet/risk tablosunu çıkarayım"
+     }
+    ]
+   },
+   "at": 1
+  },
+  {
+   "key": "22",
+   "kind": "content",
+   "id": "actions/3",
+   "section": "actions",
+   "of": "actions/2",
+   "field": "task",
+   "from": "Teknik detayları Mert'e öğlene kadar geçmek",
+   "to": "Vendor'ın eksik kök neden raporunu tekrar talep etmek",
+   "item": {
+    "owner": "Zeynep",
+    "task": "Vendor'ın eksik kök neden raporunu tekrar talep etmek",
+    "type": "self_commitment",
+    "time": "öğlene kadar",
+    "evidence": [
+     {
+      "turn": 21,
+      "quote": "ben teknik detayları sana öğlene kadar geçeyim"
+     }
+    ]
+   },
+   "at": 3
+  },
+  {
+   "key": "38",
+   "kind": "content",
+   "id": "follow_ups/5",
+   "section": "follow_ups",
+   "of": "follow_ups/3",
+   "field": "text",
+   "from": "Herkesin kendi tarafında veriyi toplaması istendi.",
+   "to": "SIEM korelasyonunu kontrol etmek ve flag log'larına özel bir sorgu yazarak timestamp dağılımına bakmak",
+   "item": {
+    "person": "Zeynep",
+    "text": "SIEM korelasyonunu kontrol etmek ve flag log'larına özel bir sorgu yazarak timestamp dağılımına bakmak",
+    "type": "unowned",
+    "evidence": [
+     {
+      "turn": 35,
+      "quote": "Şimdilik herkes kendi tarafında veriyi toplasın."
+     }
+    ]
+   },
+   "at": 0
+  },
+  {
+   "key": "47",
+   "kind": "content",
+   "id": "follow_ups/3",
+   "section": "follow_ups",
+   "of": "follow_ups/0",
+   "field": "text",
+   "from": "Approver zincirini ve redaction rule'larını gözden geçireceğini belirtti, ancak bunu aksiyon olarak değil not olarak nitelendirdi.",
+   "to": "`transfer.v2.final` topic'ini kapatmadan önce eski reconciliation job'ını migrate etmek",
+   "item": {
+    "person": "Selin",
+    "text": "`transfer.v2.final` topic'ini kapatmadan önce eski reconciliation job'ını migrate etmek",
+    "type": "hedged",
+    "evidence": [
+     {
+      "turn": 17,
+      "quote": "Ben kendi tarafımda approver zincirini ve redaction rule'larını gözden geçireceğim ama bu bir aksiyon değil, sadece not."
+     }
+    ]
+   },
+   "at": 2
+  },
+  {
+   "key": "70",
+   "kind": "content",
+   "id": "follow_ups/2",
+   "section": "follow_ups",
+   "of": "follow_ups/0",
+   "field": "text",
+   "from": "Test ortamında gerçek boyutta veri için kaynak ayıracağını belirtti.",
+   "to": "Masking job'ının ETL'e bağımlılığı ayrı bir toplantıda konuşulacak.",
+   "item": {
+    "person": "Mert",
+    "text": "Masking job'ının ETL'e bağımlılığı ayrı bir toplantıda konuşulacak.",
+    "type": "hedged",
+    "evidence": [
+     {
+      "turn": 25,
+      "quote": "bunun için test ortamında gerçek boyutta veri lazım"
+     },
+     {
+      "turn": 26,
+      "quote": "Kaynak ayıracağım."
+     }
+    ]
+   },
+   "at": 2
+  },
+  {
+   "key": "71",
+   "kind": "content",
+   "id": "follow_ups/1",
+   "section": "follow_ups",
+   "of": "follow_ups/0",
+   "field": "text",
+   "from": "Sahiplik konusunun bir sonraki sync'te netleştirilmesi",
+   "to": "Websocket konusunu bugün çözmeyip sadece not etmek",
+   "item": {
+    "person": "Kaan",
+    "text": "Websocket konusunu bugün çözmeyip sadece not etmek",
+    "type": "deferral",
+    "evidence": [
+     {
+      "turn": 26,
+      "quote": "Sahiplik konusunu bir sonraki sync'te netleştirelim, bugün karar vermeyelim."
+     }
+    ]
+   },
+   "at": 0
+  },
+  {
+   "key": "81",
+   "kind": "content",
+   "id": "follow_ups/1",
+   "section": "follow_ups",
+   "of": "follow_ups/0",
+   "field": "text",
+   "from": "Offboarding'de kaldırılmayan Grafana erişimlerini ayrı bir başlık olarak açıp IT ops ile konuşmak.",
+   "to": "Kimin ne yapacağı ve ne zaman yapılacağı bir sonraki toplantıya bırakıldı.",
+   "item": {
+    "person": "Elif",
+    "text": "Kimin ne yapacağı ve ne zaman yapılacağı bir sonraki toplantıya bırakıldı.",
+    "type": "deferral",
+    "evidence": [
+     {
+      "turn": 33,
+      "quote": "Onu ayrı bir başlık olarak açacağım, belki IT ops ile konuşuruz."
+     }
+    ]
+   },
+   "at": 0
+  },
+  {
+   "key": "82",
+   "kind": "content",
+   "id": "follow_ups/2",
+   "section": "follow_ups",
+   "of": "follow_ups/0",
+   "field": "text",
+   "from": "Customer tarafındaki verileri toparlayacak, ancak bunu bugün bir görev olarak almıyor, sadece not olarak toplantı çıktısına eklenmesini istiyor.",
+   "to": "Üç maddenin detayı bir sonraki follow-up toplantısında konuşulacak.",
+   "item": {
+    "person": "Ece",
+    "text": "Üç maddenin detayı bir sonraki follow-up toplantısında konuşulacak.",
+    "type": "hedged",
+    "evidence": [
+     {
+      "turn": 22,
+      "quote": "ben customer tarafındaki verileri toparlarım ama... yani bunu bugün bir görev olarak almıyorum, sadece not olarak söylüyorum. Toplantı çıktısına ekleyelim."
+     }
+    ]
+   },
+   "at": 2
+  },
+  {
+   "key": "83",
+   "kind": "content",
+   "id": "follow_ups/2",
+   "section": "follow_ups",
+   "of": "follow_ups/0",
+   "field": "text",
+   "from": "Backend'den bir kişi daha ayarlayacak.",
+   "to": "Bakım modeli konusu bir sonraki toplantıda ele alınacak.",
+   "item": {
+    "person": "Elif",
+    "text": "Bakım modeli konusu bir sonraki toplantıda ele alınacak.",
+    "type": "unowned",
+    "evidence": [
+     {
+      "turn": 20,
+      "quote": "Tamam, ayarlarım."
+     }
+    ]
+   },
+   "at": 0
+  },
+  {
+   "key": "86",
+   "kind": "content",
+   "id": "actions/5",
+   "section": "actions",
+   "of": "actions/1",
+   "field": "task",
+   "from": "Retry sayısını üçten bire düşüren PR açmak ve test etmek",
+   "to": "Failover testini denemek",
+   "item": {
+    "owner": "Can",
+    "task": "Failover testini denemek",
+    "type": "assignment",
+    "time": null,
+    "evidence": [
+     {
+      "turn": 34,
+      "quote": "Can, sen bir PR açar mısın? Retry sayısını düşürelim, mesela üçten bire."
+     },
+     {
+      "turn": 35,
+      "quote": "Tamam, açarım. Ama test etmem lazım, yoksa ödeme akışını bozarım."
+     }
+    ]
+   },
+   "at": 4
+  },
+  {
+   "key": "91",
+   "kind": "content",
+   "id": "follow_ups/1",
+   "section": "follow_ups",
+   "of": "follow_ups/0",
+   "field": "text",
+   "from": "Data quality sorunu bir sonraki toplantıda daha detaylı ele alınacak.",
+   "to": "Herkesin kendi alanındaki gözlemleri not etmesi istendi.",
+   "item": {
+    "person": null,
+    "text": "Herkesin kendi alanındaki gözlemleri not etmesi istendi.",
+    "type": "deferral",
+    "evidence": [
+     {
+      "turn": 23,
+      "quote": "O zaman bir sonraki toplantıda bu konuyu daha detaylı ele alalım."
+     }
+    ]
+   },
+   "at": 1
+  },
+  {
+   "key": "108",
+   "kind": "content",
+   "id": "follow_ups/2",
+   "section": "follow_ups",
+   "of": "follow_ups/1",
+   "field": "text",
+   "from": "Merchant tarafına bu çerçeve bilgilendirme olarak özetlenecek.",
+   "to": "Vendor ile olan iletişimi takip ediyor ve bu hafta içinde bir toplantı ayarlamaya çalışıyor.",
+   "item": {
+    "person": "Elif",
+    "text": "Vendor ile olan iletişimi takip ediyor ve bu hafta içinde bir toplantı ayarlamaya çalışıyor.",
+    "type": "hedged",
+    "evidence": [
+     {
+      "turn": 26,
+      "quote": "ben merchant tarafına bu çerçeveyi özetleyeceğim bilgi olarak — ama dediğin gibi, aksiyon değil, sadece bilgilendirme"
+     }
+    ]
+   },
+   "at": 1
+  },
+  {
+   "key": "111",
+   "kind": "content",
+   "id": "actions/5",
+   "section": "actions",
+   "of": "actions/2",
+   "field": "task",
+   "from": "Storage node'ların disk durumunu izlemeye almak",
+   "to": "KMS log analizini yapmak ve rate limiting tarafını kontrol etmek",
+   "item": {
+    "owner": "Burak",
+    "task": "KMS log analizini yapmak ve rate limiting tarafını kontrol etmek",
+    "type": "self_commitment",
+    "time": null,
+    "evidence": [
+     {
+      "turn": 16,
+      "quote": "ben storage node'ların disk durumunu izlemeye alayım"
+     }
+    ]
+   },
+   "at": 1
+  },
+  {
+   "key": "118",
+   "kind": "content",
+   "id": "follow_ups/2",
+   "section": "follow_ups",
+   "of": "follow_ups/1",
+   "field": "text",
+   "from": "Bu konuşmanın bir yere not edilmesi gerektiği belirtildi.",
+   "to": "Rollback süresi SLO'su ayrı bir toplantıya bırakıldı.",
+   "item": {
+    "person": "Deniz",
+    "text": "Rollback süresi SLO'su ayrı bir toplantıya bırakıldı.",
+    "type": "hedged",
+    "evidence": [
+     {
+      "turn": 50,
+      "quote": "Henüz değil. Ama bu konuşmayı bir yere not etmek iyi olur."
+     }
+    ]
+   },
+   "at": 2
+  },
+  {
+   "key": "125",
+   "kind": "content",
+   "id": "follow_ups/3",
+   "section": "follow_ups",
+   "of": "follow_ups/1",
+   "field": "text",
+   "from": "Kimin ne yapacağı ve ne zaman yapacağı bir sonraki toplantıda konuşulacak.",
+   "to": "Kaynak konusu ayrı bir toplantıda konuşulacak.",
+   "item": {
+    "person": "Deniz",
+    "text": "Kaynak konusu ayrı bir toplantıda konuşulacak.",
+    "type": "deferral",
+    "evidence": [
+     {
+      "turn": 29,
+      "quote": "Kim ne yapacak, ne zaman yapacak, bunu bir sonraki toplantıda konuşuruz."
+     }
+    ]
+   },
+   "at": 3
+  },
+  {
+   "key": "138",
+   "kind": "content",
+   "id": "follow_ups/1",
+   "section": "follow_ups",
+   "of": "follow_ups/0",
+   "field": "text",
+   "from": "Yarın aynı saatte tekrar toplanma",
+   "to": "Cardinality ve threshold konularını not aldığını, bunun bir görevlendirme olmadığını belirtti.",
+   "item": {
+    "person": "Elif",
+    "text": "Cardinality ve threshold konularını not aldığını, bunun bir görevlendirme olmadığını belirtti.",
+    "type": "scheduling",
+    "evidence": [
+     {
+      "turn": 29,
+      "quote": "Yarın aynı saatte görüşürüz"
+     }
+    ]
+   },
+   "at": 1
+  },
+  {
+   "key": "152",
+   "kind": "content",
+   "id": "follow_ups/4",
+   "section": "follow_ups",
+   "of": "follow_ups/3",
+   "field": "text",
+   "from": "Rakamlar bir sonraki knowledge share'de yan yana konulacak.",
+   "to": "Bu konu bir sonraki toplantıda tekrar konuşulup netleştirilecek.",
+   "item": {
+    "person": null,
+    "text": "Bu konu bir sonraki toplantıda tekrar konuşulup netleştirilecek.",
+    "type": "deferral",
+    "evidence": [
+     {
+      "turn": 25,
+      "quote": "bir sonraki knowledge share'de rakamları yan yana koyarız"
+     }
+    ]
+   },
+   "at": 1
+  },
+  {
+   "key": "158",
+   "kind": "content",
+   "id": "actions/4",
+   "section": "actions",
+   "of": "actions/0",
+   "field": "task",
+   "from": "SSO instrumentation için spike açmak",
+   "to": "SRE seçeneğini ciddi ciddi araştırmak",
+   "item": {
+    "owner": "Can",
+    "task": "SRE seçeneğini ciddi ciddi araştırmak",
+    "type": "assignment",
+    "time": null,
+    "evidence": [
+     {
+      "turn": 41,
+      "quote": "Can, sen bir spike açar mısın, ne kadar iş olduğunu görsün"
+     },
+     {
+      "turn": 42,
+      "quote": "Tamam, açarım"
+     }
+    ]
+   },
+   "at": 0
+  },
+  {
+   "key": "166",
+   "kind": "content",
+   "id": "actions/3",
+   "section": "actions",
+   "of": "actions/1",
+   "field": "task",
+   "from": "Retry mekanizması için spike açmak",
+   "to": "Sprint board'a task düşmek ve backend lead'iyle konuşup assign etmek",
+   "item": {
+    "owner": "Mert",
+    "task": "Sprint board'a task düşmek ve backend lead'iyle konuşup assign etmek",
+    "type": "self_commitment",
+    "time": "bu sprintte",
+    "evidence": [
+     {
+      "turn": 17,
+      "quote": "Ben de retry mekanizması için bir spike açarım bu sprintte."
+     }
+    ]
+   },
+   "at": 2
+  },
+  {
+   "key": "171",
+   "kind": "content",
+   "id": "actions/3",
+   "section": "actions",
+   "of": "actions/0",
+   "field": "task",
+   "from": "Checklist'e IAM ve VPN maddelerini eklemek",
+   "to": "Dokümantasyon PR'ının review'unu yapmak",
+   "item": {
+    "owner": "Ayşe",
+    "task": "Dokümantasyon PR'ının review'unu yapmak",
+    "type": "assignment",
+    "time": "bu hafta",
+    "evidence": [
+     {
+      "turn": 20,
+      "quote": "Ben checklist'e IAM ve VPN maddelerini bu hafta ekleyebilirim."
+     },
+     {
+      "turn": 22,
+      "quote": "Ayşe checklist'i günceller"
+     }
+    ]
+   },
+   "at": 1
+  },
+  {
+   "key": "189",
+   "kind": "content",
+   "id": "actions/4",
+   "section": "actions",
+   "of": "actions/3",
+   "field": "task",
+   "from": "Timeout değerlerini yazılı göndermek",
+   "to": "GraphQL gateway işini epic olarak Jira'ya açmak",
+   "item": {
+    "owner": "Serkan",
+    "task": "GraphQL gateway işini epic olarak Jira'ya açmak",
+    "type": "self_commitment",
+    "time": null,
+    "evidence": [
+     {
+      "turn": 17,
+      "quote": "Timeout değerlerini ben size yazılı göndereyim"
+     }
+    ]
+   },
+   "at": 3
+  },
+  {
+   "key": "202",
+   "kind": "content",
+   "id": "follow_ups/2",
+   "section": "follow_ups",
+   "of": "follow_ups/0",
+   "field": "text",
+   "from": "Maliyet analizi ve vendor entegrasyon detayları için ayrı bir toplantı yapılacak.",
+   "to": "SLA dispute'unun ayrı bir toplantıya taşınması önerisi.",
+   "item": {
+    "person": "Elif",
+    "text": "SLA dispute'unun ayrı bir toplantıya taşınması önerisi.",
+    "type": "scheduling",
+    "evidence": [
+     {
+      "turn": 28,
+      "quote": "maliyet analizi ve vendor entegrasyon detayları için ayrı bir toplantı yapalım mı?"
+     },
+     {
+      "turn": 29,
+      "quote": "Bence yapalım, çünkü burada çözmemiz gereken çok detay var."
+     }
+    ]
+   },
+   "at": 2
+  },
+  {
+   "key": "208",
+   "kind": "content",
+   "id": "actions/5",
+   "section": "actions",
+   "of": "actions/3",
+   "field": "task",
+   "from": "Incident postmortem taslağını başlatmak",
+   "to": "Diğer ticket'lara bakıp kapasiteyi haber vermek",
+   "item": {
+    "owner": "Mert",
+    "task": "Diğer ticket'lara bakıp kapasiteyi haber vermek",
+    "type": "self_commitment",
+    "time": null,
+    "evidence": [
+     {
+      "turn": 27,
+      "quote": "Ben taslağı başlatırım, siz ekleyin."
+     }
+    ]
+   },
+   "at": 5
+  },
+  {
+   "key": "226",
+   "kind": "content",
+   "id": "actions/3",
+   "section": "actions",
+   "of": "actions/2",
+   "field": "task",
+   "from": "Müşteriye bu sprint sonunda ölçülebilir iyileşme mesajını vermek, tarih taahhüt etmemek",
+   "to": "Breaking change'ler için doğrudan iletişim kanalı konusunu kendi ekibiyle konuşup Elif'e dönmek",
+   "item": {
+    "owner": "Elif",
+    "task": "Breaking change'ler için doğrudan iletişim kanalı konusunu kendi ekibiyle konuşup Elif'e dönmek",
+    "type": "assignment",
+    "time": "bu sprint sonunda",
+    "evidence": [
+     {
+      "turn": 27,
+      "quote": "Elif, müşteriye \"bu sprint sonunda ölçülebilir iyileşme\" mesajını ver, tarih taahhüt etme."
+     },
+     {
+      "turn": 28,
+      "quote": "\"Ölçülebilir iyileşme\" biraz zayıf ama tamam, idare ederim."
+     }
+    ]
+   },
+   "at": 0
+  },
+  {
+   "key": "265",
+   "kind": "content",
+   "id": "follow_ups/4",
+   "section": "follow_ups",
+   "of": "follow_ups/1",
+   "field": "text",
+   "from": "Test sonuçlarını detaylı bir rapora dökmeyi düşünüyor.",
+   "to": "Flaky test'lerin sahibinin kim olacağı bir sonraki toplantıda konuşulacak.",
+   "item": {
+    "person": "Burak",
+    "text": "Flaky test'lerin sahibinin kim olacağı bir sonraki toplantıda konuşulacak.",
+    "type": "hedged",
+    "evidence": [
+     {
+      "turn": 29,
+      "quote": "Ben de test sonuçlarını detaylı bir rapora dökmeyi düşünüyordum. Elimde data var."
+     }
+    ]
+   },
+   "at": 3
+  },
+  {
+   "key": "293",
+   "kind": "content",
+   "id": "follow_ups/3",
+   "section": "follow_ups",
+   "of": "follow_ups/1",
+   "field": "text",
+   "from": "QA'nın regression'ı yeşile çevirme süresinin yeni tarih toplantısında konuşulması notunu aldı.",
+   "to": "Partner'ın teknik ekibiyle bir alignment toplantısı yapılması gerektiği belirtildi, ancak somut bir planlama yapılmadı.",
+   "item": {
+    "person": "Deniz",
+    "text": "Partner'ın teknik ekibiyle bir alignment toplantısı yapılması gerektiği belirtildi, ancak somut bir planlama yapılmadı.",
+    "type": "deferral",
+    "evidence": [
+     {
+      "turn": 20,
+      "quote": "yeni tarih belirlenirken QA tarafının regression'ı yeşile çevirme süresi hesaba katılsın"
+     },
+     {
+      "turn": 21,
+      "quote": "Not aldım, o toplantıda konuşuruz."
+     }
+    ]
+   },
+   "at": 1
+  },
+  {
+   "key": "300",
+   "kind": "content",
+   "id": "follow_ups/3",
+   "section": "follow_ups",
+   "of": "follow_ups/0",
+   "field": "text",
+   "from": "Müşteriye ne söyleneceği yarına bırakıldı.",
+   "to": "Kararları toparlayıp yazılı hale getirme teklifi.",
+   "item": {
+    "person": "Deniz",
+    "text": "Kararları toparlayıp yazılı hale getirme teklifi.",
+    "type": "deferral",
+    "evidence": [
+     {
+      "turn": 26,
+      "quote": "Bugün bir şey söylemene gerek yok, yarın konuşuruz bunu."
+     }
+    ]
+   },
+   "at": 0
+  },
+  {
+   "key": "310",
+   "kind": "content",
+   "id": "actions/3",
+   "section": "actions",
+   "of": "actions/0",
+   "field": "task",
+   "from": "Envanteri çıkarmak",
+   "to": "PR'ı yarın incelemek",
+   "item": {
+    "owner": "Kerem",
+    "task": "PR'ı yarın incelemek",
+    "type": "assignment",
+    "time": null,
+    "evidence": [
+     {
+      "turn": 20,
+      "quote": "Kerem, sen envanteri alır mısın?"
+     },
+     {
+      "turn": 21,
+      "quote": "Alırım ama tek başıma zor. QA’dan biri destek olsa iyi olur."
+     }
+    ]
+   },
+   "at": 2
+  },
+  {
+   "key": "326",
+   "kind": "content",
+   "id": "follow_ups/2",
+   "section": "follow_ups",
+   "of": "follow_ups/0",
+   "field": "text",
+   "from": "Kendi tarafında sertifika konusunu kontrol edip bilgi verecek.",
+   "to": "Ara çözüm için PR review yapmayı üstlendi, Zeynep'in de bakması gerektiğini belirtti.",
+   "item": {
+    "person": "Zeynep",
+    "text": "Ara çözüm için PR review yapmayı üstlendi, Zeynep'in de bakması gerektiğini belirtti.",
+    "type": "hedged",
+    "evidence": [
+     {
+      "turn": 21,
+      "quote": "Biz de kendi tarafımızda sertifika konusunu kontrol edip bilgi veririz"
+     }
+    ]
+   },
+   "at": 0
+  },
+  {
+   "key": "340",
+   "kind": "content",
+   "id": "actions/3",
+   "section": "actions",
+   "of": "actions/0",
+   "field": "task",
+   "from": "Mevcut login flow'unun dokümantasyonunu çıkarıp spike'a input sağlamak; versiyon net olmadığı için acceptance criteria yazmamak.",
+   "to": "Timeline ve root cause raporu",
+   "item": {
+    "owner": "Deniz",
+    "task": "Timeline ve root cause raporu",
+    "type": "self_commitment",
+    "time": null,
+    "evidence": [
+     {
+      "turn": 23,
+      "quote": "Ben o zaman requirement tarafında şunu yapayım: mevcut flow'un dokümantasyonunu çıkarayım, spike'a input olsun."
+     }
+    ]
+   },
+   "at": 0
+  },
+  {
+   "key": "345",
+   "kind": "content",
+   "id": "follow_ups/2",
+   "section": "follow_ups",
+   "of": "follow_ups/0",
+   "field": "text",
+   "from": "Managed Redis için detaylı karşılaştırma gönderecek.",
+   "to": "Yarın öğlen tekrar toplanmak",
+   "item": {
+    "person": "Kerem",
+    "text": "Yarın öğlen tekrar toplanmak",
+    "type": "hedged",
+    "evidence": [
+     {
+      "turn": 25,
+      "quote": "Ben size detaylı bir karşılaştırma gönderebilirim, siz değerlendirirsiniz."
+     }
+    ]
+   },
+   "at": 2
+  },
+  {
+   "key": "363",
+   "kind": "content",
+   "id": "follow_ups/3",
+   "section": "follow_ups",
+   "of": "follow_ups/0",
+   "field": "text",
+   "from": "Bu başlıkların bir sonraki toplantıda tek tek ele alınması.",
+   "to": "Workshop planlanacak ancak tarihi netleştirilmeden bırakılacak.",
+   "item": {
+    "person": "Elif",
+    "text": "Workshop planlanacak ancak tarihi netleştirilmeden bırakılacak.",
+    "type": "deferral",
+    "evidence": [
+     {
+      "turn": 27,
+      "quote": "Belki bir sonraki toplantıda bu başlıkları tek tek ele alırız."
+     }
+    ]
+   },
+   "at": 2
+  },
+  {
+   "key": "367",
+   "kind": "content",
+   "id": "follow_ups/3",
+   "section": "follow_ups",
+   "of": "follow_ups/2",
+   "field": "text",
+   "from": "Mert'in etkilenen rapor listesini kendisine iletmesi durumunda hangi consumer'ların etkilendiğini eşleştirmek",
+   "to": "Bu çerçeveyi kendi ekibiyle paylaşacağını söyledi.",
+   "item": {
+    "person": "Deniz",
+    "text": "Bu çerçeveyi kendi ekibiyle paylaşacağını söyledi.",
+    "type": "hedged",
+    "evidence": [
+     {
+      "turn": 28,
+      "quote": "O listeyi bana da atarsan, hangi consumer'ların etkilendiğini eşleştirebilirim."
+     }
+    ]
+   },
+   "at": 0
+  },
+  {
+   "key": "368",
+   "kind": "content",
+   "id": "follow_ups/2",
+   "section": "follow_ups",
+   "of": "follow_ups/0",
+   "field": "text",
+   "from": "Kimin ne zaman yapacağı ve hangi sprint'e gireceği konusu bir sonraki toplantıda konuşulacak.",
+   "to": "Search UI redesign'ı bir sonraki sprint'e bırakma",
+   "item": {
+    "person": "Deniz",
+    "text": "Search UI redesign'ı bir sonraki sprint'e bırakma",
+    "type": "deferral",
+    "evidence": [
+     {
+      "turn": 28,
+      "quote": "Kimin ne zaman yapacağı, hangi sprint'e gireceği konusunu bir sonraki toplantıda konuşuruz."
+     }
+    ]
+   },
+   "at": 1
+  },
+  {
+   "key": "372",
+   "kind": "content",
+   "id": "follow_ups/2",
+   "section": "follow_ups",
+   "of": "follow_ups/1",
+   "field": "text",
+   "from": "Melis, müşterilere 'inceliyoruz' denmesi konusunda net bir yönlendirme alamadı ve müşteriye ne söyleyeceğini hâlâ bilmiyor.",
+   "to": "Notları toparlayıp bir sonraki toplantıda konuya tekrar bakılacak.",
+   "item": {
+    "person": "Melis",
+    "text": "Notları toparlayıp bir sonraki toplantıda konuya tekrar bakılacak.",
+    "type": "hedged",
+    "evidence": [
+     {
+      "turn": 28,
+      "quote": "Peki ben müşteriye ne diyorum? \"İnceliyoruz\" mu?"
+     },
+     {
+      "turn": 29,
+      "quote": "İnceliyoruz de, evet."
+     },
+     {
+      "turn": 43,
+      "quote": "Ben de. Ama müşteriye ne diyeceğimi hâlâ bilmiyorum."
+     }
+    ]
+   },
+   "at": 0
+  },
+  {
+   "key": "381",
+   "kind": "content",
+   "id": "follow_ups/3",
+   "section": "follow_ups",
+   "of": "follow_ups/2",
+   "field": "text",
+   "from": "Estimation tartışmasını bir sonraki knowledge share'de sürdürmek.",
+   "to": "Ortak bir gözlem noktası kurmanın faydalı olabileceği ama nasıl olacağının bilinmediği söylendi.",
+   "item": {
+    "person": "Deniz",
+    "text": "Ortak bir gözlem noktası kurmanın faydalı olabileceği ama nasıl olacağının bilinmediği söylendi.",
+    "type": "deferral",
+    "evidence": [
+     {
+      "turn": 24,
+      "quote": "Bir sonraki knowledge share'de devam ederiz."
+     }
+    ]
+   },
+   "at": 3
+  },
+  {
+   "key": "384",
+   "kind": "content",
+   "id": "follow_ups/3",
+   "section": "follow_ups",
+   "of": "follow_ups/0",
+   "field": "text",
+   "from": "Monitoring tarafındaki gözlemler ileride konuşulacak.",
+   "to": "Bir sonraki knowledge share için gerçek bir flaky test örneği hazırlama.",
+   "item": {
+    "person": null,
+    "text": "Bir sonraki knowledge share için gerçek bir flaky test örneği hazırlama.",
+    "type": "hedged",
+    "evidence": [
+     {
+      "turn": 17,
+      "quote": "Ben yine de monitoring tarafında birkaç şey görüyorum, ileride konuşuruz."
+     }
+    ]
+   },
+   "at": 2
+  },
+  {
+   "key": "388",
+   "kind": "content",
+   "id": "actions/2",
+   "section": "actions",
+   "of": "actions/0",
+   "field": "task",
+   "from": "Release notes'u detaylı okuyup breaking change'leri not etmek",
+   "to": "PR'daki response parsing'i `response.items` olacak şekilde düzeltip push etmek ve staging'de test etmek",
+   "item": {
+    "owner": "Mert",
+    "task": "PR'daki response parsing'i `response.items` olacak şekilde düzeltip push etmek ve staging'de test etmek",
+    "type": "assignment",
+    "time": "bu hafta içinde",
+    "evidence": [
+     {
+      "turn": 15,
+      "quote": "sen release notes'u detaylı okuyup breaking change'leri bir yere not et"
+     },
+     {
+      "turn": 16,
+      "quote": "Ben bu hafta içinde notları çıkarırım"
+     }
+    ]
+   },
+   "at": 2
+  },
+  {
+   "key": "389",
+   "kind": "content",
+   "id": "follow_ups/1",
+   "section": "follow_ups",
+   "of": "follow_ups/0",
+   "field": "text",
+   "from": "Kimin ne yapacağı ve hangi terminle yapacağı bir sonraki toplantıda konuşulacak.",
+   "to": "Deniz konuyu biraz daha kurcalayacağını ve belki başka biriyle konuşacağını söyledi.",
+   "item": {
+    "person": "Elif",
+    "text": "Deniz konuyu biraz daha kurcalayacağını ve belki başka biriyle konuşacağını söyledi.",
+    "type": "deferral",
+    "evidence": [
+     {
+      "turn": 19,
+      "quote": "Kim ne yapacak, hangi terminle, bunu bir sonraki toplantıda konuşuruz."
+     }
+    ]
+   },
+   "at": 1
+  },
+  {
+   "key": "399",
+   "kind": "content",
+   "id": "follow_ups/2",
+   "section": "follow_ups",
+   "of": "follow_ups/0",
+   "field": "text",
+   "from": "CI/CD data quality konusunu bir sonraki teknik toplantıda ayrı bir gündem yapmak.",
+   "to": "Runtime config değişikliği için iki kişi onayı gibi detaylar sonraya bırakıldı.",
+   "item": {
+    "person": "Deniz",
+    "text": "Runtime config değişikliği için iki kişi onayı gibi detaylar sonraya bırakıldı.",
+    "type": "deferral",
+    "evidence": [
+     {
+      "turn": 24,
+      "quote": "Ben zaten bir sonraki teknik toplantıda bunu ayrı bir gündem yapmayı düşünüyorum."
+     }
+    ]
+   },
+   "at": 0
+  },
+  {
+   "key": "405",
+   "kind": "content",
+   "id": "follow_ups/4",
+   "section": "follow_ups",
+   "of": "follow_ups/0",
+   "field": "text",
+   "from": "Herkesin kendi tarafında seçenekleri düşünmesi istendi.",
+   "to": "Retry/eviction incelemesi yapmak",
+   "item": {
+    "person": "Deniz",
+    "text": "Retry/eviction incelemesi yapmak",
+    "type": "unowned",
+    "evidence": [
+     {
+      "turn": 23,
+      "quote": "Ama herkes kendi tarafında bu seçenekleri bir düşünsün."
+     }
+    ]
+   },
+   "at": 4
+  },
+  {
+   "key": "406",
+   "kind": "content",
+   "id": "follow_ups/3",
+   "section": "follow_ups",
+   "of": "follow_ups/0",
+   "field": "text",
+   "from": "Bu konuşmayı özetleyip bir sonraki oturuma taşıyacak.",
+   "to": "Kullanıcı tarafındaki örnekleri derleyip kaç tanesinin gerçekten stale olduğunu inceleyecek.",
+   "item": {
+    "person": "Elif",
+    "text": "Kullanıcı tarafındaki örnekleri derleyip kaç tanesinin gerçekten stale olduğunu inceleyecek.",
+    "type": "meeting_chore",
+    "evidence": [
+     {
+      "turn": 21,
+      "quote": "bu konuşmayı özetleyip bir sonraki oturuma taşıyayım mı"
+     },
+     {
+      "turn": 22,
+      "quote": "Bence sen özetle, daha kolay olur"
+     },
+     {
+      "turn": 25,
+      "quote": "ben bir özet çıkarırım, sonra bakarız"
+     }
+    ]
+   },
+   "at": 1
+  },
+  {
+   "key": "407",
+   "kind": "content",
+   "id": "follow_ups/4",
+   "section": "follow_ups",
+   "of": "follow_ups/0",
+   "field": "text",
+   "from": "Oranlar konusunu bir sonraki toplantıya bırakma önerisi.",
+   "to": "Selin, vendor tarafında test ortamı erişimi için checklist yapabileceklerini ama net tarih veremeyeceğini söyledi.",
+   "item": {
+    "person": "Mert",
+    "text": "Selin, vendor tarafında test ortamı erişimi için checklist yapabileceklerini ama net tarih veremeyeceğini söyledi.",
+    "type": "deferral",
+    "evidence": [
+     {
+      "turn": 26,
+      "quote": "Ama oranlar konusunda hâlâ net değiliz, onu bir sonraki toplantıya bırakalım."
+     }
+    ]
+   },
+   "at": 2
+  },
+  {
+   "key": "413",
+   "kind": "content",
+   "id": "follow_ups/3",
+   "section": "follow_ups",
+   "of": "follow_ups/0",
+   "field": "text",
+   "from": "Uygulama detayı ve sıralama bir sonraki toplantıda konuşulacak.",
+   "to": "Requirement'ı takip edip donduğu anda haber verecek.",
+   "item": {
+    "person": "Elif",
+    "text": "Requirement'ı takip edip donduğu anda haber verecek.",
+    "type": "deferral",
+    "evidence": [
+     {
+      "turn": 23,
+      "quote": "Uygulama detayını ve sıralamayı bir sonraki toplantıda konuşuruz."
+     }
+    ]
+   },
+   "at": 0
+  },
+  {
+   "key": "425",
+   "kind": "content",
+   "id": "follow_ups/1",
+   "section": "follow_ups",
+   "of": "follow_ups/0",
+   "field": "text",
+   "from": "Sprint planlaması bir sonraki toplantıya ertelendi; postmortem çıktısı ve sprint kapsamı o toplantıda konuşulacak.",
+   "to": "Frontend ekibinin kapasitesini bugün öğleden sonra konuşup ekibe yazacak.",
+   "item": {
+    "person": "Mert",
+    "text": "Frontend ekibinin kapasitesini bugün öğleden sonra konuşup ekibe yazacak.",
+    "type": "deferral",
+    "evidence": [
+     {
+      "turn": 28,
+      "quote": "Bir sonraki toplantıda hem postmortem çıktısını hem sprint kapsamını konuşuruz"
+     },
+     {
+      "turn": 29,
+      "quote": "sprint planlaması bir sonraki toplantıya erteleniyor"
+     }
+    ]
+   },
+   "at": 1
+  },
+  {
+   "key": "442",
+   "kind": "content",
+   "id": "actions/3",
+   "section": "actions",
+   "of": "actions/2",
+   "field": "task",
+   "from": "Defect listesini güncellemek",
+   "to": "Access control ve audit logging dokümanını yazmak",
+   "item": {
+    "owner": "Mert",
+    "task": "Access control ve audit logging dokümanını yazmak",
+    "type": "self_commitment",
+    "time": null,
+    "evidence": [
+     {
+      "turn": 24,
+      "quote": "Ben de defect listesini güncellerim."
+     }
+    ]
+   },
+   "at": 1
+  },
+  {
+   "key": "444",
+   "kind": "content",
+   "id": "follow_ups/5",
+   "section": "follow_ups",
+   "of": "follow_ups/3",
+   "field": "text",
+   "from": "Frontend tarafındaki sorunları bir yere yazma niyeti.",
+   "to": "Deprecation zamanlamasını ayrı bir toplantıda konuşmak",
+   "item": {
+    "person": "Selin",
+    "text": "Deprecation zamanlamasını ayrı bir toplantıda konuşmak",
+    "type": "hedged",
+    "evidence": [
+     {
+      "turn": 26,
+      "quote": "Aynen, ben de frontend tarafındaki sorunları bir yere yazarım."
+     }
+    ]
+   },
+   "at": 1
+  },
+  {
+   "key": "447",
+   "kind": "content",
+   "id": "follow_ups/2",
+   "section": "follow_ups",
+   "of": "follow_ups/0",
+   "field": "text",
+   "from": "Toplantı notlarını alıyor.",
+   "to": "Timeout'ları ayrı bir toplantıda konuşalım.",
+   "item": {
+    "person": "Deniz",
+    "text": "Timeout'ları ayrı bir toplantıda konuşalım.",
+    "type": "meeting_chore",
+    "evidence": [
+     {
+      "turn": 23,
+      "quote": "Kayda geçer tabii. Ben not alıyorum zaten."
+     }
+    ]
+   },
+   "at": 0
+  },
+  {
+   "key": "448",
+   "kind": "content",
+   "id": "follow_ups/3",
+   "section": "follow_ups",
+   "of": "follow_ups/1",
+   "field": "text",
+   "from": "Refinement'ta bu konuyu gündeme getireceğini söyledi.",
+   "to": "Kullanıcı tarafındaki örnekleri derleyip kaç tanesinin gerçekten stale olduğunu inceleyecek.",
+   "item": {
+    "person": "Elif",
+    "text": "Kullanıcı tarafındaki örnekleri derleyip kaç tanesinin gerçekten stale olduğunu inceleyecek.",
+    "type": "hedged",
+    "evidence": [
+     {
+      "turn": 16,
+      "quote": "sen de refinement'ta"
+     }
+    ]
+   },
+   "at": 0
+  },
+  {
+   "key": "458",
+   "kind": "content",
+   "id": "follow_ups/1",
+   "section": "follow_ups",
+   "of": "follow_ups/0",
+   "field": "text",
+   "from": "Uygulama detaylarının ve kimin ne zaman bakacağının bir sonraki toplantıda konuşulması.",
+   "to": "Bir sonraki toplantıda CI metrikleri ve backup job süreleriyle gelinmesi kararlaştırıldı.",
+   "item": {
+    "person": "Elif",
+    "text": "Bir sonraki toplantıda CI metrikleri ve backup job süreleriyle gelinmesi kararlaştırıldı.",
+    "type": "deferral",
+    "evidence": [
+     {
+      "turn": 21,
+      "quote": "Uygulama detaylarını, kimin ne zaman bakacağını bir sonraki toplantıda konuşacağız."
+     }
+    ]
+   },
+   "at": 1
+  },
+  {
+   "key": "460",
+   "kind": "content",
+   "id": "actions/3",
+   "section": "actions",
+   "of": "actions/2",
+   "field": "task",
+   "from": "Mainframe danışmanını aramak",
+   "to": "Audit için log çıkarımını bugün bitirmek",
+   "item": {
+    "owner": "Elif",
+    "task": "Audit için log çıkarımını bugün bitirmek",
+    "type": "self_commitment",
+    "time": "bu hafta",
+    "evidence": [
+     {
+      "turn": 23,
+      "quote": "o danışmanı ben ararım."
+     },
+     {
+      "turn": 28,
+      "quote": "ben danışmanı bu hafta ararım."
+     }
+    ]
+   },
+   "at": 3
+  },
+  {
+   "key": "488",
+   "kind": "content",
+   "id": "follow_ups/3",
+   "section": "follow_ups",
+   "of": "follow_ups/0",
+   "field": "text",
+   "from": "Bir sonraki oturumda tasarım alternatiflerini getirecek.",
+   "to": "Cuma günü durumu gözden geçirmek için tekrar toplanılacak.",
+   "item": {
+    "person": "Deniz",
+    "text": "Cuma günü durumu gözden geçirmek için tekrar toplanılacak.",
+    "type": "hedged",
+    "evidence": [
+     {
+      "turn": 19,
+      "quote": "Bir sonraki oturumda tasarım alternatiflerini getireceğim, orada konuşuruz."
+     }
+    ]
+   },
+   "at": 2
+  },
+  {
+   "key": "494",
+   "kind": "content",
+   "id": "follow_ups/3",
+   "section": "follow_ups",
+   "of": "follow_ups/0",
+   "field": "text",
+   "from": "Test ortamı konusu bir sonraki toplantıda ele alınacak.",
+   "to": "Staging defect'i için bir sonraki adım belirsiz bırakıldı; kimse somut bir iş üstlenmedi.",
+   "item": {
+    "person": null,
+    "text": "Staging defect'i için bir sonraki adım belirsiz bırakıldı; kimse somut bir iş üstlenmedi.",
+    "type": "deferral",
+    "evidence": [
+     {
+      "turn": 9,
+      "quote": "Test ortamı konusu ayrı bir başlık. Bugün onu çözmeyeceğiz."
+     },
+     {
+      "turn": 27,
+      "quote": "Test ortamı ve bakım modeli bir sonraki toplantıda ele alınacak."
+     }
+    ]
+   },
+   "at": 1
+  },
+  {
+   "key": "504",
+   "kind": "content",
+   "id": "follow_ups/2",
+   "section": "follow_ups",
+   "of": "follow_ups/0",
+   "field": "text",
+   "from": "Somut konuların bir sonraki toplantıda konuşulması",
+   "to": "Rate limiter konusu bir sonraki toplantıya taşınıyor.",
+   "item": {
+    "person": "Jale",
+    "text": "Rate limiter konusu bir sonraki toplantıya taşınıyor.",
+    "type": "deferral",
+    "evidence": [
+     {
+      "turn": 22,
+      "quote": "Belki bir sonraki toplantıda daha somut konuşuruz."
+     }
+    ]
+   },
+   "at": 1
+  },
+  {
+   "key": "505",
+   "kind": "content",
+   "id": "follow_ups/3",
+   "section": "follow_ups",
+   "of": "follow_ups/1",
+   "field": "text",
+   "from": "Sistemi kuran ve artık farklı bir ekipte olan kişinin belki yarım saatini ayırabileceğini belirtti.",
+   "to": "Oyunculara en az bir hafta önce duyuru çıkarılması önerisi",
+   "item": {
+    "person": "Deniz",
+    "text": "Oyunculara en az bir hafta önce duyuru çıkarılması önerisi",
+    "type": "hedged",
+    "evidence": [
+     {
+      "turn": 22,
+      "quote": "Bir kişi var, ama artık farklı bir ekipte. Belki yarım saatini ayırabilir."
+     }
+    ]
+   },
+   "at": 2
+  },
+  {
+   "key": "509",
+   "kind": "content",
+   "id": "follow_ups/3",
+   "section": "follow_ups",
+   "of": "follow_ups/0",
+   "field": "text",
+   "from": "Müşteri envanterinin netleştirilmesi gerektiği not edildi.",
+   "to": "Notlarına 'kapsam belirsiz, deadline belirsiz, teknik yaklaşım belirsiz' yazacak.",
+   "item": {
+    "person": "Burak",
+    "text": "Notlarına 'kapsam belirsiz, deadline belirsiz, teknik yaklaşım belirsiz' yazacak.",
+    "type": "unowned",
+    "evidence": [
+     {
+      "turn": 22,
+      "quote": "Sadece müşteri envanterinin netleştirilmesi gerektiğini not düşelim, o da bir sonraki adım."
+     }
+    ]
+   },
+   "at": 1
+  },
+  {
+   "key": "522",
+   "kind": "content",
+   "id": "follow_ups/2",
+   "section": "follow_ups",
+   "of": "follow_ups/1",
+   "field": "text",
+   "from": "Vendor PM'in not alması",
+   "to": "Mevcut VPN konfigürasyonunda keepalive ve timeout parametrelerinin gözden geçirilmesi önerildi.",
+   "item": {
+    "person": null,
+    "text": "Mevcut VPN konfigürasyonunda keepalive ve timeout parametrelerinin gözden geçirilmesi önerildi.",
+    "type": "meeting_chore",
+    "evidence": [
+     {
+      "turn": 22,
+      "quote": "Ben not alıyorum ama bugün bir karar çıkmayacak gibi."
+     }
+    ]
+   },
+   "at": 2
+  },
+  {
+   "key": "525",
+   "kind": "content",
+   "id": "follow_ups/2",
+   "section": "follow_ups",
+   "of": "follow_ups/0",
+   "field": "text",
+   "from": "Logging stack sorununu bir sonraki teknik toplantıya taşıma önerisi",
+   "to": "Notları paylaşmak",
+   "item": {
+    "person": "Elif",
+    "text": "Notları paylaşmak",
+    "type": "deferral",
+    "evidence": [
+     {
+      "turn": 27,
+      "quote": "Peki bu konuyu bir sonraki teknik toplantıya taşıyalım mı, yoksa önce biraz daha veri mi toplayalım?"
+     }
+    ]
+   },
+   "at": 0
+  },
+  {
+   "key": "527",
+   "kind": "content",
+   "id": "follow_ups/1",
+   "section": "follow_ups",
+   "of": "follow_ups/0",
+   "field": "text",
+   "from": "Çözüm detayları ve zamanlama bir sonraki planlama toplantısına bırakıldı.",
+   "to": "Cuma tekrar toplanıp sonuçlara bakılması.",
+   "item": {
+    "person": "Deniz",
+    "text": "Cuma tekrar toplanıp sonuçlara bakılması.",
+    "type": "deferral",
+    "evidence": [
+     {
+      "turn": 15,
+      "quote": "detaylı çözüm tasarımını ayrı bir toplantıya bırakalım."
+     },
+     {
+      "turn": 19,
+      "quote": "O, bir sonraki planlama toplantısında konuşulacak."
+     }
+    ]
+   },
+   "at": 1
+  },
+  {
+   "key": "538",
+   "kind": "content",
+   "id": "actions/2",
+   "section": "actions",
+   "of": "actions/1",
+   "field": "task",
+   "from": "Yönetim tarafında pilot için bütçe onayı almak",
+   "to": "Dedup migration'ı yapmak",
+   "item": {
+    "owner": "Kerem",
+    "task": "Dedup migration'ı yapmak",
+    "type": "self_commitment",
+    "time": null,
+    "evidence": [
+     {
+      "turn": 40,
+      "quote": "ben yönetim tarafında bu pilot için bütçe onayı alırım."
+     }
+    ]
+   },
+   "at": 2
+  },
+  {
+   "key": "550",
+   "kind": "content",
+   "id": "follow_ups/5",
+   "section": "follow_ups",
+   "of": "follow_ups/1",
+   "field": "text",
+   "from": "Müşteriye \"teknik değerlendirme sürüyor\" denecek.",
+   "to": "Contract test katmanı ihtiyacı ayrı bir tartışma olarak belirtildi.",
+   "item": {
+    "person": "Merve",
+    "text": "Contract test katmanı ihtiyacı ayrı bir tartışma olarak belirtildi.",
+    "type": "hedged",
+    "evidence": [
+     {
+      "turn": 23,
+      "quote": "ben müşteriye \"teknik değerlendirme sürüyor\" diyeyim o zaman"
+     }
+    ]
+   },
+   "at": 5
+  },
+  {
+   "key": "557",
+   "kind": "content",
+   "id": "follow_ups/2",
+   "section": "follow_ups",
+   "of": "follow_ups/1",
+   "field": "text",
+   "from": "Incident response süreci ayrı bir başlık olarak sonra konuşulacak.",
+   "to": "Failover log'larına bakabileceğini ancak bugün bakmadığını belirtti.",
+   "item": {
+    "person": "Elif",
+    "text": "Failover log'larına bakabileceğini ancak bugün bakmadığını belirtti.",
+    "type": "deferral",
+    "evidence": [
+     {
+      "turn": 32,
+      "quote": "bu karar sadece monitoring ve alerting'i kapsıyor, incident response sürecini değil. Onu ayrı konuşacağız."
+     },
+     {
+      "turn": 33,
+      "quote": "incident response ayrı bir başlık. Ona girmeyelim şimdi."
+     }
+    ]
+   },
+   "at": 1
+  },
+  {
+   "key": "573",
+   "kind": "content",
+   "id": "follow_ups/1",
+   "section": "follow_ups",
+   "of": "follow_ups/0",
+   "field": "text",
+   "from": "Mainframe ekibiyle teknik bir konuşma yapmanın faydalı olacağını düşünüyor, ancak bu ayrı bir başlık olarak değerlendiriliyor.",
+   "to": "Rollback'in kim tarafından onaylanacağı konusu bir sonraki toplantıya bırakıldı.",
+   "item": {
+    "person": "Zeynep",
+    "text": "Rollback'in kim tarafından onaylanacağı konusu bir sonraki toplantıya bırakıldı.",
+    "type": "hedged",
+    "evidence": [
+     {
+      "turn": 42,
+      "quote": "Ben de mainframe ekibiyle bir teknik konuşma yapmanın faydalı olacağını düşünüyorum ama o ayrı bir başlık."
+     }
+    ]
+   },
+   "at": 0
+  },
+  {
+   "key": "593",
+   "kind": "content",
+   "id": "follow_ups/2",
+   "section": "follow_ups",
+   "of": "follow_ups/0",
+   "field": "text",
+   "from": "Handover'ın detaylarının bir sonraki toplantıda netleştirilmesi.",
+   "to": "Resmi yazışma taslağı bir sonraki toplantıda konuşulacak.",
+   "item": {
+    "person": "Elif",
+    "text": "Resmi yazışma taslağı bir sonraki toplantıda konuşulacak.",
+    "type": "deferral",
+    "evidence": [
+     {
+      "turn": 25,
+      "quote": "Bir sonraki toplantıda netleşir belki"
+     },
+     {
+      "turn": 27,
+      "quote": "Gerisini... yani gerisini sonra konuşuruz"
+     }
+    ]
+   },
+   "at": 2
+  },
+  {
+   "key": "610",
+   "kind": "content",
+   "id": "actions/5",
+   "section": "actions",
+   "of": "actions/4",
+   "field": "task",
+   "from": "Taslak kontratı review etmek",
+   "to": "RFC taslağını açmak",
+   "item": {
+    "owner": "Burak",
+    "task": "RFC taslağını açmak",
+    "type": "assignment",
+    "time": null,
+    "evidence": [
+     {
+      "turn": 21,
+      "quote": "Review'lar Serkan ve Burak'ta."
+     }
+    ]
+   },
+   "at": 0
+  },
+  {
+   "key": "618",
+   "kind": "content",
+   "id": "follow_ups/3",
+   "section": "follow_ups",
+   "of": "follow_ups/0",
+   "field": "text",
+   "from": "Onboarding dokümanına servis haritası, puan akış diyagramı, KVKK notları ve deploy süreci eklemeyi düşünüyor.",
+   "to": "Resmi yazışma taslağı bir sonraki toplantıda konuşulacak.",
+   "item": {
+    "person": "Mert",
+    "text": "Resmi yazışma taslağı bir sonraki toplantıda konuşulacak.",
+    "type": "hedged",
+    "evidence": [
+     {
+      "turn": 15,
+      "quote": "Ben onboarding dokümanına şunları eklemeyi düşünüyorum: servis haritası, puan akış diyagramı, KVKK notları ve deploy süreci."
+     }
+    ]
+   },
+   "at": 1
+  },
+  {
+   "key": "619",
+   "kind": "content",
+   "id": "actions/2",
+   "section": "actions",
+   "of": "actions/0",
+   "field": "task",
+   "from": "Dokümantasyon şablonunu ve ilk örneği hazırlamak",
+   "to": "Müşteri tarafına gidecek timeline mesajını ekip ile hizalamak",
+   "item": {
+    "owner": "Deniz",
+    "task": "Müşteri tarafına gidecek timeline mesajını ekip ile hizalamak",
+    "type": "assignment",
+    "time": "haftaya kadar",
+    "evidence": [
+     {
+      "turn": 23,
+      "quote": "Ben şablonu ve ilk örneği çıkarırım, sonra ekip doldurur."
+     },
+     {
+      "turn": 28,
+      "quote": "sen de şablonu haftaya kadar çıkarırsın"
+     },
+     {
+      "turn": 29,
+      "quote": "Tamam, bende."
+     }
+    ]
+   },
+   "at": 0
+  },
+  {
+   "key": "620",
+   "kind": "content",
+   "id": "follow_ups/1",
+   "section": "follow_ups",
+   "of": "follow_ups/0",
+   "field": "text",
+   "from": "Kimin ne yapacağı ve hangi gün ne biteceği bir sonraki toplantıda netleştirilecek.",
+   "to": "Roadmap güncellemesi yapacak.",
+   "item": {
+    "person": "Elif",
+    "text": "Roadmap güncellemesi yapacak.",
+    "type": "deferral",
+    "evidence": [
+     {
+      "turn": 20,
+      "quote": "Kim ne yapacak, hangi gün ne bitecek, bunu bir sonraki toplantıda netleştirelim"
+     }
+    ]
+   },
+   "at": 0
+  },
+  {
+   "key": "621",
+   "kind": "content",
+   "id": "follow_ups/3",
+   "section": "follow_ups",
+   "of": "follow_ups/1",
+   "field": "text",
+   "from": "Test altyapısı tarafında şimdilik mevcut yapıyla devam edilecek, yeni bir planlama için erken olduğu belirtildi.",
+   "to": "Legacy interface dokümantasyonunun zayıflığı başka bir oturumda konuşulacak.",
+   "item": {
+    "person": "Selin",
+    "text": "Legacy interface dokümantasyonunun zayıflığı başka bir oturumda konuşulacak.",
+    "type": "deferral",
+    "evidence": [
+     {
+      "turn": 20,
+      "quote": "biz de test altyapısı tarafında şimdilik mevcut yapıyla devam ediyoruz o zaman. Yeni bir şey planlamak için erken."
+     }
+    ]
+   },
+   "at": 3
+  },
+  {
+   "key": "622",
+   "kind": "content",
+   "id": "follow_ups/5",
+   "section": "follow_ups",
+   "of": "follow_ups/1",
+   "field": "text",
+   "from": "Dedupe konusunu ayrı bir konu olarak not etmek",
+   "to": "Kimin ne yapacağı ve terminler bir sonraki toplantıda netleştirilecek.",
+   "item": {
+    "person": "Mert",
+    "text": "Kimin ne yapacağı ve terminler bir sonraki toplantıda netleştirilecek.",
+    "type": "meeting_chore",
+    "evidence": [
+     {
+      "turn": 13,
+      "quote": "bunu ayrı bir konu olarak not ediyorum"
+     }
+    ]
+   },
+   "at": 5
+  },
+  {
+   "key": "638",
+   "kind": "content",
+   "id": "follow_ups/2",
+   "section": "follow_ups",
+   "of": "follow_ups/1",
+   "field": "text",
+   "from": "Regression tarafı bir sonraki toplantıda konuşulacak.",
+   "to": "PR review süreci konusu net bir çözüm olmadığı için sonraya bırakıldı.",
+   "item": {
+    "person": null,
+    "text": "PR review süreci konusu net bir çözüm olmadığı için sonraya bırakıldı.",
+    "type": "deferral",
+    "evidence": [
+     {
+      "turn": 25,
+      "quote": "Bir sonraki toplantıda regression tarafını da konuşuruz o zaman."
+     }
+    ]
+   },
+   "at": 0
+  },
+  {
+   "key": "639",
+   "kind": "content",
+   "id": "follow_ups/2",
+   "section": "follow_ups",
+   "of": "follow_ups/1",
+   "field": "text",
+   "from": "Payments ve notification ekiplerinin de katılacağı daha geniş katılımlı bir sonraki toplantıya bırakma.",
+   "to": "PR açılınca Zeynep'e review için atılacak, Zeynep test sonuçlarını Mert'e iletecek.",
+   "item": {
+    "person": "Selin",
+    "text": "PR açılınca Zeynep'e review için atılacak, Zeynep test sonuçlarını Mert'e iletecek.",
+    "type": "deferral",
+    "evidence": [
+     {
+      "turn": 25,
+      "quote": "Bir sonraki adımda daha geniş katılımlı bir şey yapmamız gerekir."
+     }
+    ]
+   },
+   "at": 1
+  },
+  {
+   "key": "640",
+   "kind": "content",
+   "id": "follow_ups/2",
+   "section": "follow_ups",
+   "of": "follow_ups/1",
+   "field": "text",
+   "from": "Incident communication için bir taslak ve status page'in degradation göstermesi konularının konuşulması",
+   "to": "Aksiyon planı ayrı bir toplantıda, muhtemelen legal ve procurement ile birlikte yapılacak.",
+   "item": {
+    "person": "Deniz",
+    "text": "Aksiyon planı ayrı bir toplantıda, muhtemelen legal ve procurement ile birlikte yapılacak.",
+    "type": "deferral",
+    "evidence": [
+     {
+      "turn": 25,
+      "quote": "İkisi de bugünün işi değil ama konuşulması gereken şeyler."
+     }
+    ]
+   },
+   "at": 0
+  },
+  {
+   "key": "664",
+   "kind": "content",
+   "id": "actions/5",
+   "section": "actions",
+   "of": "actions/4",
+   "field": "task",
+   "from": "Dokümantasyon ticket'ını açmak",
+   "to": "Repo ve chart dağınıklığını bir dokümanda toplamak",
+   "item": {
+    "owner": "Deniz",
+    "task": "Repo ve chart dağınıklığını bir dokümanda toplamak",
+    "type": "assignment",
+    "time": null,
+    "evidence": [
+     {
+      "turn": 22,
+      "quote": "O zaman ben bunu ticket'a yazıyorum."
+     },
+     {
+      "turn": 27,
+      "quote": "O zaman ticket'ı bugün açıyorum, herkes kendi bölümünü alsın."
+     }
+    ]
+   },
+   "at": 2
+  },
+  {
+   "key": "674",
+   "kind": "content",
+   "id": "follow_ups/1",
+   "section": "follow_ups",
+   "of": "follow_ups/0",
+   "field": "text",
+   "from": "Kararların uygulama planı bir sonraki toplantıya bırakıldı.",
+   "to": "İçerik doğru yapıldıktan sonra otomatik kontrol (CI) konulması sonraya bırakıldı.",
+   "item": {
+    "person": null,
+    "text": "İçerik doğru yapıldıktan sonra otomatik kontrol (CI) konulması sonraya bırakıldı.",
+    "type": "deferral",
+    "evidence": [
+     {
+      "turn": 21,
+      "quote": "Kararları aldık, uygulama planı bir sonraki toplantıda."
+     }
+    ]
+   },
+   "at": 0
+  },
+  {
+   "key": "676",
+   "kind": "content",
+   "id": "actions/4",
+   "section": "actions",
+   "of": "actions/0",
+   "field": "task",
+   "from": "Promtail batch ayarını düzeltmek ve PR açmak",
+   "to": "PR'daki response parsing'i `response.items` olacak şekilde düzeltip push etmek ve staging'de test etmek",
+   "item": {
+    "owner": "Deniz",
+    "task": "PR'daki response parsing'i `response.items` olacak şekilde düzeltip push etmek ve staging'de test etmek",
+    "type": "assignment",
+    "time": null,
+    "evidence": [
+     {
+      "turn": 13,
+      "quote": "Peki, batch ayarını ben alabilirim. Promtail config'i benim alanımda zaten, PR'ı bugün açarım belki."
+     },
+     {
+      "turn": 18,
+      "quote": "Promtail batch ayarı sana"
+     }
+    ]
+   },
+   "at": 0
+  },
+  {
+   "key": "683",
+   "kind": "content",
+   "id": "follow_ups/1",
+   "section": "follow_ups",
+   "of": "follow_ups/0",
+   "field": "text",
+   "from": "Bu konuyu bir sonraki planning'de daha somut bir zeminde konuşmak üzere erteleme.",
+   "to": "v2.3 üzerine kritik bug için hotfix patch'i, kendi engineering ekibiyle konuşulmadan taahhüt edilmedi.",
+   "item": {
+    "person": "Deniz",
+    "text": "v2.3 üzerine kritik bug için hotfix patch'i, kendi engineering ekibiyle konuşulmadan taahhüt edilmedi.",
+    "type": "deferral",
+    "evidence": [
+     {
+      "turn": 21,
+      "quote": "bu konuyu bir sonraki planning'de daha somut bir zeminde konuşabilmek için hangi bilgilere ihtiyacımız var?"
+     },
+     {
+      "turn": 25,
+      "quote": "bir sonraki toplantıda bunları masaya koyarız."
+     }
+    ]
+   },
+   "at": 0
+  },
+  {
+   "key": "684",
+   "kind": "content",
+   "id": "follow_ups/2",
+   "section": "follow_ups",
+   "of": "follow_ups/1",
+   "field": "text",
+   "from": "Bir sonraki oturum için tarih, iki tarafın takvimi net olmadığı için şimdi belirlenmeyecek.",
+   "to": "Bir sonraki toplantıya altyapı ekibinden birinin katılması çağrısı.",
+   "item": {
+    "person": "Deniz",
+    "text": "Bir sonraki toplantıya altyapı ekibinden birinin katılması çağrısı.",
+    "type": "scheduling",
+    "evidence": [
+     {
+      "turn": 19,
+      "quote": "Bir sonraki oturum için tarih bakarız, ama şimdi belirlemeyelim, çünkü iki tarafın da takvimi net değil."
+     }
+    ]
+   },
+   "at": 2
+  },
+  {
+   "key": "685",
+   "kind": "content",
+   "id": "follow_ups/5",
+   "section": "follow_ups",
+   "of": "follow_ups/0",
+   "field": "text",
+   "from": "Müşteri tarafında notunu tutuyor ama söz vermiyor.",
+   "to": "Müşteriye temkinli bir mesaj geçecek, söz vermeden.",
+   "item": {
+    "person": "Zeynep",
+    "text": "Müşteriye temkinli bir mesaj geçecek, söz vermeden.",
+    "type": "hedged",
+    "evidence": [
+     {
+      "turn": 35,
+      "quote": "Ben yine de müşteri tarafında notumu tutuyorum, ama söz vermiyorum."
+     }
+    ]
+   },
+   "at": 5
+  },
+  {
+   "key": "687",
+   "kind": "content",
+   "id": "follow_ups/4",
+   "section": "follow_ups",
+   "of": "follow_ups/3",
+   "field": "text",
+   "from": "Konu belki başka bir toplantıda tekrar konuşulacak.",
+   "to": "Support tarafına post-mortem'den sonra tekrar güncelleme yapılacak.",
+   "item": {
+    "person": "Elif",
+    "text": "Support tarafına post-mortem'den sonra tekrar güncelleme yapılacak.",
+    "type": "deferral",
+    "evidence": [
+     {
+      "turn": 26,
+      "quote": "sonra belki başka bir toplantıda konuşuruz."
+     }
+    ]
+   },
+   "at": 1
+  },
+  {
+   "key": "712",
+   "kind": "content",
+   "id": "follow_ups/4",
+   "section": "follow_ups",
+   "of": "follow_ups/2",
+   "field": "text",
+   "from": "IdP sözleşmesindeki tarih taahhüdü kontrolü sonraya bırakıldı.",
+   "to": "Bu hafta kendi notlarını toparlayacak, ancak bunu bugünün çıktısı olarak yazmayacak.",
+   "item": {
+    "person": "Mert",
+    "text": "Bu hafta kendi notlarını toparlayacak, ancak bunu bugünün çıktısı olarak yazmayacak.",
+    "type": "deferral",
+    "evidence": [
+     {
+      "turn": 13,
+      "quote": "Sanmıyorum ama kontrol etmek lazım. Neyse, onu sonra bakarız."
+     }
+    ]
+   },
+   "at": 0
+  },
+  {
+   "key": "716",
+   "kind": "content",
+   "id": "follow_ups/1",
+   "section": "follow_ups",
+   "of": "follow_ups/0",
+   "field": "text",
+   "from": "Kimin ne zaman yapacağı, sprint dağılımı ve terminler bir sonraki toplantıda konuşulacak.",
+   "to": "Sprint planlaması bir sonraki toplantıya ertelendi; postmortem çıktısı ve sprint kapsamı o toplantıda konuşulacak.",
+   "item": {
+    "person": "Deniz",
+    "text": "Sprint planlaması bir sonraki toplantıya ertelendi; postmortem çıktısı ve sprint kapsamı o toplantıda konuşulacak.",
+    "type": "deferral",
+    "evidence": [
+     {
+      "turn": 25,
+      "quote": "Kimin ne zaman yapacağı, sprint dağılımı ve terminler bir sonraki toplantıda konuşulacak."
+     }
+    ]
+   },
+   "at": 1
+  },
+  {
+   "key": "717",
+   "kind": "content",
+   "id": "follow_ups/3",
+   "section": "follow_ups",
+   "of": "follow_ups/1",
+   "field": "text",
+   "from": "Raporu bir daha okuma",
+   "to": "API ekibinden biriyle bir sonraki toplantıda konuşulması önerildi.",
+   "item": {
+    "person": "Mert",
+    "text": "API ekibinden biriyle bir sonraki toplantıda konuşulması önerildi.",
+    "type": "hedged",
+    "evidence": [
+     {
+      "turn": 22,
+      "quote": "Ben bu arada raporu bir daha okurum, belki detay kaçırmışımdır."
+     }
+    ]
+   },
+   "at": 0
+  },
+  {
+   "key": "725",
+   "kind": "content",
+   "id": "follow_ups/1",
+   "section": "follow_ups",
+   "of": "follow_ups/0",
+   "field": "text",
+   "from": "Konunun bir sonraki toplantıda daha somut konuşulması önerildi.",
+   "to": "Olay anındaki iletişim konusunu başka bir toplantıda ayrıca konuşma önerisi.",
+   "item": {
+    "person": "Mert",
+    "text": "Olay anındaki iletişim konusunu başka bir toplantıda ayrıca konuşma önerisi.",
+    "type": "deferral",
+    "evidence": [
+     {
+      "turn": 30,
+      "quote": "Bir sonraki sefer belki daha somut konuşuruz."
+     }
+    ]
+   },
+   "at": 1
+  },
+  {
+   "key": "726",
+   "kind": "content",
+   "id": "follow_ups/3",
+   "section": "follow_ups",
+   "of": "follow_ups/2",
+   "field": "text",
+   "from": "Sonraki toplantıda dependency map ve format uyumu konusu detaylandırılacak.",
+   "to": "Maliyet analizi ve vendor entegrasyon detayları için ayrı bir toplantı yapılacak.",
+   "item": {
+    "person": "Selin",
+    "text": "Maliyet analizi ve vendor entegrasyon detayları için ayrı bir toplantı yapılacak.",
+    "type": "deferral",
+    "evidence": [
+     {
+      "turn": 35,
+      "quote": "Sonraki toplantıda dependency map ve format uyumu konusunu detaylandırırız."
+     }
+    ]
+   },
+   "at": 1
+  },
+  {
+   "key": "731",
+   "kind": "content",
+   "id": "follow_ups/1",
+   "section": "follow_ups",
+   "of": "follow_ups/0",
+   "field": "text",
+   "from": "Logging konusunu belki başka bir toplantıda ürün ekibiyle konuşma önerisi.",
+   "to": "Kararların toplantı notlarına geçirilmesi istendi.",
+   "item": {
+    "person": "Deniz",
+    "text": "Kararların toplantı notlarına geçirilmesi istendi.",
+    "type": "deferral",
+    "evidence": [
+     {
+      "turn": 15,
+      "quote": "Belki başka bir toplantıda ürün ekibiyle konuşuruz."
+     }
+    ]
+   },
+   "at": 0
+  }
+ ]
+}
